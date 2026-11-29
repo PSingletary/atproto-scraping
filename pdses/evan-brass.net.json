@@ -1,8 +1,8 @@
 {
 	"url": "https://evan-brass.net/",
-	"status": "offline",
+	"status": "online",
 	"version": "cocoon v0.15-0-gec9eb18",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791695633547,
-	"errorAt": 1795680027430
+	"errorAt": null
 }
