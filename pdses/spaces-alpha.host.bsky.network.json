@@ -1,8 +1,8 @@
 {
 	"url": "https://spaces-alpha.host.bsky.network/",
-	"status": "online",
+	"status": "offline",
 	"version": "pds-spaces-alpha",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787189835631,
-	"errorAt": null
+	"errorAt": 1796025010987
 }

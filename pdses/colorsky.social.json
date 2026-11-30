@@ -1,8 +1,8 @@
 {
 	"url": "https://colorsky.social/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795071254600,
-	"errorAt": null
+	"errorAt": 1796025010987
 }
