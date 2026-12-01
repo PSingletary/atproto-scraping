@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.malfere.dev/",
-	"status": "online",
+	"status": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795765688710,
-	"errorAt": null
+	"errorAt": 1796140184141
 }

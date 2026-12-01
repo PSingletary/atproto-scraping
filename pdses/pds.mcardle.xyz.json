@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.mcardle.xyz/",
-	"status": "offline",
+	"status": "online",
 	"version": "tranquil 0.8.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796025010987
+	"errorAt": null
 }
