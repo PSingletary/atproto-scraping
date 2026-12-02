@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.machimself.eu/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "0.4.5069",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1796138812682,
-	"errorAt": 1796140184141
+	"errorAt": null
 }

@@ -1,6 +1,8 @@
 {
 	"url": "https://bylinesnetwork.social/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "1.8.10",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1794900559991,
-	"errorAt": 1794985586675
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.dizzywolf.house/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795512270302,
-	"errorAt": 1796140184141
+	"errorAt": null
 }

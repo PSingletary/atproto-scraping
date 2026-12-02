@@ -1,8 +1,8 @@
 {
 	"url": "https://bsky.takeserver.web.id/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.5.69",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796024030716,
-	"errorAt": 1796140184141
+	"errorAt": null
 }

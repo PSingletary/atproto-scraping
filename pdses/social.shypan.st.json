@@ -1,8 +1,8 @@
 {
 	"url": "https://social.shypan.st/",
-	"status": "offline",
-	"version": "1.3.0+91fa452",
-	"inviteCodeRequired": false,
+	"status": "online",
+	"version": "1.5.1+0f57955",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1785986086414,
-	"errorAt": 1796140184141
+	"errorAt": null
 }
