@@ -1,9 +1,9 @@
 {
 	"did": "did:web:at.nahfe.dev",
-	"status": "online",
+	"status": "offline",
 	"hash": "SYsSRReMB4lD1Unh0s2RumpMta3oM8PrKWwF_zN1wwM",
 	"pds": "https://pds.nahfe.dev/",
 	"labeler": null,
 	"firstSeenAt": 1792470155558,
-	"errorAt": null
+	"errorAt": 1796344982209
 }
