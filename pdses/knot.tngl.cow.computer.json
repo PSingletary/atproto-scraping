@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.tngl.cow.computer/",
-	"status": "offline",
+	"status": "online",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1793337464995,
-	"errorAt": 1796346249014
+	"errorAt": null
 }
