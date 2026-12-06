@@ -1,8 +1,8 @@
 {
 	"url": "https://penguinowl.dev/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795935001455,
-	"errorAt": 1796455505532
+	"errorAt": null
 }

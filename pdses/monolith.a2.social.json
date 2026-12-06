@@ -1,8 +1,8 @@
 {
 	"url": "https://monolith.a2.social/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.11.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796454309906,
-	"errorAt": null
+	"errorAt": 1796541118568
 }
