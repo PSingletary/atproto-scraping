@@ -1,8 +1,8 @@
 {
 	"url": "https://hold.biglargeclarke.com/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.999",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783385771042,
-	"errorAt": 1796541118568
+	"errorAt": null
 }

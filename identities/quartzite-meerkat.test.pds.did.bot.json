@@ -1,0 +1,9 @@
+{
+	"did": "did:web:quartzite-meerkat.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796628517958,
+	"errorAt": null,
+	"hash": "tnj4pRurwKoBH6MYlRXZ46833tuE1azp63llnXtUxg8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

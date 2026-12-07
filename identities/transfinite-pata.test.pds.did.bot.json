@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transfinite-pata.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796540096102,
-	"errorAt": null,
 	"hash": "HfDkQUNNzE8Zhdj3lfcRxitQeOj-WjOyEFfuV3H72oI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796540096102,
+	"errorAt": null
 }

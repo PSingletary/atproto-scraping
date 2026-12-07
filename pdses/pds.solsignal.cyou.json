@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.solsignal.cyou/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.5.65",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795512270302,
-	"errorAt": 1796455505532
+	"errorAt": null
 }

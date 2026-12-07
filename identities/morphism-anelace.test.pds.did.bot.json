@@ -1,9 +1,9 @@
 {
 	"did": "did:web:morphism-anelace.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796540096102,
-	"errorAt": null,
 	"hash": "a7asKB4o64wuGUbSQnFTnXPRWfApKYSX768ba1NNWDY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796540096102,
+	"errorAt": null
 }

@@ -1,0 +1,9 @@
+{
+	"did": "did:web:groupoid-kodachi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796628517958,
+	"errorAt": null,
+	"hash": "VM00Bh1eHykuo3HR1n4XIqJgpiqkjnVrJBIqhjQOvpU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}
