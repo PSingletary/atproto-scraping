@@ -1,9 +1,9 @@
 {
 	"did": "did:web:parabola-takouba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "pQBgXQICq9STo__Gy4tBmUFIQVpRvllpZtbYhfg9xPU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

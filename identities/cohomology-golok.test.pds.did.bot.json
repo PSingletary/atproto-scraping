@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cohomology-golok.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "fIoYogV0KwAZ5yGw69P2EoAv7Xr638D3igrSS0oMK6I",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

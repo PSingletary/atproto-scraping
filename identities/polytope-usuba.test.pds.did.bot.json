@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polytope-usuba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "_-wy77raOgOqChzZ6fe0Igft6FHCaAXecaQZQG9d9dw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

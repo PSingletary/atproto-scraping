@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conic-baselard.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "kywbnQVM8N36kZt-MPII4PenkO_F66Np37FDw4drdoA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

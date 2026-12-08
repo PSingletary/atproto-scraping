@@ -1,0 +1,9 @@
+{
+	"did": "did:web:determinant-barong.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796726105774,
+	"errorAt": null,
+	"hash": "c7COpGcoHHOJN9xdO6eX9u_duVBqW7QeiggNOC07HgU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

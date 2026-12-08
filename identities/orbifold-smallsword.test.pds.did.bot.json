@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbifold-smallsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "4DVGfXjrfkqlfyrdtrnN0qIb6BwjLn6TlmUQoYpL3Vs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

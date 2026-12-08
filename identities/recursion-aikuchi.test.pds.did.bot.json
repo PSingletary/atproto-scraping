@@ -1,9 +1,9 @@
 {
 	"did": "did:web:recursion-aikuchi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "D5ZFTV3zJJXZw0W-KaC9W8oU9LfItPNnjiH-2VtiP3s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

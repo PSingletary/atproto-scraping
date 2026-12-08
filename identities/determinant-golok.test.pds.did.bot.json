@@ -1,9 +1,9 @@
 {
 	"did": "did:web:determinant-golok.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "0mLsGdoKeIIDUQoasHzLOjsZxjwjF4ukO_DZiQ3YDtA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

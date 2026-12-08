@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-gunong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "QlxOVZNrbCgMpU86Ua2owCRdNk32yKNdxE_sVY2fNY0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

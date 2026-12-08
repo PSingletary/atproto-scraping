@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isoperimetric-pichangatti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "yeexl_IMC0mudDGqRNqV91ur-vaOSnkS8NbqGoimjXQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

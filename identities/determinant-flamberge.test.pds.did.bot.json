@@ -1,0 +1,9 @@
+{
+	"did": "did:web:determinant-flamberge.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796726105774,
+	"errorAt": null,
+	"hash": "oEzEkR1JnGDV9YYn8DrF24pJJMaU6VfhFU3SBMzfigk",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

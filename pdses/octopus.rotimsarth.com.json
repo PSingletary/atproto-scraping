@@ -1,8 +1,8 @@
 {
 	"url": "https://octopus.rotimsarth.com/",
-	"status": "offline",
-	"version": "0.4.5069",
+	"status": "online",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796140184141
+	"errorAt": null
 }

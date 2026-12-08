@@ -1,8 +1,8 @@
 {
 	"url": "https://cocoon.marin.fyi/",
-	"status": "online",
+	"status": "offline",
 	"version": "cocoon ec9eb18",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796138812682,
-	"errorAt": null
+	"errorAt": 1796727047024
 }

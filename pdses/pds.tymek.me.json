@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.tymek.me/",
-	"status": "offline",
+	"status": "online",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796245446879,
-	"errorAt": 1796629638961
+	"errorAt": null
 }

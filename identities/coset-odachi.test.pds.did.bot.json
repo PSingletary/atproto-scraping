@@ -1,9 +1,9 @@
 {
 	"did": "did:web:coset-odachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "AToqvFuzF4S6cXdeR3DYaBd3WsbRX2NOCj90Qraw6T8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

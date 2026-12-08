@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homotopy-rondel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "qOL5wF2F52YTuXwvvORLv6gjF3ymgJMQNFpACgXg010",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

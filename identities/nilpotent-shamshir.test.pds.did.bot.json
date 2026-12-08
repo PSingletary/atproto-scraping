@@ -1,9 +1,9 @@
 {
 	"did": "did:web:nilpotent-shamshir.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "ut_77_LhSbX5n6Vol47K86V3BeaMOf_gsgCw17OkTn4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

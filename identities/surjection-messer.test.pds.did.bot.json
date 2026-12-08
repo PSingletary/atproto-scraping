@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surjection-messer.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "0v3_wf_pSjVST53HlLaUFWQLlIelk27w0ebzqslUb9E",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

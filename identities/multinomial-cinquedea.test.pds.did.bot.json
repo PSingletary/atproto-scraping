@@ -1,9 +1,9 @@
 {
 	"did": "did:web:multinomial-cinquedea.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "zKZF4w4d1Eh1LHeYJnFy5iKGSP0MscYFtFo43GLfKsU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

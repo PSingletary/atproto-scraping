@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gradient-broadsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "ZZOwpB8FXTnIkWdRoTr8AVNijz8VsO-T5DngROV9O6Y",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

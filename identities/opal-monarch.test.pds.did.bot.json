@@ -1,0 +1,9 @@
+{
+	"did": "did:web:opal-monarch.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796726105774,
+	"errorAt": null,
+	"hash": "nFY9ktVLbZbbZO14t8GA9iEYdRw5g6vVaUobQ3UgpGI",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

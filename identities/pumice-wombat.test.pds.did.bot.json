@@ -1,9 +1,9 @@
 {
 	"did": "did:web:pumice-wombat.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "_suXasFYDzI1fMUDxHyD2oVI1Wp6wNzoaLQRLDjFMeo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gradient-golok-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "DOTtjEdxjrtzY24PtQK7HbWACQ2qHYPBrEaSf7WO0Sc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:axiom-jambiya.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "sRO4CmUaM47kNezsgYHFrLfrtbB1-BSsc3UNHdRlFtM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

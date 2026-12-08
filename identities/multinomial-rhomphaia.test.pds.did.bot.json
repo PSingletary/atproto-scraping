@@ -1,9 +1,9 @@
 {
 	"did": "did:web:multinomial-rhomphaia.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "6fCu1vSQOlk0cIsGgN7sPDLiTFvqCq61eVkTIlDdGHI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

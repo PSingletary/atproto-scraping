@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.snugnook.org/",
-	"status": "online",
+	"status": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795157101712,
-	"errorAt": null
+	"errorAt": 1796727047024
 }

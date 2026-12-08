@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cyclic-bolo.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "5aQgX9jXlidfFoYqlq86ZKslQv1kMDvtMLRXPT_P3bw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

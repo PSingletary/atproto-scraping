@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cardinality-misericorde.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "_8yLCij-7u6xuEnknslVWz0oyd3oK8aQdZ9QnrLsXis",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

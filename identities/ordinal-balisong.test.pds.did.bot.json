@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ordinal-balisong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "24dwE30ufRc-NrwQufQ9iKrFAES-8iaYRXp1J_ccatM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

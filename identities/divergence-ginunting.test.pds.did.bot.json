@@ -1,9 +1,9 @@
 {
 	"did": "did:web:divergence-ginunting.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "YSM-amFnGAFpfY4_9eQ6qDFDyRDDGvf2WphVY67q2R8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

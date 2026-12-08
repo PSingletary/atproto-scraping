@@ -1,9 +1,9 @@
 {
 	"did": "did:web:countable-szabla.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "StoTI1bl8e7nf_qKj7SNgxl-1hBqOmrAuf1-MXagd-4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

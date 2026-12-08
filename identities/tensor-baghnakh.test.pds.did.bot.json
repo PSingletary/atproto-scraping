@@ -1,9 +1,9 @@
 {
 	"did": "did:web:tensor-baghnakh.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "NWgdy3VR96MaaxkbnBPVq00NODe5ycZ88_c25O6GFcc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

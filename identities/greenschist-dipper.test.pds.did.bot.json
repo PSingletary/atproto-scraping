@@ -1,9 +1,9 @@
 {
 	"did": "did:web:greenschist-dipper.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "wFqWhkdJzpK3UW_PYYLObzrgpsmRwpsgZcVArUfL4Fk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

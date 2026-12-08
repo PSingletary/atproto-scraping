@@ -1,9 +1,9 @@
 {
 	"did": "did:web:supremum-takouba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "eBFYqxLit62UHGCjAgHvt5AloznMEU17bNtDoBHe75k",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:galena-indri.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "3hzyokwDUx77ajSvPc6_f9IADKiWGMYBbsc6ZKizFy4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-pugio.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "SHPr66gmTo46hQLcB73SRhGDrLOkp5s2e75OMuo069o",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

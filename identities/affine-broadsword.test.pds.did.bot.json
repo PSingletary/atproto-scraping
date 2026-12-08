@@ -1,9 +1,9 @@
 {
 	"did": "did:web:affine-broadsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796628517958,
-	"errorAt": null,
 	"hash": "Qh47fq9MKg2smgE08zEHU8EyjYpLXQwqnERgVZPVChc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796628517958,
+	"errorAt": null
 }

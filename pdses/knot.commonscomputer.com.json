@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.commonscomputer.com/",
-	"status": "offline",
+	"status": "online",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1787449517441,
-	"errorAt": 1796629638961
+	"errorAt": null
 }
