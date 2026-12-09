@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sheaf-zweihander.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "-gQcPAQ3h0nu8Rh5Ax66wGK1G01xVVOQMn_ibVSS9d8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

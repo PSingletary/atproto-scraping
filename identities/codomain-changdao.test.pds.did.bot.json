@@ -1,9 +1,9 @@
 {
 	"did": "did:web:codomain-changdao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "Z6EXYE8Iq6uDeqr9CalnzWbvhBf2AYV6qQK-G53y3_k",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

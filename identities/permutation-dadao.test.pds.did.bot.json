@@ -1,9 +1,9 @@
 {
 	"did": "did:web:permutation-dadao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "D96JXSFaUj9imCa7U09n_F2Hq1PHsonLFWA-gYHaldE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

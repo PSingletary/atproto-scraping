@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quotient-sica.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "MCq-e29Y6anlEuFHS1IQkWeNlPVqAG1Zcy4u1iIg2LE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:idempotent-kodachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "cI62csstSHClaS3MOB5g3EHJvVimF3fH1ScOlDSZ-P4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

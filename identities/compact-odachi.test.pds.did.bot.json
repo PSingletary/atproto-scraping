@@ -1,0 +1,9 @@
+{
+	"did": "did:web:compact-odachi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796813183393,
+	"errorAt": null,
+	"hash": "DGe0cbBZTH7FUYYMuJuq0FUX3KmWc3lHO2rdiMv2I5w",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

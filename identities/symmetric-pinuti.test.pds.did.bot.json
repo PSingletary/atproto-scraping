@@ -1,0 +1,9 @@
+{
+	"did": "did:web:symmetric-pinuti.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796813183393,
+	"errorAt": null,
+	"hash": "Ljbh2OdAFyIyTr7h_t_7fzEZHIAGMeB2oGY1_pKvwD4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

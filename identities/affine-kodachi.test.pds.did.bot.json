@@ -1,0 +1,9 @@
+{
+	"did": "did:web:affine-kodachi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796813183393,
+	"errorAt": null,
+	"hash": "C0nfZIf3wJL38BsQsSglH8SzKGGfNAmPQR1Te8zKnNI",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

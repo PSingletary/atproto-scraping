@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surjection-backsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "5-PThXujiCpp2VrDIt7AoFqt1OucxtsG02MzHVuDu5Q",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

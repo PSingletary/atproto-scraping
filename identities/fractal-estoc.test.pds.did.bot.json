@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fractal-estoc.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "biLgOI1rFWTdXGf68QMRYsQbmEDv6JEmzL_ZJU1cwM0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

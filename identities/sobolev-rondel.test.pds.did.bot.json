@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sobolev-rondel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "_B2AjgCg0LmeOvWM1l_2qM7MG94rsUtiemUR_8TArHM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

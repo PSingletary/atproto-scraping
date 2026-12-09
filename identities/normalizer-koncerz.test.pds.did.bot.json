@@ -1,0 +1,9 @@
+{
+	"did": "did:web:normalizer-koncerz.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796813183393,
+	"errorAt": null,
+	"hash": "cLKHVjMIeAXAKjuqvrABcktxCXbLg1-fr--XgCGnTAM",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

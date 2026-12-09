@@ -1,0 +1,9 @@
+{
+	"did": "did:web:discriminant-kaiken.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796813183393,
+	"errorAt": null,
+	"hash": "EGajx9ivd1mEgtS1iFjVX6l95I0ljtiKKSbpp9d_fko",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

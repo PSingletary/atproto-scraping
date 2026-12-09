@@ -1,9 +1,9 @@
 {
 	"did": "did:web:derivative-tanto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "EhF4jZT6FtSTv_8ZmMInsNZXzBlK_Nia3v8Fj0TwC0M",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

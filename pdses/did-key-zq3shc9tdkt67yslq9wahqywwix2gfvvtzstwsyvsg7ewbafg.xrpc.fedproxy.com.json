@@ -1,8 +1,8 @@
 {
 	"url": "https://did-key-zq3shc9tdkt67yslq9wahqywwix2gfvvtzstwsyvsg7ewbafg.xrpc.fedproxy.com/",
-	"status": "offline",
+	"status": "online",
 	"version": "socialweb-pds",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792814874189,
-	"errorAt": 1796541118568
+	"errorAt": null
 }

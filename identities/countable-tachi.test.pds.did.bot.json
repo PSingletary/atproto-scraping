@@ -1,9 +1,9 @@
 {
 	"did": "did:web:countable-tachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "LA7dDM5-MldXr9WgmuEjqImWhchMQNY-YpE4Z5Qme-4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

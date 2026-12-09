@@ -1,9 +1,9 @@
 {
 	"did": "did:web:digraph-firangi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "tdU7OMAG2avfo5hgB-NqEdAV72H5yDo6hhlkjKB3ItE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:coset-scramasax.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "A1ZLJBsNgEXffngZuQzS8lX_Dm-nZytXS51UVQAC6Ws",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

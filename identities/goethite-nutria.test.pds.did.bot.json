@@ -1,9 +1,9 @@
 {
 	"did": "did:web:goethite-nutria.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "Omf0HtusUpo1miZOYBJC9MnPQ9ISHIj0v-zW5ADyrdI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

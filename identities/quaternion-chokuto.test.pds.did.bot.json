@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quaternion-chokuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "iavyh9xvx-NX07Zg9gmsLq7XSwXOxd1EsF7n6n8Vrz4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

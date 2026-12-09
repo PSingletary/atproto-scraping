@@ -1,9 +1,9 @@
 {
 	"did": "did:web:locus-yanmaodao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "1epYdDxCVgXlbneD-IHluFGs987MTZEqBOuWh_f71YA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

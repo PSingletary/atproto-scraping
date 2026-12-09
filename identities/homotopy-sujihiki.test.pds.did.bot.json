@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homotopy-sujihiki.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "QKixirYngICenO4iaISrr3b0P9y6Qs5nzBOWkiI-Zj8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

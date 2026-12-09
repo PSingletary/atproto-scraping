@@ -1,9 +1,9 @@
 {
 	"did": "did:web:integral-karambit.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "Uiy7N9SYnWpGEsDlaEDoNw1fWmWGCeNOy4g2Os4QoKA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:opal-linsang.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "Zhmd2Ff-jGEVdZCTpaXsXLysqWhCgzyB_H-TfINZUhc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

@@ -2,7 +2,7 @@
 	"url": "https://group.nbaglivo.dev/",
 	"status": "online",
 	"version": "0.14.0",
-	"inviteCodeRequired": true,
+	"inviteCodeRequired": false,
 	"firstSeenAt": 1796628517958,
 	"errorAt": null
 }

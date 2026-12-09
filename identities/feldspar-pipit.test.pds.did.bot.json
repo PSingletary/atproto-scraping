@@ -1,9 +1,9 @@
 {
 	"did": "did:web:feldspar-pipit.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "sLiNP_JOKM_9IoXS3sBEo_Ohju4kEc8F-7uYi_mk8cg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

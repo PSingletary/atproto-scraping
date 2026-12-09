@@ -1,9 +1,9 @@
 {
 	"did": "did:web:multinomial-anelace.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "oKv961BYd6C9q0wGz4xmNQppeu0iEvY-NPHrF5skrxQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

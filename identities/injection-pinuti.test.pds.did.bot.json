@@ -1,0 +1,9 @@
+{
+	"did": "did:web:injection-pinuti.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796813183393,
+	"errorAt": null,
+	"hash": "zG993gCXmQrvQtIqIeKlyEasV3CQkuLzlvaJFID-TT0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

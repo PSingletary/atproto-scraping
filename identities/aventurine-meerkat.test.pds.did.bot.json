@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aventurine-meerkat.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "-CLayqan7M4hiMxTB3K_13uuj0B73wgKumKCYXxYjqw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-makhaira.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "MWT3O0_HEyy7mb-AYab9vmMjbTfmeCduiSTGGpi2KUk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }

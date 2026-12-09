@@ -1,9 +1,9 @@
 {
 	"did": "did:web:azurite-squirrel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796726105774,
-	"errorAt": null,
 	"hash": "EPLHQdJ0jOI6gQP2L2T5cXdly6I3oEI2ZpBH19cf2EI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796726105774,
+	"errorAt": null
 }
