@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eigenvector-zweihander.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "hu4_0KyvradiSzbntB3tQe0QvmNHjS2IjL5nJ9gq7V4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

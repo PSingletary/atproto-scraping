@@ -1,9 +1,9 @@
 {
 	"did": "did:web:planar-kris.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "mMIEf1CA5f-y9O-nLi71sn6I3lq7OTdYm6iR_aBGA5U",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

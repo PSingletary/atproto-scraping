@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.gnm.dev/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1795935001455,
-	"errorAt": 1795935840029
+	"errorAt": null
 }

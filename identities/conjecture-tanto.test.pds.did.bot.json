@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conjecture-tanto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "SecGKwJIc-xVMoloCzVO1emuZJhm73qsD88ji4NeksY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

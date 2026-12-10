@@ -1,9 +1,9 @@
 {
 	"did": "did:web:clique-yanmaodao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "RYZ3ay6bip-O-NZuairHVZKlzOt2LI4bEGDDsJGBoAE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

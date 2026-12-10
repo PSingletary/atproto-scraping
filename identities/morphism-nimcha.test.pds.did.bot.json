@@ -1,9 +1,9 @@
 {
 	"did": "did:web:morphism-nimcha.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "pUBq1QOxEQzCgzHZo0efoy6Dhq0i4wXreSV_Mox-MXg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

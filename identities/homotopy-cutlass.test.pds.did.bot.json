@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homotopy-cutlass.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "RZjNzA6Fi3g5nbc9j4h8qlQcuJNDo3UYW3dv_yc9SbQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conjecture-dadao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "Ww8Iy2VlVBo958KvGNrkUrudqv5JMRMw-mwbBUFgCYo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

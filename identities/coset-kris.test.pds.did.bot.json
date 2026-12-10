@@ -1,0 +1,9 @@
+{
+	"did": "did:web:coset-kris.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796911164751,
+	"errorAt": null,
+	"hash": "OLk-KqeAjbW6ojBAHM_U-8k7m6D6Av6B0EhUYbKN8D4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

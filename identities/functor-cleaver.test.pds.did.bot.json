@@ -1,9 +1,9 @@
 {
 	"did": "did:web:functor-cleaver.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "iTm7oNWG5EmWj0OxAbiVRSYH6XRJpzwT0nnVV_hVeXc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

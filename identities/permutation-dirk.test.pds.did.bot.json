@@ -1,9 +1,9 @@
 {
 	"did": "did:web:permutation-dirk.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "rJc_QQAFH8C0cdvIkG2hEQMIrr0vyKbEghoKs3mvZEE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

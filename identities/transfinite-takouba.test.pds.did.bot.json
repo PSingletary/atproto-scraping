@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transfinite-takouba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "2lvRr9vHpbP7QtskpPjWt3LAHNvil3s7iQ3qafanBBs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

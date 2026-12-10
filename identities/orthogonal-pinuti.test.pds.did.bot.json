@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orthogonal-pinuti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "Et4wE4iAxbIsPB0LLqzeqrK0Xhq-Re_-EvhgL-p339Y",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

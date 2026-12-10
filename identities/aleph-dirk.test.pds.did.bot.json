@@ -1,0 +1,9 @@
+{
+	"did": "did:web:aleph-dirk.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796911164751,
+	"errorAt": null,
+	"hash": "DLJZLvRFx37n7i00rO-H6htFWdouM0zIoiVIqGCeLB0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

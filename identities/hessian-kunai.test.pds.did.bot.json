@@ -1,0 +1,9 @@
+{
+	"did": "did:web:hessian-kunai.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796911164751,
+	"errorAt": null,
+	"hash": "2aQVMintfxKiLNW8XIFZwqNqg9gXDEHfmF5k8N9zhrg",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

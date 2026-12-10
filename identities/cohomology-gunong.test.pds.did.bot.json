@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cohomology-gunong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "-jSp5T5nDQg-NKpAc_dFJldE7RdA19O-6-qCaNLjAuc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

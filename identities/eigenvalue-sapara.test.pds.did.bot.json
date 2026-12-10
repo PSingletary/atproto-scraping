@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eigenvalue-sapara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "W9vSBSHYFL6I60G41F-iu5jmIS9HWCS54RHR56z2aUc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

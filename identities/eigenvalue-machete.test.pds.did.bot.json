@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eigenvalue-machete.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "QWloejU9Q_SjK4ucU2k5H8faVhTzHoaOWqHaU_4b_tA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

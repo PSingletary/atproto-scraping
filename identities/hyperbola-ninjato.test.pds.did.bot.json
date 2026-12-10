@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hyperbola-ninjato.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "W4Ixr5KsXHziA_AsTm79IlPSXLx0YMONLp88k6EQaZc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:codomain-montante.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "SS6yXH1mKXwu3dC3usveKLFDyNAHu2dHNVLh8xYU4LY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

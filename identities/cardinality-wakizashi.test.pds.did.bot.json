@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cardinality-wakizashi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "jONAdxHWdTH4K5slUdK1ZWg1bFBMsn7Nt3Ph0D55i3A",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

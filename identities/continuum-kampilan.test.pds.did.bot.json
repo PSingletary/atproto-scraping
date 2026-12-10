@@ -1,9 +1,9 @@
 {
 	"did": "did:web:continuum-kampilan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "XIz2kFoz-tmTSuHdV_olovKPSMqRBwnCsW3EiB4XdB8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homology-odachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "1XyZC3idXhGIWWQLZKJiwrreTZR0MCiDFdcjXQ-jgsE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

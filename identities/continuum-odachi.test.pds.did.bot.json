@@ -1,9 +1,9 @@
 {
 	"did": "did:web:continuum-odachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "WqZMtISlIvn9q2rijd7fH__v68Ds2PckDwMCjK3nloY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

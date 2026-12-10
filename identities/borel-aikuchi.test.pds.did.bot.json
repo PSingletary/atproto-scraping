@@ -1,9 +1,9 @@
 {
 	"did": "did:web:borel-aikuchi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "YzU3c1zYNfuCOnD5wP8bCnKThjIpYXpgm1f53e-5vuE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:radical-nakiri.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "2Owi01frMvyQ4TAbfaKM5F2kCQa2l9rHNqtPDN33leg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

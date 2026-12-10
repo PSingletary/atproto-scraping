@@ -1,0 +1,9 @@
+{
+	"did": "did:web:idempotent-baselard-2.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796911164751,
+	"errorAt": null,
+	"hash": "JPQc56HOsZ2Fope_wy9F0SRAG6Q9rysQkZ-xcTj9BeA",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

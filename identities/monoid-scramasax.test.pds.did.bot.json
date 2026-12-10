@@ -1,9 +1,9 @@
 {
 	"did": "did:web:monoid-scramasax.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "-q-RTqmnZoRktsmPKOgzAl2IUNgFWuz1jQILuoUAV8k",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

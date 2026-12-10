@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-kodachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "Rov9G2cg7hLhhD8146m8j15cnD5KF727gQ-onCFyjZE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

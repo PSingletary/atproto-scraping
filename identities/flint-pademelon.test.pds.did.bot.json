@@ -1,9 +1,9 @@
 {
 	"did": "did:web:flint-pademelon.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "oT8FnfkTQKYjJ1niAF53PY0uVx0hQ9iEaFmI3_AYc5Q",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

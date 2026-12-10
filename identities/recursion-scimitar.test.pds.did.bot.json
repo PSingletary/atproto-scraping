@@ -1,9 +1,9 @@
 {
 	"did": "did:web:recursion-scimitar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "ItzN81z7_9_jbKYrmnvvwl_zqAWxBwr1GDzBNijCATY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

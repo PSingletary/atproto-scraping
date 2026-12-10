@@ -1,0 +1,9 @@
+{
+	"did": "did:web:scalar-kukri.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796911164751,
+	"errorAt": null,
+	"hash": "GXNBa5rKTjZ4pbCpvW75tJk6NJjUhotXDU90SPoUB64",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

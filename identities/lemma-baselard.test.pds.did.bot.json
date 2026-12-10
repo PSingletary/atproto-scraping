@@ -1,9 +1,9 @@
 {
 	"did": "did:web:lemma-baselard.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "v6VUUW38oW12LSGDhh5pi7UMu85Bwu64xg36njFKEpI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

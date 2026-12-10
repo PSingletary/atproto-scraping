@@ -1,9 +1,9 @@
 {
 	"did": "did:web:induction-misericorde.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "66fD6wwE-MJ-3ITPPiKg8YPgJI2tOtODZ6gnVzpMmE4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sheaf-khanda.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "zyusYiV4rxqpYfCGd1R9llgADCaqJuYUqqZ2XdoLPqw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

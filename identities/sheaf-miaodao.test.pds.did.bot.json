@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sheaf-miaodao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "X3lC4bIF_sOD7PwCw0VXMo58j1DXcCyKuD8uQcBJDeg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

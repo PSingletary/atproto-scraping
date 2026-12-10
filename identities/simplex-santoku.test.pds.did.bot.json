@@ -1,0 +1,9 @@
+{
+	"did": "did:web:simplex-santoku.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796911164751,
+	"errorAt": null,
+	"hash": "aGz7nXNUaSJckiyKvwOhkr9nywgT4APngJgLlnHnE6s",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

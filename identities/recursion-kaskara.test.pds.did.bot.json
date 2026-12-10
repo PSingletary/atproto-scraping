@@ -1,9 +1,9 @@
 {
 	"did": "did:web:recursion-kaskara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "4U9KXse8m-DWBIVE1s8Ci4QOdFnzmsrkdfj0FicOolU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

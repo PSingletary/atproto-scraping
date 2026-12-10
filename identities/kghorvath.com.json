@@ -1,9 +1,9 @@
 {
 	"did": "did:web:kghorvath.com",
-	"status": "online",
+	"status": "offline",
 	"hash": "gayMZynd_2ZyE4TI9Pe5gUrCG1TeiW4ArYbreRHAku8",
 	"pds": "https://atproto.sathani.com/",
 	"labeler": null,
 	"firstSeenAt": 1788927041062,
-	"errorAt": null
+	"errorAt": 1796911164751
 }

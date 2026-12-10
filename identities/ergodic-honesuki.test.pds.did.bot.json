@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ergodic-honesuki.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "HY5iYzsUYhx9rVSd3Nw1dMTcelUXCNKKsDmXgdUA7T0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transfinite-deba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "OO5SB4lLfjYx4f7uNmy18Zw14pJgXLi90Nzsi9NF1WA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

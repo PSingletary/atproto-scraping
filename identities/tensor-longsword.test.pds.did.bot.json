@@ -1,9 +1,9 @@
 {
 	"did": "did:web:tensor-longsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "JoIEwTGDL4EANvAUe3L8DxTH_YowVbZiPZrsqKHi3-4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

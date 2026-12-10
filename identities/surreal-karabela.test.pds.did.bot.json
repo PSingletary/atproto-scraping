@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-karabela.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "E_GBIjO4H4UWGczNp7vU_as-REz7e0YnyXVGHciKT_k",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

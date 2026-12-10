@@ -1,9 +1,9 @@
 {
 	"did": "did:web:dunite-gerbil.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "IeaOBJsQaMqkt86d3fwnj-RuoMpIEnUW3f12KYNhsYk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

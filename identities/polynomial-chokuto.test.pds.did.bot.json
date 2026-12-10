@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polynomial-chokuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "tj2bDYVy8Ht5ilDY2aGC005KFld3r8ZH6MFYWxAIwVE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

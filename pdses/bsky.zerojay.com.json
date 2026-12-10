@@ -1,8 +1,8 @@
 {
 	"url": "https://bsky.zerojay.com/",
-	"status": "offline",
-	"version": "0.4.6000",
+	"status": "online",
+	"version": "0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796629638961
+	"errorAt": null
 }

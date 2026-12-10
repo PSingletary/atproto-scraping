@@ -1,0 +1,9 @@
+{
+	"did": "did:web:cyclic-stiletto.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796911164751,
+	"errorAt": null,
+	"hash": "pB77HmQ1Hx0oJ3K4LeNGGxOQwUw_CQeMh0-FCt7-wl8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

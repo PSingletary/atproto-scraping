@@ -1,9 +1,9 @@
 {
 	"did": "did:web:permutation-anelace.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "jf9VOZ3F652_X3Q2j6xzix0W9ITq6KYJWRnRCObF-Gk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

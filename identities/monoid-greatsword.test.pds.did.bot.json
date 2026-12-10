@@ -1,9 +1,9 @@
 {
 	"did": "did:web:monoid-greatsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "ELRwxlVeS7UZEtH7FGyu344KV8pSowWMuL3TZCy68AM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

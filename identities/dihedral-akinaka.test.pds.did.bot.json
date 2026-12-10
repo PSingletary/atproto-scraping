@@ -1,9 +1,9 @@
 {
 	"did": "did:web:dihedral-akinaka.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "W7dpN82uY5ATdKOtqdnWSE1ZGVbS2EV_69x0EU9R2V0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

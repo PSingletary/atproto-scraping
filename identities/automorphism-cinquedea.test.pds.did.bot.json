@@ -1,9 +1,9 @@
 {
 	"did": "did:web:automorphism-cinquedea.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "hbyaa3fWiwcb5m4hcuPKuCkYPAz75oKU4p4q-eQIKtQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }

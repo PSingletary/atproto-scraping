@@ -1,9 +1,9 @@
 {
 	"did": "did:web:involution-stiletto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796813183393,
-	"errorAt": null,
 	"hash": "o5sfmv4mDmojfRMlXuYSkh7YsB9PvAoA_M5Q8-n2pe8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796813183393,
+	"errorAt": null
 }
