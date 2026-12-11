@@ -1,9 +1,9 @@
 {
 	"did": "did:web:radical-rhomphaia.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "uMJiMTs5q0WZXXk7R8gZs3iFWApLiEG9SOxHLOBi7pk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

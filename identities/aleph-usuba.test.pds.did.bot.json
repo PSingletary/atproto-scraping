@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aleph-usuba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "q_RH_edFhiF8aWu54p5LnGs9m5dw0dNtWoeWk99rJBs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

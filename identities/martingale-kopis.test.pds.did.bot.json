@@ -1,9 +1,9 @@
 {
 	"did": "did:web:martingale-kopis.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "bnHfDuOmR0SU1R1san9uHaYFBNxm90tPemHWtWMx2eo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

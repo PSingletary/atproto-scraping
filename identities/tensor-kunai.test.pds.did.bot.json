@@ -1,9 +1,9 @@
 {
 	"did": "did:web:tensor-kunai.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "jcJAZilhR7Nh8jQbu2s37L2dd-oJHVk143u52fQ6i1Q",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polynomial-kampilan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "1k_8d0XApQRyijZ8nUlPJTWV8doY2kxLz6v9hKHt6n0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:abelian-backsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "68uq9CVh-ADEuAULJYSdYe6sTj4DMKe_gFCAjpYHpEk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

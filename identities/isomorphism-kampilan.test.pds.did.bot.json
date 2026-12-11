@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isomorphism-kampilan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "x_YIjONwcoZ3t6I_BqXyWe2h4QMGkLwi4Diedh794l0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

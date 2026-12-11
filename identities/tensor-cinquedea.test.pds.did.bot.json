@@ -1,9 +1,9 @@
 {
 	"did": "did:web:tensor-cinquedea.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "eNVs6ApOtyvl-fyDBV939l8OfTRlnIxsjkJNWHspmVg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

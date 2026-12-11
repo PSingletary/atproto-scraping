@@ -1,9 +1,9 @@
 {
 	"did": "did:web:injection-gyuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "4ayLrGNkIsOYPJLawrEs0dUlE-uYKK1iZ8iWNKqyr48",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

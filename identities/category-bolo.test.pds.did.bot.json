@@ -1,9 +1,9 @@
 {
 	"did": "did:web:category-bolo.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "HaaNkPrmKLi-r8m7WcjVkHqi8lRt6OzDDqIZ3fmcLKo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

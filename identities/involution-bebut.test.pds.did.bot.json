@@ -1,9 +1,9 @@
 {
 	"did": "did:web:involution-bebut.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "RNw07NR6EPXILR7y47RpWjDGez1XvsU5c2scLxnnsu4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sheaf-shashka.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "zxtmwvKAEHM5AP87iQwdquw8qM9qKi5tEsgsY2dXX3A",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

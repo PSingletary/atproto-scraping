@@ -1,9 +1,9 @@
 {
 	"did": "did:web:permutation-pata.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "f9WJrG4bwoJlN1dmJm0UfWgjKx4wj1_Y9_oPlv37ugM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

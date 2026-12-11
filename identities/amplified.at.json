@@ -1,8 +1,8 @@
 {
 	"did": "did:web:amplified.at",
 	"status": "offline",
-	"hash": "GUCR9uW7z6zzW7bO_fYOV6fvZVZjiN5PFlqC8KClErI",
-	"pds": "https://repo.works/",
+	"hash": "1xGajHQPuSBzlnGrwoQHCWvVKGVpF1FvtpgrcNg74xY",
+	"pds": "https://amplified.at/",
 	"labeler": null,
 	"firstSeenAt": 1784853874661,
 	"errorAt": null

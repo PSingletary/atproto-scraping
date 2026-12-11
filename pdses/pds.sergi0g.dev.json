@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.sergi0g.dev/",
-	"status": "offline",
+	"status": "online",
 	"version": "cocoon v0.15.2-0-gf86d791",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796540096102,
-	"errorAt": 1796912110232
+	"errorAt": null
 }

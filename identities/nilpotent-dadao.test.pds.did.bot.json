@@ -1,9 +1,9 @@
 {
 	"did": "did:web:nilpotent-dadao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "OK7Mvnq0C3ooQK1VPra-HK7U3u1ZwsSMkjZ6qfRWGsA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

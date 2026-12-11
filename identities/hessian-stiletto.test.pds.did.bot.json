@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hessian-stiletto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "HX8pNaX40lGd5-qVqnJgGAR1dmWXn2W7AXC7gZC9DKo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

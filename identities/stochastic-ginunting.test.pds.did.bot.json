@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-ginunting.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "veWzGMaONdIhicCSGO0QuqLxmWWTDZ3rPY2LN8WMgCA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:projective-katzbalger.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "pkajNkHBnCMpbOr1OoqCJO1PqJ3V9B469GIOa0RX_no",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

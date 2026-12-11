@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isoperimetric-kopis.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "c8oosudxCbUtwGahO6mJvjK5l4f762LiIdaJQW2ZYQ0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

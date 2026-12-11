@@ -1,9 +1,9 @@
 {
 	"did": "did:web:dw-beta.skeetcentral.com",
-	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
+	"status": "offline",
 	"hash": "n0R-W8CJaBnBtgEIcYeLY2LrhuDU0ccSkKts6xhmP6A",
 	"pds": "https://pds-production-153f8788.up.railway.app/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": 1796999677796
 }

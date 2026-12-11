@@ -1,0 +1,9 @@
+{
+	"did": "did:web:affine-sica.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796999677796,
+	"errorAt": null,
+	"hash": "0Mjb31-w1JVsM1CH9FL4e2eiaaQnZSbWnU2XotybxQY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

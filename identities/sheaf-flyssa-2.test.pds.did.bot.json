@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sheaf-flyssa-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "Hmnudw64k7AwLsdDwyr9_0mYC9I3V1snryM3nDE7OeM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

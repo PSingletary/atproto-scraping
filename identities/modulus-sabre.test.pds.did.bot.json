@@ -1,9 +1,9 @@
 {
 	"did": "did:web:modulus-sabre.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "qJmr2fZDnMBdpAk3lwSU_W1QlACeONI3GSxG36KShWI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

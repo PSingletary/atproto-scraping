@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gradient-balisong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "htmY4ZhcpZk4cu3qgrnb79P04tBJJULnrX6yup2C23c",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

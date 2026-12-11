@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbit-misericorde.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "hTEFG5mGz4Ev6sUZoCj6mkL-I8dxRmvO4opjSBg3d4E",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

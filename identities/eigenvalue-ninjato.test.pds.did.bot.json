@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eigenvalue-ninjato.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "3U8EKy4hsYbDIVA0L_yr_0KjHDzx_oAtyGYHJO9ppSE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

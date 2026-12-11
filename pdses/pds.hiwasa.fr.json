@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.hiwasa.fr/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791437635863,
-	"errorAt": 1796912110232
+	"errorAt": null
 }

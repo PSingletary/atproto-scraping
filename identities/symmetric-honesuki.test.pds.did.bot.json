@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-honesuki.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "ulVXKCO8b9pLRpQxzzKAdRYoXrVnO86l5HxYbI4j5h8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

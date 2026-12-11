@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbit-khopesh.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "JSQvX9BpC6ia5LnmgvtuULve9pA5rK2bcuYT8XHrMZg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

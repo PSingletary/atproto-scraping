@@ -1,9 +1,9 @@
 {
 	"did": "did:web:dw-alpha.skeetcentral.com",
-	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
+	"status": "offline",
 	"hash": "9Ub1qCQxCQo24O4-MSNp37qt2p-_4DnGAAVBnYmG948",
 	"pds": "https://skeetcentral.com/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": 1796999677796
 }

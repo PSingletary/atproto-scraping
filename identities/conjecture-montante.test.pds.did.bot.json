@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conjecture-montante.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "8gnqhV9rrhZ3m51O5rNWRyD_WCbQJqB9gU6BuiYVhco",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

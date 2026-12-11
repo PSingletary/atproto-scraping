@@ -1,0 +1,9 @@
+{
+	"did": "did:web:borel-anelace.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796999677796,
+	"errorAt": null,
+	"hash": "LluZYyf8GTVorYxMB40Y8rTlgXlnnOILbF3lkZ2FFXM",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

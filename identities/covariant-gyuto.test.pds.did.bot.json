@@ -1,0 +1,9 @@
+{
+	"did": "did:web:covariant-gyuto.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796999677796,
+	"errorAt": null,
+	"hash": "HBq-aVbcsIsjjbeXnEORh7Iw0kAEzNk8TvYEFY7dtXw",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

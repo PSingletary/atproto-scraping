@@ -1,9 +1,9 @@
 {
 	"did": "did:web:injection-changdao-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "p7Qw_MTkc4qUrIFxKzf3ZuoKO1HuTkVCJVrCzzq5zho",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://at.hanna.lol/",
-	"status": "online",
+	"status": "offline",
 	"version": "cocoon v0.15-0-gec9eb18",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795243077275,
-	"errorAt": null
+	"errorAt": 1797000864079
 }

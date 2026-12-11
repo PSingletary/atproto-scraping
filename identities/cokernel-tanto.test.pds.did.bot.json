@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cokernel-tanto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "ZlNSjj2RwESLbbmguaxQN54XLs6ugg2G2D5_fV55QT4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

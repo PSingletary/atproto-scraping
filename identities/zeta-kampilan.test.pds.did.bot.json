@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-kampilan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "XT306sy6r2y8d48zD48OuknMLtjx4AToZRvqfvnJjJM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

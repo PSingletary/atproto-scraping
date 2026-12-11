@@ -1,9 +1,9 @@
 {
 	"did": "did:web:centralizer-sica.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "peqEXb4iTP0yCbJD1zJi1oTcYtYnb9Eek0OUKXWOIvg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

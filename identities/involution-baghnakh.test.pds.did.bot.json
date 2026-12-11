@@ -1,9 +1,9 @@
 {
 	"did": "did:web:involution-baghnakh.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "UmEC-0FQN4ENSikpXq1e0EJMnCVVrRE-Y1O_kAPWfxs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

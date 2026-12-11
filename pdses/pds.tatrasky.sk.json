@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.tatrasky.sk/",
 	"status": "online",
-	"version": "0.5.52",
+	"version": "0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792988052804,
 	"errorAt": null

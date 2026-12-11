@@ -1,9 +1,9 @@
 {
 	"did": "did:web:divergence-katar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "xmvuVepO3jF7FrH-4s6aM61gDIhWUu24IjTCw42tBMA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

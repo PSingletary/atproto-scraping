@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conjecture-kalis.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "UW15YaRL3QRAYyy94ZO85wg4LvQgmgoNUbSe5H6VtKs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

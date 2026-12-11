@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hermitian-sica.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "DiwlDzhjei63kG4G3DWRwWsTIms670rtfw6Go_XE6-w",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.meowy.tech/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796540096102,
 	"errorAt": null

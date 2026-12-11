@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quaternion-zweihander.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "yBAGPcsiiNvLXJVmTNSiqd8oOfO-bS2i9Z9tvxgrgcs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

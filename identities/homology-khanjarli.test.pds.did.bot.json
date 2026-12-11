@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homology-khanjarli.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "wMRVOFu2_XW7VZjMqFC4NSU3N5oWgPycl_Oir-gElxk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

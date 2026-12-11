@@ -1,9 +1,9 @@
 {
 	"did": "did:web:contravariant-espadon.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "IhmY3pL_-v0sg9Rz6B8LlSyL8VFkPgJJyNbZ5FrZNGs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

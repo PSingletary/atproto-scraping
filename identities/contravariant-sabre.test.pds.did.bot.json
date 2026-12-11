@@ -1,9 +1,9 @@
 {
 	"did": "did:web:contravariant-sabre.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "lxmT78L7z_5Crp6Rio-H-_NGS2Y8xtapWQfezv6GFQk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ordinal-nakiri.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "s74EPx8bztMRYWkoZt-Qr-IghLbbyMGOXJgeG4311K8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

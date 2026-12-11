@@ -1,9 +1,9 @@
 {
 	"did": "did:web:lemma-rondel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "B4ggmNC02U5AE17UTeeWkqiIbY3hyrpdctatNUQhMxc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

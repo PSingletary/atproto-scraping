@@ -1,9 +1,9 @@
 {
 	"did": "did:web:euclidean-shashka.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "kqH2lhXvOCioXXMPraBV4p-2INs9qe785YSK7CVTJSU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

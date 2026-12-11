@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quotient-machete.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "iGUyCWm8db0BOUFgtbpJ4fM3XtVIUp1fcHqQo6sgO3w",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ergodic-hamidashi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "NIVKhuywr1wZ3fob7SAKOeK6Vy-aCJ1e8vco7r_c7Bo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

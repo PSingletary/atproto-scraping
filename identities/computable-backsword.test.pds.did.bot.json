@@ -1,9 +1,9 @@
 {
 	"did": "did:web:computable-backsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "wkTSa-bhSyiJsiDtpTQ4pHz8HkzOipyrV1keXHnT69s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

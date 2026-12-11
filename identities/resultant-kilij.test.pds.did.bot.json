@@ -1,9 +1,9 @@
 {
 	"did": "did:web:resultant-kilij.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "0YFiub8bfq-mSovZSYC_cUpqxvIdKSGnI34REFezUpw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

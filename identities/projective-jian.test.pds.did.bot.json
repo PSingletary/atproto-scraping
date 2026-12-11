@@ -1,9 +1,9 @@
 {
 	"did": "did:web:projective-jian.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "6FzihPsDuOdBVxxo4MaOm-7y9PujG-JCfoAx4P-DXfo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

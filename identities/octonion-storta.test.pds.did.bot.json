@@ -1,9 +1,9 @@
 {
 	"did": "did:web:octonion-storta.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "YRCsGS9bABhmy1TT7OjqCrbqjglm2YzvBJJX34uVzUQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:covariant-bunka.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "ib6UHH2lmyqirqIu4MHunfT1AyfPFoGbawTxTG_Yin8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

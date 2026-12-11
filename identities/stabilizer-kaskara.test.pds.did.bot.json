@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-kaskara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "XG1tfpaAJVSOYac3ckysSYi24DOYIjEGBqjR_QDz1DM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conic-poniard.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "x7JqbWEG0sQttROxQxlZx1VYa7yWM4sXb9EXJ-ZasBo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

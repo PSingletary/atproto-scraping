@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fractal-jambiya.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "dd-1woX690heJ5SLwZiVpj95Ue49KcGMMm1IhR1Xrts",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.heizle.net/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796813183393,
-	"errorAt": null
+	"errorAt": 1797000864079
 }

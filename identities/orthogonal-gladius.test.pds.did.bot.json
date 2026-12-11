@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orthogonal-gladius.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "_H6Qes8DXr0hic31jPCY5WOvl9NC_aQaVGLqI1kSNxE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

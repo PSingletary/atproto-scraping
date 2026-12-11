@@ -1,9 +1,9 @@
 {
 	"did": "did:web:codomain-harpe.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "2OD6ritwTJIh-UCaBrDnMkYXmt4FBX2EaNeCL4wRTi4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

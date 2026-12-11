@@ -1,8 +1,8 @@
 {
 	"url": "https://trunked.at/",
-	"status": "online",
+	"status": "offline",
 	"version": "v0.1.16-40052856",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1790050872481,
-	"errorAt": null
+	"errorAt": 1797000864079
 }

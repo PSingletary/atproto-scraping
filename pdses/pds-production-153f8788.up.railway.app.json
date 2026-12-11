@@ -1,8 +1,8 @@
 {
 	"url": "https://pds-production-153f8788.up.railway.app/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796911164751,
-	"errorAt": null
+	"errorAt": 1797000864079
 }

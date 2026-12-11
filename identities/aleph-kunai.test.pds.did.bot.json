@@ -1,0 +1,9 @@
+{
+	"did": "did:web:aleph-kunai.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796999677796,
+	"errorAt": null,
+	"hash": "VKx0i6uKNslpT-OjrnRWPCHFk2P87hteT43UgMGTuWM",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

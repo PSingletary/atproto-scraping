@@ -1,9 +1,9 @@
 {
 	"did": "did:web:euclidean-odachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "WTdzLqLmy2h3d6l_ChHYXEOjYr5VJbLu5ccdj9fJBv0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }

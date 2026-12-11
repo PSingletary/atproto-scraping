@@ -1,9 +1,9 @@
 {
 	"did": "did:web:computable-gyuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796911164751,
-	"errorAt": null,
 	"hash": "Gx-os1T8C7oKxljT0xQy2VTk_2xJcD-sKsyJ8rokqow",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796911164751,
+	"errorAt": null
 }
