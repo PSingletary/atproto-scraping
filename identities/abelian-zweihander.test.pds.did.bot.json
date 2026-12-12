@@ -1,9 +1,9 @@
 {
 	"did": "did:web:abelian-zweihander.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "Iq08QrMLO0pXfUyRGY5Fm5kPMZdKBaXYsYi4iIGufr0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

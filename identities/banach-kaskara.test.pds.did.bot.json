@@ -1,9 +1,9 @@
 {
 	"did": "did:web:banach-kaskara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "jCogTSFsBPpWeBK8jYf1tknKk_5lV6L1MPT8SRZiHbw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

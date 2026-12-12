@@ -1,9 +1,9 @@
 {
 	"did": "did:web:genus-kodachi-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "TN2Cw_6x1fHGZIoeRSMyzlKfjyeql6sBuRSocBIaFOo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

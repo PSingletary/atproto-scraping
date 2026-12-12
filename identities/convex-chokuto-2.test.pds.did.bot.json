@@ -1,9 +1,9 @@
 {
 	"did": "did:web:convex-chokuto-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "rizojy5HqpnRDU4w9nHGvyqiX3Pem2zQqLuYAzzrg7k",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

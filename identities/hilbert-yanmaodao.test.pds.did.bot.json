@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hilbert-yanmaodao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "3XR5xXpd1hUttwQE0R0zC13tFtQalkigof-s7aj3yBM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

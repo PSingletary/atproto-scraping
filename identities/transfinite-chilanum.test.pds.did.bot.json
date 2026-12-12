@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transfinite-chilanum.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "CXugg77KZ_XpWHii42DnHrf56kFLE2PezHdeTVKGZOI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

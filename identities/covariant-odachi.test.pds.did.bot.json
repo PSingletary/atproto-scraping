@@ -1,9 +1,9 @@
 {
 	"did": "did:web:covariant-odachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "ZM21INQWHTRj6YTvm8-H0sOXfZB3u9fV-xmZR5NDtLg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

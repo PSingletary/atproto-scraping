@@ -1,9 +1,9 @@
 {
 	"did": "did:web:codomain-pugio.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "T1Vsynrt8wxWhdWWlkQtsH_9bpnoqB6xE7iVMwwhotE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

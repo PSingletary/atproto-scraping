@@ -1,9 +1,9 @@
 {
 	"did": "did:web:corollary-nimcha.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "1ujGcBgIq1uSyyFxFPhbFZlY74JT8Gqk41St_wcValU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

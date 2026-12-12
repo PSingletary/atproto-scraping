@@ -1,9 +1,9 @@
 {
 	"did": "did:web:simplex-liuyedao-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "AMaluVVMLqDdCL8EpICWtkNa_-jpTXJ5nHglWrVu6Xg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

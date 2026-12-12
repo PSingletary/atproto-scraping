@@ -1,9 +1,9 @@
 {
 	"did": "did:web:alternating-dusack.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "xx7fCHkOov7wOiUMXKia56-zYQaDFtAp9udbO35i8xg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

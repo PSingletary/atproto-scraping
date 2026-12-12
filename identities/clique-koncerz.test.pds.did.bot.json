@@ -1,9 +1,9 @@
 {
 	"did": "did:web:clique-koncerz.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "ApV0PEzMCjVIZO1pINEz_8850ER7GkMw6zJE1CZaAig",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

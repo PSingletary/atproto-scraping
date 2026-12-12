@@ -1,0 +1,9 @@
+{
+	"did": "did:web:injection-firangi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797085454909,
+	"errorAt": null,
+	"hash": "QmBeT8RJVq23yNh_5ErZIH9xSIOX6J898kJWt96atpY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

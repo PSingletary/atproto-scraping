@@ -1,0 +1,9 @@
+{
+	"did": "did:web:cyclic-sica.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797085454909,
+	"errorAt": null,
+	"hash": "bb0eVDqYME1PsbqKJf611K6jh9oNdsyS3BNUMz8YWvc",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

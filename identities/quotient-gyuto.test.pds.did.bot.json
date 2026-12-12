@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quotient-gyuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "DPWlwEU_5udoIocJvDZZdK2q7zHYNTq_67RMbOpMMMU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

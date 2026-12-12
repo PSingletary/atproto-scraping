@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quaternion-anelace.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "jyIWl-aCpYJRAamCKAbitK92Po5TNyn5HfbFqTJ0JXM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

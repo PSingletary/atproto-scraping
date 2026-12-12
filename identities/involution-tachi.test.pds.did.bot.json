@@ -1,9 +1,9 @@
 {
 	"did": "did:web:involution-tachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "nDmR8atIbcTiHHAaWzxkicC5vsUvZpz-RXU4dhT3jbE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

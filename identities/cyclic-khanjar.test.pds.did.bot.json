@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cyclic-khanjar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "cvyRDL3n4IRd_dKyEHEdc4EdoqsWLFuyflB_HdK_p00",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

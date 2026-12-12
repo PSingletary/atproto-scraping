@@ -1,0 +1,9 @@
+{
+	"did": "did:web:affine-kaiken.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797085454909,
+	"errorAt": null,
+	"hash": "KKsvuiREDMxqIKTxX2FCTMewUOlPp4pQ4y8hUqXRBW4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

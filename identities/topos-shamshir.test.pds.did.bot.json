@@ -1,9 +1,9 @@
 {
 	"did": "did:web:topos-shamshir.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "6ASOGfkF9PMivgvgcLhrP3d-_G5eJu0GvA1P81A1oXQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

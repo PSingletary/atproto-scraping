@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-espadon.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "0zge5S9NVtEVQSYmgNWepeAEY5w2nOgmpC3D4npE6Vk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

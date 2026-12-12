@@ -1,0 +1,9 @@
+{
+	"did": "did:web:borel-yataghan.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797085454909,
+	"errorAt": null,
+	"hash": "bCK5QZgmuBJPZ0FH83lAwGMOUUbGCbmM51ucKCWOiP8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

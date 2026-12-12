@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hessian-kaskara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "GS7I78APJc2Yuu8jzc-esBxFM15ufnYDqSHWjQBagEA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

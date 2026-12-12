@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.atchan.net/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "0.4.6000",
+	"inviteCodeRequired": false,
 	"firstSeenAt": 1794721940554,
-	"errorAt": 1796629638961
+	"errorAt": null
 }

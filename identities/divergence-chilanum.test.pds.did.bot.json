@@ -1,9 +1,9 @@
 {
 	"did": "did:web:divergence-chilanum.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "7n3UDIi3EPVNx1eAW_cJMroL2NTRxSF9D6T3jMq82bI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

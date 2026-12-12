@@ -1,9 +1,9 @@
 {
 	"did": "did:web:jacobian-shotel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "sg6uOS3HTix_0VTHhAslZ5ryTL65OwgT9YjPoTpAwDk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eigenvalue-flyssa.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "JA4igNBjZGhrJMyxQOrYwTlWME4hEvw7HbPSmEnptl0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

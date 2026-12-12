@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hermitian-stiletto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "S-l3Xua8rJDv0CuCXsS_pv9k27arMmJ__FziZoDR1fo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

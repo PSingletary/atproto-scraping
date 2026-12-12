@@ -1,9 +1,9 @@
 {
 	"did": "did:web:euclidean-sica.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "VcQG0jy571lA90wXdrII5GC8nYhIdWrkJNqCWObXUX8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

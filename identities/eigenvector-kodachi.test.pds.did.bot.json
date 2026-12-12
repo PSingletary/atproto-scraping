@@ -1,0 +1,9 @@
+{
+	"did": "did:web:eigenvector-kodachi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797085454909,
+	"errorAt": null,
+	"hash": "MVBSPTM6iW9taqMC7y27ux1aSTThCB7bO3OEyvdexV4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

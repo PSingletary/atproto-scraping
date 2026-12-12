@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symplectic-katzbalger.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "z_ZTenxbFla1Z-BVN5KfAk1YxjOA2rYRIAJkAif8Z1s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

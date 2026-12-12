@@ -1,9 +1,9 @@
 {
 	"did": "did:web:integral-anelace.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "Q-GCUoGOklnzNHWR73Xxw1ys-T5rgpxD7x7RQo73mNM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

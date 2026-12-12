@@ -1,9 +1,9 @@
 {
 	"did": "did:web:nilpotent-kilij.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "RTstCIBbQTQcn6vCRSLqgxmrALb7Rob19DlfaGicHbk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }

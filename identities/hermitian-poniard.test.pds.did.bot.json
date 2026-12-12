@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hermitian-poniard.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796999677796,
-	"errorAt": null,
 	"hash": "en3GCEUvatawgGImJ4oXk8dAB6BfEtZfEHi1uQkJz0g",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796999677796,
+	"errorAt": null
 }
