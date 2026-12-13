@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.numina.systems/",
 	"status": "online",
-	"version": "cocoon v0.15-0-gec9eb18",
+	"version": "cocoon v0.15.3-0-g505ae7e",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788407879418,
 	"errorAt": null

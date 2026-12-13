@@ -1,8 +1,8 @@
 {
 	"url": "https://fairway.iameli.link/",
-	"status": "online",
+	"status": "offline",
 	"version": "streamplace v0.13.5-506c4db1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791176735511,
-	"errorAt": null
+	"errorAt": 1797167102496
 }

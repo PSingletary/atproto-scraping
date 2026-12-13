@@ -1,0 +1,9 @@
+{
+	"did": "did:web:coset-akinaka.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797166309290,
+	"errorAt": null,
+	"hash": "7AYCqJ2Bc4UFh704sP5BI_lqDOIR3bLfPcLQ6cI6OdU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

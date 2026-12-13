@@ -1,0 +1,9 @@
+{
+	"did": "did:web:determinant-messer.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797166309290,
+	"errorAt": null,
+	"hash": "A4AXUC02RNMI_jpo-TF2_eBYijPjyBtUIeFjEehquZ4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}
