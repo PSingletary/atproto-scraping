@@ -1,0 +1,9 @@
+{
+	"did": "did:web:affine-seax.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797255017303,
+	"errorAt": null,
+	"hash": "37dHk5OH7jSPlLzUPjgw1h1JtUR_3oWpqC2IlwUrnm4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ideal-dadao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797166309290,
-	"errorAt": null,
 	"hash": "zQlxpRLs1ciEbMmvdIrW6i_5UtgYLPId5EqKM8aKo9g",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797166309290,
+	"errorAt": null
 }

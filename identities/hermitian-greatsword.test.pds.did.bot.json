@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hermitian-greatsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797166309290,
-	"errorAt": null,
 	"hash": "eyOXsaXG4obiRpWW9WypouotpVVViSg_jchkFv5-w5s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797166309290,
+	"errorAt": null
 }

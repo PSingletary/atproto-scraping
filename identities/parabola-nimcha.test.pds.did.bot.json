@@ -1,9 +1,9 @@
 {
 	"did": "did:web:parabola-nimcha.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797166309290,
-	"errorAt": null,
 	"hash": "MTVVC8TYMP4V3qzpDT-bziH9646tInZBoQzKCM0F6sY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797166309290,
+	"errorAt": null
 }

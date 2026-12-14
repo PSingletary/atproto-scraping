@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.peoni.es/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791437635863,
 	"errorAt": null

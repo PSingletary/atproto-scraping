@@ -1,9 +1,9 @@
 {
 	"did": "did:web:derivative-kodachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797166309290,
-	"errorAt": null,
 	"hash": "oFEy_jIcT1dDpnBCd6FvCV9VL2vIGIvth7rAs-ow4DE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797166309290,
+	"errorAt": null
 }
