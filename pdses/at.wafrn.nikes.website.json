@@ -1,8 +1,8 @@
 {
 	"url": "https://at.wafrn.nikes.website/",
-	"status": "offline",
-	"version": "0.4.5051",
+	"status": "online",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783558360080,
-	"errorAt": 1797255961867
+	"errorAt": null
 }

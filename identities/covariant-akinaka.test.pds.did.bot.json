@@ -1,0 +1,9 @@
+{
+	"did": "did:web:covariant-akinaka.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797361891004,
+	"errorAt": null,
+	"hash": "0WPq80U1NaJPC2zJiYGe9dvmWQAY3vLV8vvpGxEK5Ys",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

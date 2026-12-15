@@ -1,0 +1,9 @@
+{
+	"did": "did:web:lemma-hamidashi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797361891004,
+	"errorAt": null,
+	"hash": "SkqVfb7LsoPGxtOflztXTfcJjptLwRWN4BxC9INzmyw",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

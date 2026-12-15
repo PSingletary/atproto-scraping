@@ -1,9 +1,9 @@
 {
 	"did": "did:web:infimum-braquemart.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "TKWOyEIat_e-X7ShUoBHEnQPPXKX60tWUSBhjmRa6yY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

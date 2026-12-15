@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eigenvalue-baselard.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "TW1KO3pj_4Pk2j0GwFsSoAhvRACUV_LzDGs8Fc12-j4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

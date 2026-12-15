@@ -1,9 +1,9 @@
 {
 	"did": "did:web:binomial-shortsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "pu5vTBtsakPqz_rbjsupJ5_nVHGOITX-luKCa32LufU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbit-harpe.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "lndi1OydLzYLDzq_7YrC__Lzsc8u_v4M7DWPcTY03uw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

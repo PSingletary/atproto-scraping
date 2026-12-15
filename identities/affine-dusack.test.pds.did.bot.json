@@ -1,9 +1,9 @@
 {
 	"did": "did:web:affine-dusack.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "LXw0Tp3eOHLIqmlpdVn5rfNDycm7cXbu_0cmgRZvuvI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

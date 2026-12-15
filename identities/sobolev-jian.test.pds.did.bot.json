@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sobolev-jian.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "iw-_pSvySl3V6VjzcfSsrqovqGC9Xj6Wkg0QIb95otg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

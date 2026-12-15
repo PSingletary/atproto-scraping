@@ -1,0 +1,9 @@
+{
+	"did": "did:web:symmetric-usuba.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797361891004,
+	"errorAt": null,
+	"hash": "1v5-yoecq2kPiFZJpZVqRQAV031YzgW4bSF5-ezvjp4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

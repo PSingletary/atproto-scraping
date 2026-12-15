@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fractal-parang.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "7WpDmTUVpT4tl_ux8SiwzkiQ0RyNR3W8LQCHcOFBia0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

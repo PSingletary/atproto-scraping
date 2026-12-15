@@ -1,0 +1,9 @@
+{
+	"did": "did:web:euclidean-rapier.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797361891004,
+	"errorAt": null,
+	"hash": "s7Awd3UPCHKzDuwTXoO3i1nCim15YVl4dMGZXTzUUKU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

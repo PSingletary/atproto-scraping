@@ -1,9 +1,9 @@
 {
 	"did": "did:web:resultant-yataghan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "ma6MBl-1UiRV8ExNWq2uDmbnnVmxKscB9aflUWKnb1I",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

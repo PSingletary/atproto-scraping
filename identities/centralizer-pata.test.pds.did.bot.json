@@ -1,0 +1,9 @@
+{
+	"did": "did:web:centralizer-pata.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797361891004,
+	"errorAt": null,
+	"hash": "ctD9kRVCB4LCwhZ6qtyBz-OG5VasPT_LJzLgiOwE3ew",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

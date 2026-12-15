@@ -1,0 +1,9 @@
+{
+	"did": "did:web:quotient-estoc.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797361891004,
+	"errorAt": null,
+	"hash": "rT8qVWHnhhxB6hBcdS1BHUN3moW_SJbabvh-4PHFrmc",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

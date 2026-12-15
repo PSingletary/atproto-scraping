@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quaternion-kunai.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "5P_yokuQkZnq2zZmL7uAeyJcwhD4J5ojMHbPbfeI4VM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

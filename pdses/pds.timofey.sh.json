@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.timofey.sh/",
-	"status": "offline",
+	"status": "online",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795850202450,
-	"errorAt": 1797255961867
+	"errorAt": null
 }

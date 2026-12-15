@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polytope-nimcha.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "NovliLaj7EPG0OtESiXm_l0mqsUIaMcC0BzAw5aqHIo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }

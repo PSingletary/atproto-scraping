@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hyperbola-wakizashi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797255017303,
-	"errorAt": null,
 	"hash": "ZTJxVMgGfd2e5wbv2RO1JdVhOAfdo5OUN8OHCHPnFw8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797255017303,
+	"errorAt": null
 }
