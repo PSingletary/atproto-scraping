@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eigenvalue-khopesh.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "yYJHwjnvk7etVYS2xA-Tbjn2A6a9RHxyo5TOOTvOjQA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

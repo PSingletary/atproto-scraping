@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cyclic-tanto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "x6BZ0IIETnNRqbzlR2O2m0MR5UropW2FuFszrP4wd4g",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

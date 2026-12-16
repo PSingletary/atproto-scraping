@@ -1,9 +1,9 @@
 {
 	"did": "did:web:integral-tanto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "AqBjBA9tsfceHWsnJWNWajQrrfRq31qR6k9TCMzSiNE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

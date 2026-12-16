@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ordinal-gunong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "cLEzKOfGcZaChyMXBCj2onPxeennXhmk7ivuimsOip0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

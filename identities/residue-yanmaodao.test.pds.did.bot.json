@@ -1,9 +1,9 @@
 {
 	"did": "did:web:residue-yanmaodao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "TFiKsM_AXb2i0t8orjGtzv_frOeoW4E8pFqEZP_dbxU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

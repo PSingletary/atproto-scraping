@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cyclic-yataghan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "enNE7UnYZHDfPZu51VKs_BXljN6SFmh7ImMZaUzKYGM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

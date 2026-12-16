@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ordinal-parang.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "obDe8jpa-HEvwLOh1CPhxBb6xqJ78dZWe4Vf8_tMtE4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

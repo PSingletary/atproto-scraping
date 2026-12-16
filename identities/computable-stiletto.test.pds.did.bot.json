@@ -1,9 +1,9 @@
 {
 	"did": "did:web:computable-stiletto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "dNsskD7Q6NmlJkB_UvPpnDTWxKqdp6h1TIIcW6WIV9Y",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

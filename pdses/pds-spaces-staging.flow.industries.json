@@ -1,7 +1,7 @@
 {
 	"url": "https://pds-spaces-staging.flow.industries/",
 	"status": "online",
-	"version": "0.5.60",
+	"version": "0.7.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795679305015,
 	"errorAt": null

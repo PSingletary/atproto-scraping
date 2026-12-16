@@ -1,9 +1,9 @@
 {
 	"did": "did:web:determinant-hamidashi-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "x6t_AqCoMQK8NrP004PlaoPZNDTQWid1_bdM7-IL-0Y",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

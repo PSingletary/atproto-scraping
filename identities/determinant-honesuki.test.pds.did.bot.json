@@ -1,9 +1,9 @@
 {
 	"did": "did:web:determinant-honesuki.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "fwCaQp15096Ml1aMiJGhKUYL1wL5nlklTmmwgo0GdHY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

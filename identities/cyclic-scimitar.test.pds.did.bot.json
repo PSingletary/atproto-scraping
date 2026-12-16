@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cyclic-scimitar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "KNN8ZKUinlVHELWDSCZwBNUo9ghz1CUk-DcIzfUtbYc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

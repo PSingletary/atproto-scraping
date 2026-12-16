@@ -1,9 +1,9 @@
 {
 	"did": "did:web:lebesgue-koncerz.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "cWJVRgaPoKqSZoijJB7kZWryl3I79LAm-Yg-hr6f0ck",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quaternion-shotel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "OQ_2842t4oYxtKu-BPr4e886zyAk893bWn4hqwrj6Uo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

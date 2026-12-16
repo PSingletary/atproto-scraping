@@ -1,9 +1,9 @@
 {
 	"did": "did:web:coset-keris.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "1M-EZMDE_YD0bVCiDdSvNjQbuId5QhdUGax-LNUEGXM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

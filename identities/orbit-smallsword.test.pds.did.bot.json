@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbit-smallsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "4Jsu2pI5bHOicUOtmja5stCY9VAsw8K8KqiW1nb2Jd0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

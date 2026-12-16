@@ -1,9 +1,9 @@
 {
 	"did": "did:web:covariant-kilij.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "eZ_mqIUf4Tjndh08AoZOFFMygq-j1RjWwYH6QM5T_Rk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }

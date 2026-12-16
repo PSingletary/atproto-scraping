@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.oniondao.dev/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
-	"inviteCodeRequired": false,
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1796999677796,
-	"errorAt": 1797363065417
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:discriminant-baselard.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797361891004,
-	"errorAt": null,
 	"hash": "HbN-4Fnf_usqhF9ZdCersm6WjMFNNM4w2B0Wc2LJHa8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797361891004,
+	"errorAt": null
 }
