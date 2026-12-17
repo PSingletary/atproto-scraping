@@ -1,9 +1,9 @@
 {
 	"did": "did:web:theorem-yataghan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797420670813,
-	"errorAt": null,
 	"hash": "PF6CWzx8XXiNePcAzVOc6QnmPvCiZQ7HfiFRPaWavR0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797420670813,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:infimum-sabre.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797420670813,
-	"errorAt": null,
 	"hash": "33IHFE7KSdiNZu_FVnN_DkDUsLtAh7uLFTCnFLwcTfU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797420670813,
+	"errorAt": null
 }

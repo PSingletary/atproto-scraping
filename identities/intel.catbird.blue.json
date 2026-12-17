@@ -1,9 +1,9 @@
 {
 	"did": "did:web:intel.catbird.blue",
 	"status": "online",
-	"firstSeenAt": 1797420670813,
-	"errorAt": null,
 	"hash": "2ariIkgneu82QBOM41A2qMt4_891Y5NhnPB_rAKVOIM",
 	"pds": "https://pds.catbird.blue/",
-	"labeler": "https://intel.catbird.blue/"
+	"labeler": "https://intel.catbird.blue/",
+	"firstSeenAt": 1797420670813,
+	"errorAt": null
 }

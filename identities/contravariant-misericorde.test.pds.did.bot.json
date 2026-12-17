@@ -1,9 +1,9 @@
 {
 	"did": "did:web:contravariant-misericorde.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797420670813,
-	"errorAt": null,
 	"hash": "noY7-I6O8v2Gz3S4nR3-r8n7LxCMjsz5Wyw-Sf3yH_g",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797420670813,
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://pds-one.modelo.social/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.7.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1797361891004,
-	"errorAt": null
+	"errorAt": 1797485967868
 }

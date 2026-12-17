@@ -1,0 +1,9 @@
+{
+	"did": "did:web:affine-deba.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797485125662,
+	"errorAt": null,
+	"hash": "byHoLUsg-KvT1tHvG413I7KKfPkQMOv7IJinbXrA5cs",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

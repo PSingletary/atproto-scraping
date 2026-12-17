@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbit-cutlass.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797420670813,
-	"errorAt": null,
 	"hash": "XprF4Kf5qXTlyWTHDbPHzYQbrKnJV1mkgzfIYYFilaY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797420670813,
+	"errorAt": null
 }

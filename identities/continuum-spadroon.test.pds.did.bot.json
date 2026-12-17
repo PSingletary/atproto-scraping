@@ -1,0 +1,9 @@
+{
+	"did": "did:web:continuum-spadroon.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797485125662,
+	"errorAt": null,
+	"hash": "i3TM7IwWhVashj9JWlA8YffaIWZWQO0GD0BaIGkFMR0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}
