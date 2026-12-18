@@ -1,9 +1,9 @@
 {
 	"did": "did:web:flint-pika.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797485125662,
-	"errorAt": null,
 	"hash": "hLiOhV48a0fAqVKlnPlHFC_PedEWYP4jupG_s0Zb6zM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797485125662,
+	"errorAt": null
 }

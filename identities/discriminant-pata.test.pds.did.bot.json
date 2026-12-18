@@ -1,9 +1,9 @@
 {
 	"did": "did:web:discriminant-pata.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797485125662,
-	"errorAt": null,
 	"hash": "9gcSyQ6swuueC42EeVZw9vr2x0MQXkYdm7rg3atmm2k",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797485125662,
+	"errorAt": null
 }

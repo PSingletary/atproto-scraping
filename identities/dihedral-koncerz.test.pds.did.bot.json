@@ -1,9 +1,9 @@
 {
 	"did": "did:web:dihedral-koncerz.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797485125662,
-	"errorAt": null,
 	"hash": "UgfIEKwqO03tl_tE2EFq5b11ZTaQaY9-Pq_dE0RHRcg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797485125662,
+	"errorAt": null
 }

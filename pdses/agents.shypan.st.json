@@ -1,8 +1,8 @@
 {
 	"url": "https://agents.shypan.st/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796813183393,
-	"errorAt": null
+	"errorAt": 1797570559952
 }

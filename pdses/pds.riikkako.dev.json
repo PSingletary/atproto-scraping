@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.riikkako.dev/",
 	"status": "online",
-	"version": "0.4.5009",
-	"inviteCodeRequired": false,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1782609145138,
 	"errorAt": null
 }

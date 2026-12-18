@@ -1,6 +1,6 @@
 # Scraped AT Protocol instances
 
-Last updated: 2026-12-17T05:49:40.185Z[^1]
+Last updated: 2026-12-18T05:19:46.068Z[^1]
 
 Found by enumerating plc.directory and bsky.network, some instances might not be
 part of mainnet.
@@ -9,11 +9,11 @@ Instances that have not been active for more than 14 days gets dropped off from 
 
 ## Personal data servers
 
-**4716** instances active  
-**4035** online  
-**681** offline  
+**4629** instances active  
+**4054** online  
+**575** offline  
 **93** hosted by Bluesky  
-**4623** hosted by third-parties
+**4536** hosted by third-parties
 
 ### Bluesky-hosted servers
 
@@ -121,143 +121,97 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | PDS | Open? | Version |
 | --- | --- | --- |
 | ✅ 01.pds.objkt.network | No | 0.4.5037 |
-| ✅ 040bsky.nl | No | 0.4.6000 |
-| ❌ 056c3b909bf25a.app.lhr.life | No | ??? |
-| ✅ 0852.uk | No | 0.4.6000 |
+| ✅ 040bsky.nl | No | 0.4.7001 |
+| ✅ 0852.uk | No | 0.4.7001 |
 | ❌ 09821733768c44.app.lhr.life | No | ??? |
-| ❌ 0a000001.2dc50406.rbndr.us | No | ??? |
-| ❌ 0a000002.2dc50406.rbndr.us | No | ??? |
-| ❌ 0e96e0d393c604.app.lhr.life | No | ??? |
-| ✅ 0x9.at | No | 0.4.6000 |
+| ✅ 0x9.at | No | 0.4.7001 |
 | ✅ 0xf.fr | No | 0.4.6000 |
 | ✅ 0xpeter.xyz | No | 0.4.6000 |
-| ❌ 1-1-1-1.sslip.io | No | ??? |
-| ❌ 10-0-0-1.sslip.io | No | ??? |
-| ❌ 10-255-255-1.sslip.io | No | ??? |
-| ❌ 100-64-0-1.sslip.io | No | ??? |
-| ❌ 1134c98885a054.app.lhr.life | No | ??? |
-| ❌ 127-0-0-1.sslip.io | No | ??? |
-| ✅ 1337-pd5-r3dux.eddmil.es | No | 0.4.6000 |
+| ✅ 1337-pd5-r3dux.eddmil.es | No | 0.4.7001 |
 | ❌ 136-81-185-128.sslip.io | No | 0.18.4 |
 | ❌ 159-203-77-220.sslip.io | No | ??? |
-| ❌ 159-65-164-180.sslip.io | No | ??? |
-| ❌ 169-254-169-254.sslip.io | No | ??? |
 | ❌ 169.254.169.254.sslip.io | No | ??? |
-| ❌ 172-18-0-1.sslip.io | No | ??? |
 | ✅ 1898.fid.is | Yes | 0.10.4 |
 | ✅ 191919199.xyz | No | 0.4.7001 |
-| ❌ 192-0-2-1.sslip.io | No | ??? |
-| ❌ 192-168-0-1.sslip.io | No | ??? |
-| ❌ 198-18-0-1.sslip.io | No | ??? |
-| ❌ 203-0-113-1.sslip.io | No | ??? |
 | ✅ 2582a79bf80a1c8b.ld5n3gtpl7ut.opentunnel.xyz | No | tranquil 0.10.0 |
 | ❌ 2ae77e19.one.olares.fashion | No | ??? |
 | ❌ 2b2c07a7.one.olares.fashion | No | ??? |
-| ❌ 2c068618f7f553.app.lhr.life | No | ??? |
-| ❌ 2dc50406.0a000001.rbndr.us | No | ??? |
-| ❌ 2dc50406.0a000002.rbndr.us | No | ??? |
-| ❌ 2dc50406.64400001.rbndr.us | No | ??? |
-| ❌ 2dc50406.7f000001.rbndr.us | No | ??? |
-| ❌ 2dc50406.7f000002.rbndr.us | No | ??? |
-| ❌ 2dc50406.7f010001.rbndr.us | No | ??? |
-| ❌ 2dc50406.a9fea9fe.rbndr.us | No | ??? |
-| ❌ 2dc50406.ac100001.rbndr.us | No | ??? |
-| ❌ 2dc50406.c0000201.rbndr.us | No | ??? |
-| ❌ 2dc50406.c0a80001.rbndr.us | No | ??? |
 | ✅ 2exp.space | No | 0.4.6000 |
 | ✅ 2ndscreen.social | No | 0.4.6000 |
-| ✅ 3.td | No | 0.4.6000 |
+| ✅ 3.td | No | 0.4.7001 |
 | ✅ 3615etienne.com | No | 0.4.5051 |
 | ❌ 3975ece7eea485.app.lhr.life | No | ??? |
-| ❌ 45-197-4-31.nip.io | No | ??? |
 | ❌ 45-197-4-31.sslip.io | No | ??? |
-| ❌ 45-197-4-6.nip.io | No | ??? |
 | ❌ 45-197-4-6.sslip.io | No | ??? |
-| ❌ 45-197-4-7.sslip.io | No | ??? |
 | ❌ 45.197.4.31.nip.io | No | ??? |
-| ❌ 45.197.4.31.traefik.me | No | ??? |
-| ❌ 45.197.4.6.nip.io | No | ??? |
-| ❌ 45.197.4.6.traefik.me | No | ??? |
-| ✅ 465789.xyz | No | 0.4.6000 |
+| ✅ 465789.xyz | No | 0.4.7001 |
 | ✅ 487489970.91268476.xyz | No | 0.4.6000 |
 | ❌ 4d6ee58617ee21.app.lhr.life | No | ??? |
-| ❌ 5073dfb9b98f0a.app.lhr.life | No | ??? |
-| ✅ 556gauge.com | No | 0.4.6000 |
+| ✅ 556gauge.com | No | 0.4.7001 |
 | ❌ 56kbps.io | No | ??? |
 | ✅ 5o3.dev | No | 0.4.5069 |
-| ❌ 64400001.2dc50406.rbndr.us | No | ??? |
 | ✅ 75-119-145-29.sslip.io | No | 0.4.5009 |
-| ❌ 7f000001.2dc50406.rbndr.us | No | ??? |
-| ❌ 7f000002.2dc50406.rbndr.us | No | ??? |
-| ❌ 7f010001.2dc50406.rbndr.us | No | ??? |
-| ❌ 8-8-8-8.sslip.io | No | ??? |
-| ✅ 8bitwizard.social | No | 0.4.6000 |
+| ✅ 8bitwizard.social | No | 0.4.7001 |
 | ❌ 902685e083b72931-45-197-4-6.serveousercontent.com | No | ??? |
-| ❌ 93-184-216-34.sslip.io | No | ??? |
 | ❌ 996fc825.one.olares.fashion | No | ??? |
 | ✅ a.tpro.to | No | tranquil 0.9.1 |
-| ❌ a9fea9fe.2dc50406.rbndr.us | No | ??? |
 | ✅ aagaming.me | No | 0.4.5044 |
 | ❌ aaronoellis.com | No | 0.4.219 |
 | ✅ abnormal.zip | No | 0.4.6000 |
-| ✅ abnormalpds.work | No | 0.4.6000 |
-| ❌ ac100001.2dc50406.rbndr.us | No | ??? |
+| ✅ abnormalpds.work | No | 0.4.7001 |
 | ✅ account.brightblur.app | No | N/A |
 | ✅ account.cavu.social | Yes | 1.5.1+591c4cc |
 | ✅ account.coffeencode.cc | No | 0.4.6000 |
-| ❌ account.pds.beacon-staging.gitcoin.co | No | ??? |
 | ✅ accounts.muttnet.com | No | 0.4.5069 |
 | ✅ accounts.wynne.family | No | 0.5.62 |
 | ✅ acpr.dev | No | 0.4.5051 |
-| ✅ actarachne.com | No | 0.4.6000 |
-| ✅ adam759.net | No | 0.4.5051 |
-| ✅ adamit.link | No | 0.4.6000 |
+| ✅ actarachne.com | No | 0.4.7001 |
+| ✅ adam759.net | No | 0.4.7001 |
+| ✅ adamit.link | No | 0.4.7001 |
 | ❌ adamvinueza.dev | No | ??? |
 | ❌ adlfrin.ge | No | 0.4.6000 |
-| ✅ adult-pds.com | No | 0.4.6000 |
+| ✅ adult-pds.com | No | 0.4.7001 |
 | ✅ advertising.army | No | 0.4.208 |
-| ❌ affb6dea8be60e.app.lhr.life | No | ??? |
-| ✅ afternooncurry.com | No | 0.4.6000 |
+| ✅ afternooncurry.com | No | 0.4.7001 |
 | ✅ agents.sense6.io | No | 0.4.5051 |
-| ✅ agents.shypan.st | No | 0.4.6000 |
-| ❌ aggl.moe | No | N/A |
+| ❌ agents.shypan.st | No | 0.4.6000 |
+| ✅ aggl.moe | No | N/A |
 | ✅ agomes.co | No | N/A |
 | ✅ aguete.es | No | 0.4.7001 |
 | ✅ ahoy.foulweather.org | No | 0.4.6000 |
-| ✅ ai-of-the-tiger.de | No | 0.4.6000 |
-| ✅ ai.newvibecity.com | No | 0.4.6000 |
+| ✅ ai-of-the-tiger.de | No | 0.4.7001 |
+| ✅ ai.newvibecity.com | No | 0.4.7001 |
 | ✅ ailove.at.peedee.es | No | 0.4.6000 |
-| ✅ ainur-home.de | No | 0.4.6000 |
+| ✅ ainur-home.de | No | 0.4.7001 |
 | ❌ airlock.ltd | No | tranquil 0.9.1 |
 | ✅ akkoma.org | No | 0.4.6000 |
 | ✅ akun.etnos.space | No | etnos-identity-host |
 | ✅ al.club.endormis.cat | No | 0.4.5049 |
 | ✅ alda.social | No | N/A |
-| ✅ alexproto.xyz | No | 0.4.6000 |
+| ✅ alexproto.xyz | No | 0.4.7001 |
 | ✅ alien.dentist | No | 0.4.182 |
-| ✅ alloc.page | No | 0.4.6000 |
+| ✅ alloc.page | No | 0.4.7001 |
 | ✅ alpha.swan.place | No | ??? |
-| ✅ alphaxiv.social | No | 0.4.6000 |
+| ✅ alphaxiv.social | No | 0.4.7001 |
 | ✅ alt.ripperoni.com | No | 0.4.208 |
-| ✅ altq.net | No | 0.4.6000 |
-| ✅ alttextlab.click | No | 0.4.6000 |
+| ✅ altq.net | No | 0.4.7001 |
+| ✅ alttextlab.click | No | 0.4.7001 |
 | ✅ aly.social | No | tranquil 0.10.0 |
-| ✅ am-net.pp.ua | No | 0.4.6000 |
+| ✅ am-net.pp.ua | No | 0.4.7001 |
 | ✅ ameo.dev | No | 0.4.5046 |
 | ✅ amethyst.name | No | 0.4.219 |
 | ✅ ami.social | No | 0.4.5051 |
 | ✅ amplified.at | No | v0.1.16-ded443d7 |
-| ✅ amycheng.dev | No | 0.4.6000 |
-| ✅ andrewdefee.com | No | 0.4.6000 |
-| ✅ andromeda.social | No | 0.4.6000 |
-| ✅ angellozan.live | No | 0.4.6000 |
+| ✅ amycheng.dev | No | 0.4.7001 |
+| ✅ andrewdefee.com | No | 0.4.7001 |
+| ✅ andromeda.social | No | 0.4.7001 |
+| ✅ angellozan.live | No | 0.4.7001 |
 | ✅ angrygayunicorn.com | No | 0.4.5006 |
 | ✅ ansel.grainsocial.network | No | 0.4.6000 |
-| ❌ anthers.social | No | 0.5.32 |
-| ✅ anuvakas.com | No | 0.4.6000 |
+| ✅ anuvakas.com | No | 0.4.7001 |
 | ✅ ao.oyster.cafe | No | tranquil 0.10.0 |
-| ✅ aozora.muskeg.dev | No | 0.4.6000 |
-| ✅ aozora.yockow.jp | No | 0.4.6000 |
+| ✅ aozora.muskeg.dev | No | 0.4.7001 |
+| ✅ aozora.yockow.jp | No | 0.4.7001 |
 | ✅ ap.is-hardly.online | No | 0.4.208 |
 | ❌ apds.echsen.club | No | 0.4.6000 |
 | ✅ apeace.cool | No | 0.4.204 |
@@ -267,6 +221,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ api.bluesky.43bit5o4tqc2g73xmp3zvevdij7k5wyikpq3ka7uvbl65su5tcwjdrqd.onion | No | ??? |
 | ❌ api.bluesky.455kfd4dirgfmljxqwkpe3txrqxqft7h6njqhnip6wqhlm7n6xyvfvqd.onion | No | ??? |
 | ❌ api.bluesky.4educfy54q2w5hunnuvdmc6okd7ii4sa4iedunoi4fs2ck2exk7xh2yd.onion | No | ??? |
+| ❌ api.bluesky.4gifxk5vnr45kqq7zj23m3urwi3vaed5usmk3i5wn5e3acoize2xmfad.onion | No | ??? |
 | ❌ api.bluesky.4kcg43axsdefizdvzz2uwpx5uxtbqdp2pwmqz2sfl2hbjojxnbytgmad.onion | No | ??? |
 | ❌ api.bluesky.4yskxm66aqwr7acfhvl24c434izl4keigmgzt5tyg4yuxx76czgqktqd.onion | No | ??? |
 | ❌ api.bluesky.5epfmhbcb3tbagzkqjavkphldmotxfhqvurfnsn72jpnjne3xfkqghad.onion | No | ??? |
@@ -275,6 +230,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ api.bluesky.62uic4b3e3qtlnoyqlbk3rjvyjkavqwaxv7ccw6adjsxtqflndbux5ad.onion | No | ??? |
 | ❌ api.bluesky.6thvou7pvkvkko5fi3yxnkqlxmyurezulz3fhuezyid5ag35asicy6yd.onion | No | ??? |
 | ❌ api.bluesky.7ihnb4sjavzotniazlrdpxangwpnf26dfyel62qolzio25zezierjgid.onion | No | ??? |
+| ❌ api.bluesky.7sjqdt7gydbzzlvfbgyf657lnfcuc2hmfd5xa7e44jjaxr6ey56uyhad.onion | No | ??? |
 | ❌ api.bluesky.axgau3x7bo6ljz6v3kufchkg5n2zpfxmg3e35w7wba342bpxratjxlid.onion | No | ??? |
 | ❌ api.bluesky.azosoevbtk2vct6aervdzkcd77sscpccg2aolycbmi4lk4s5nad4cwad.onion | No | ??? |
 | ❌ api.bluesky.b5csw5l6ti5ot56xgoczcl4ro36im3r4meaptltjugzxvypjwfdxk4ad.onion | No | ??? |
@@ -301,6 +257,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ api.bluesky.kpkgvijlcm762hmyivrjyjdx2da4cxogs7xcx4r2ap24zfm2bjyh6byd.onion | No | ??? |
 | ❌ api.bluesky.l2gxxst4becuu7orpw57lqwbyczumvzegbd2xm2d73v2nonhcasjqayd.onion | No | ??? |
 | ❌ api.bluesky.l4zswrbpmqchgmj6zb6cjr7qvumwnbisdh4ova26uyg3eusq27joypyd.onion | No | ??? |
+| ❌ api.bluesky.ljhwn6grqghlsdjzmz2mkccctlncbapmwh7fspumfale4rdldbc7pmid.onion | No | ??? |
 | ❌ api.bluesky.lxt3bjbzqekgko2gyy222uj34ff3if2oomyv4z4u4kpnnxktf62xptid.onion | No | ??? |
 | ❌ api.bluesky.mtlqnzbpm2swqoomramhruxbfavrcugo5d26gckj3betjhwh52tclvid.onion | No | ??? |
 | ❌ api.bluesky.n5qdgxgmvtsv7e2ectebtwtbffycqzu42svfaxluyshh6hdqbbpqifad.onion | No | ??? |
@@ -327,7 +284,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ api.bluesky.sxbv5f72dewaqhutof47mubsjbkatbeca4hvhfy263wplumuwiuazdid.onion | No | ??? |
 | ❌ api.bluesky.tw6l6rvydqmo3ifm5hsjn77sxzvxce6bekhp3bbnb5fva62vzymqxwqd.onion | No | ??? |
 | ❌ api.bluesky.ufsyygz2l4yvhqsapztlmytjzo3joob72mv6pde7io2sp2pd7gqiyqyd.onion | No | ??? |
-| ❌ api.bluesky.uhuzbpmywqkksvfdurmtqrh2jivzszfrkbg3pjtnbccoduwtj2gslpyd.onion | No | ??? |
 | ❌ api.bluesky.ujxrxhmcyzwvcpendqutjous4dlpwfuzsgnz74qeqthtzr7ojl3zhgid.onion | No | ??? |
 | ❌ api.bluesky.uk3aajkltb5v2cqqrdiq4xux5wyaftpgwotptiuoziuso6fsebdabuad.onion | No | ??? |
 | ❌ api.bluesky.v6gzk7wsrvp7f7whfrwffewwb4dfhtq2fngxnpxzcb32hvepprg4nlid.onion | No | ??? |
@@ -349,8 +305,8 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ api.justsaw.film | No | ??? |
 | ❌ api.roomy.space | No | ??? |
 | ✅ app.aidme.site | Yes | tranquil 0.6.0 |
-| ✅ app.leafplaza.eu | No | 0.4.6000 |
-| ✅ applestickers.net | No | 0.4.6000 |
+| ✅ app.leafplaza.eu | No | 0.4.7001 |
+| ✅ applestickers.net | No | 0.4.7001 |
 | ✅ arabica.systems | No | 0.4.6000 |
 | ❌ araulin.eu | No | 0.4.6000 |
 | ✅ arc.shxre.one | Yes | 0.4.5051 |
@@ -364,42 +320,41 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ arion.social | No | 0.4.158 |
 | ❌ artificial-ryan.us | Yes | 0.4.6000 |
 | ✅ artificialpersona.dev | No | 0.4.5051 |
-| ✅ artois.me | No | 0.4.6000 |
-| ✅ arume.cloud | No | 0.4.6000 |
+| ✅ artois.me | No | 0.4.7001 |
+| ✅ arume.cloud | No | 0.4.7001 |
 | ✅ ashy.at | No | tranquil 0.10.0 |
 | ✅ aster.id | No | 0.6.0 |
-| ✅ astral.moe | No | 0.4.6000 |
-| ✅ astronomi.ca | No | 0.4.6000 |
-| ✅ astrosky.social | No | 0.4.6000 |
-| ✅ at-pds.whiteside.io | No | 0.4.6000 |
-| ✅ at.aesthetic.computer | No | 0.4.6000 |
+| ✅ astral.moe | No | 0.4.7001 |
+| ✅ astronomi.ca | No | 0.4.7001 |
+| ✅ astrosky.social | No | 0.4.7001 |
+| ✅ at-pds.whiteside.io | No | 0.4.7001 |
+| ✅ at.aesthetic.computer | No | 0.4.7001 |
 | ✅ at.afoch.net | No | 0.4.5069 |
 | ✅ at.anorak01.top | No | tranquil 0.10.0 |
 | ✅ at.antilogik.de | No | 0.1.3 |
 | ✅ at.app.wafrn.net | No | 0.4.6000 |
 | ✅ at.arimelody.space | No | tranquil 0.7.1 |
-| ✅ at.arjentic.ai | No | 0.4.6000 |
+| ✅ at.arjentic.ai | No | 0.4.7001 |
 | ✅ at.arles.us | No | 0.4.5027 |
 | ✅ at.azf.no | No | 0.4.5034 |
 | ✅ at.baro.dev | No | 0.4.5026 |
-| ✅ at.bliss.town | No | 0.4.6000 |
-| ✅ at.bluecatnet.work | No | 0.4.6000 |
+| ✅ at.bliss.town | No | 0.4.7001 |
+| ✅ at.bluecatnet.work | No | 0.4.7001 |
 | ✅ at.bnbdiscord.net | No | 0.4.6000 |
-| ✅ at.boxfox.es | No | 0.4.6000 |
-| ✅ at.brycemw.ca | No | 0.4.6000 |
+| ✅ at.boxfox.es | No | 0.4.7001 |
+| ✅ at.brycemw.ca | No | 0.4.7001 |
 | ✅ at.celestial.moe | No | tranquil 0.9.1 |
-| ✅ at.cheongchun.blue | No | 0.4.6000 |
-| ❌ at.clavis.info | No | ??? |
-| ✅ at.coopey.net | No | 0.4.6000 |
-| ✅ at.coyote.email | No | 0.4.6000 |
-| ✅ at.crit.run | No | 0.4.6000 |
+| ✅ at.cheongchun.blue | No | 0.4.7001 |
+| ✅ at.coopey.net | No | 0.4.7001 |
+| ✅ at.coyote.email | No | 0.4.7001 |
+| ✅ at.crit.run | No | 0.4.7001 |
 | ❌ at.cubcock.net | No | 0.4.6000 |
 | ✅ at.cultist.dev | No | N/A |
-| ✅ at.death.id.au | No | 0.4.6000 |
-| ✅ at.denpa.cl | No | 0.4.6000 |
+| ✅ at.death.id.au | No | 0.4.7001 |
+| ✅ at.denpa.cl | No | 0.4.7001 |
 | ✅ at.dfaria.eu | No | 0.4.6000 |
 | ✅ at.dingdongdata.com | No | 0.4.6000 |
-| ✅ at.donley.io | No | 0.4.6000 |
+| ✅ at.donley.io | No | 0.4.7001 |
 | ✅ at.drigs.org | No | 0.4.5046 |
 | ✅ at.dws.rip | No | 0.4.5037 |
 | ✅ at.dyke.solutions | No | N/A |
@@ -408,14 +363,14 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ at.fabio.sh | No | 0.4.6000 |
 | ✅ at.falco.fun | No | 0.4.5027 |
 | ✅ at.fedisky.it | No | 0.4.6000 |
-| ❌ at.flkn.dev | No | tranquil 0.10.0 |
+| ✅ at.flkn.dev | No | tranquil 0.10.0 |
 | ✅ at.folk.lol | No | 0.4.5051 |
 | ✅ at.freshly.space | No | tranquil 0.6.6 |
 | ✅ at.gabboman.xyz | No | 0.4.6000 |
 | ✅ at.geniecmd.xyz | No | tranquil 0.9.1 |
 | ✅ at.gordinator.org | No | tranquil 0.6.7 |
-| ✅ at.gpeppard.com | No | 0.4.6000 |
-| ✅ at.grjte.sh | No | 0.4.6000 |
+| ✅ at.gpeppard.com | No | 0.4.7001 |
+| ✅ at.grjte.sh | No | 0.4.7001 |
 | ✅ at.gudulin.com | No | 0.4.5051 |
 | ✅ at.guldner.at | No | 0.4.5069 |
 | ✅ at.hackpgh.org | No | tranquil 0.10.0 |
@@ -424,19 +379,19 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ at.hayden.moe | No | tranquil 0.10.0 |
 | ✅ at.hexlab.foo | No | tranquil 0.6.2 |
 | ✅ at.heyvictorfrost.com | No | 0.4.208 |
-| ✅ at.hoijyun.org | No | 0.4.6000 |
+| ✅ at.hoijyun.org | No | 0.4.7001 |
 | ✅ at.hunter.camera | No | tranquil 0.10.0 |
-| ✅ at.hwsc.link | No | 0.4.6000 |
+| ✅ at.hwsc.link | No | 0.4.7001 |
 | ✅ at.inc.sh | No | 0.4.7001 |
-| ✅ at.insertdomain.name | No | 0.4.6000 |
+| ✅ at.insertdomain.name | No | 0.4.7001 |
 | ✅ at.irminsul.cc | No | 0.4.6000 |
 | ✅ at.jodoin.io | No | 0.4.5037 |
 | ✅ at.kizaing.ca | No | 0.4.5027 |
-| ✅ at.kotodama.ca | No | cocoon v0.16.0-0-gad90008 |
-| ✅ at.lantian.pub | No | 0.4.5051 |
+| ✅ at.kotodama.ca | No | cocoon 2987091 |
+| ✅ at.lantian.pub | No | 0.4.5069 |
 | ✅ at.laslie.de | No | 0.4.5065 |
 | ✅ at.leash.me | No | 0.4.208 |
-| ✅ at.lmp3.dev | No | 0.4.6000 |
+| ✅ at.lmp3.dev | No | 0.4.7001 |
 | ✅ at.lnsy.space | No | cocoon b2989cf |
 | ✅ at.lore.earth | No | tranquil 0.10.0 |
 | ✅ at.lunareclipse.zone | No | 0.4.107 |
@@ -445,22 +400,22 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ at.mashi.wip.la | No | 0.4.74 |
 | ✅ at.mice.tel | No | tranquil 0.10.0 |
 | ✅ at.mikchan.net | No | 0.4.5027 |
-| ❌ at.mint.lgbt | No | 0.4.6000 |
+| ✅ at.mint.lgbt | No | 0.4.6000 |
 | ❌ at.mitsuse.jp | No | 0.4.6000 |
-| ✅ at.moonshadow.dev | No | 0.4.6000 |
+| ✅ at.moonshadow.dev | No | 0.4.7001 |
 | ✅ at.murad.social | No | 0.4.6000 |
-| ✅ at.mustics.com | No | 0.4.6000 |
+| ✅ at.mustics.com | No | 0.4.7001 |
 | ✅ at.mysteryt.win | No | 0.4.182 |
 | ✅ at.nogrp.net | No | 0.4.6000 |
 | ❌ at.north.engineer | No | 0.4.6000 |
 | ✅ at.oyam.ca | No | 0.4.67 |
-| ✅ at.palaver.world | No | 0.4.6000 |
+| ✅ at.palaver.world | No | 0.4.7001 |
 | ✅ at.paperclover.net | Yes | 0.4.5034 |
 | ✅ at.poxiao-labs.work | No | 0.4.5036 |
 | ✅ at.pricelessmisc.com | No | N/A |
 | ✅ at.randev.xyz | No | 0.4.6000 |
-| ✅ at.ricci.social | No | 0.4.6000 |
-| ✅ at.rita.moe | No | 0.4.6000 |
+| ✅ at.ricci.social | No | 0.4.7001 |
+| ✅ at.rita.moe | No | 0.4.7001 |
 | ✅ at.rysieko.pl | No | tranquil 0.10.0 |
 | ✅ at.saru.moe | No | 0.4.204 |
 | ✅ at.scribhneoir.com | Yes | cirrus 0.18.0 |
@@ -470,22 +425,22 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ at.sleepy.girlkissing.club | No | 0.4.6000 |
 | ✅ at.smgt.me | No | 0.4.5034 |
 | ✅ at.social.cybernetica.cc | No | 0.4.6000 |
-| ❌ at.social.twistappel.com | No | N/A |
-| ✅ at.spawninsane.com | No | 0.4.6000 |
+| ✅ at.social.twistappel.com | No | N/A |
+| ✅ at.spawninsane.com | No | 0.4.7001 |
 | ✅ at.squawk.zone | No | tranquil 0.9.1 |
-| ✅ at.sulphuric.dev | No | 0.4.6000 |
+| ✅ at.sulphuric.dev | No | 0.4.7001 |
 | ✅ at.svpn.com | No | 0.0.0 |
-| ✅ at.swag.place | No | 0.4.6000 |
-| ✅ at.thenote.app | No | 0.4.6000 |
+| ✅ at.swag.place | No | 0.4.7001 |
+| ✅ at.thenote.app | No | 0.4.7001 |
 | ✅ at.tny.im | No | 0.4.5051 |
-| ✅ at.treelar.xyz | No | 0.4.6000 |
-| ✅ at.tuinberg.nl | No | 0.4.5051 |
+| ✅ at.treelar.xyz | No | 0.4.7001 |
+| ❌ at.tuinberg.nl | No | 0.4.5051 |
 | ✅ at.vandervelden.dev | No | 0.4.7001 |
 | ✅ at.vantonder.me | No | tranquil 0.7.1 |
 | ✅ at.visualglitch91.com | No | 0.4.6000 |
-| ✅ at.vyygir.me | No | 0.4.6000 |
+| ✅ at.vyygir.me | No | 0.4.7001 |
 | ✅ at.waf.c00lest-kats-on.ovh | No | 0.4.6000 |
-| ✅ at.waf.gaycatgirl.sex | No | 0.4.5046 |
+| ✅ at.waf.gaycatgirl.sex | No | 0.4.7001 |
 | ✅ at.wafrn.jcm.re | No | 0.4.6000 |
 | ✅ at.wafrn.k1ba.eu | No | 0.4.6000 |
 | ✅ at.wafrn.nikes.website | No | 0.4.6000 |
@@ -493,18 +448,18 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ at.woke.city | No | cocoon v0.15.3-0-g505ae7e |
 | ✅ at.wolo.dev | No | N/A |
 | ❌ at.yohaku.app | No | 0.4.6000 |
-| ✅ at.yourdevocean.com | No | 0.4.6000 |
+| ✅ at.yourdevocean.com | No | 0.4.7001 |
 | ❌ at.yugoslavia.best | No | 0.4.6000 |
 | ✅ at.yugoslavia.fishing | No | 0.4.6000 |
 | ✅ at2.jbc.lol | No | 0.4.5034 |
 | ✅ atcr.byjp.me | No | 0.4.999 |
 | ✅ atgrp-critter.bigfluffy.dog | No | 0.10.0 |
-| ✅ atme.im | No | 0.4.6000 |
-| ✅ atmo.eraland.net | No | 0.4.5069 |
+| ✅ atme.im | No | 0.4.7001 |
+| ✅ atmo.eraland.net | No | 0.4.7001 |
 | ❌ atmo.princeps-poesis.xyz | No | 0.4.5009 |
 | ✅ atmo2.mk.gg | Yes | cirrus 0.12.0 |
 | ✅ atmos.cv | No | 0.4.6000 |
-| ✅ atmos.tadanemuinda.com | No | 0.4.6000 |
+| ✅ atmos.tadanemuinda.com | No | 0.4.7001 |
 | ✅ atmosphere.games | No | 0.4.6000 |
 | ❌ atmosphere.lore.earth | No | tranquil 0.10.0 |
 | ✅ atom.new.incorso.xyz | No | blue-nile-pds v1.0.0 |
@@ -512,122 +467,114 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ atp.momandpop.network | No | 0.4.6000 |
 | ✅ atp.mothb.at | No | tranquil 0.8.0 |
 | ❌ atp.referendumapp.com | No | ??? |
-| ✅ atp.retroheart.net | No | 0.4.6000 |
-| ✅ atp.shaunguimond.com | No | 0.4.6000 |
+| ✅ atp.retroheart.net | No | 0.4.7001 |
+| ✅ atp.shaunguimond.com | No | 0.4.7001 |
 | ✅ atp.tochu-cha.net | Yes | mypds v0.1.dev380+g5395b136c |
-| ✅ atp.willisdoering.net | No | 0.4.6000 |
+| ✅ atp.willisdoering.net | No | 0.4.7001 |
 | ✅ atpds.solar1st.xyz | No | tranquil 0.9.1 |
 | ✅ atprotify.me | Yes | ??? |
 | ✅ atproto-pds-dev.fr04.zio.sh | No | 0.4.5051 |
 | ✅ atproto-pds.drweissbrot.net | No | 0.4.204 |
 | ✅ atproto-pds.saiyajin.space | No | 0.4.5037 |
 | ✅ atproto.averay.com | No | 0.4.6000 |
-| ✅ atproto.bayo.social | No | 0.4.6000 |
+| ✅ atproto.bayo.social | No | 0.4.7001 |
 | ✅ atproto.brid.gy | No | ??? |
-| ✅ atproto.bront.rodeo | No | 0.4.6000 |
-| ✅ atproto.caav.me | No | 0.4.6000 |
+| ✅ atproto.bront.rodeo | No | 0.4.7001 |
+| ✅ atproto.caav.me | No | 0.4.7001 |
 | ✅ atproto.ceo | No | 0.4.6000 |
 | ✅ atproto.chain-of-thought.org | No | 0.4.5043 |
-| ❌ atproto.cizzuk.net | No | N/A |
 | ✅ atproto.crowconclave.dev | No | 0.4.6000 |
-| ✅ atproto.digitalmethods.net | No | 0.4.6000 |
-| ✅ atproto.elon.li | No | 0.4.6000 |
+| ✅ atproto.digitalmethods.net | No | 0.4.7001 |
+| ✅ atproto.elon.li | No | 0.4.7001 |
 | ✅ atproto.feets.co.nz | No | 0.4.7001 |
 | ✅ atproto.funnydragons.lol | No | tranquil 0.10.0 |
 | ❌ atproto.irminsul.cc | No | ??? |
 | ✅ atproto.isincredibly.gay | No | 0.4.5051 |
 | ✅ atproto.jad.tl | No | 0.4.5009 |
-| ✅ atproto.kevinshelley.net | No | 0.4.6000 |
+| ✅ atproto.kevinshelley.net | No | 0.4.7001 |
 | ✅ atproto.kiva.lgbt | No | tranquil 0.6.6 |
 | ✅ atproto.kyriog.fr | No | 0.4.6000 |
-| ✅ atproto.namandixit.net | No | 0.4.6000 |
+| ✅ atproto.namandixit.net | No | 0.4.7001 |
 | ✅ atproto.okaits7534.net | No | tranquil 0.9.1 |
 | ✅ atproto.openclaw-france.fr | Yes | 0.4.5034 |
 | ✅ atproto.pnm.tf | No | tranquil 0.10.0 |
-| ✅ atproto.redflag.ps | No | 0.4.6000 |
+| ✅ atproto.redflag.ps | No | 0.4.7001 |
 | ✅ atproto.spacepandas.eu | No | N/A |
 | ✅ atproto.tala.family | No | 0.4.5009 |
 | ✅ atproto.tiuxo.com | No | 0.4.5069 |
-| ✅ atproto.twonum.org | No | 0.4.6000 |
-| ✅ atprotocratespds.bringyourown.computer | No | 0.15.0-rc.4+ts1789589576 |
+| ✅ atproto.twonum.org | No | 0.4.7001 |
+| ❌ atprotocratespds.bringyourown.computer | No | 0.15.0-rc.4+ts1789589576 |
 | ✅ attest.monster | No | 0.4.5034 |
 | ✅ attic.zbrox.com | No | 0.4.6000 |
-| ✅ aurum.saturnali.net | No | 0.4.5051 |
+| ❌ aurum.saturnali.net | No | 0.4.5051 |
 | ✅ autario.link | No | 0.4.6000 |
-| ❌ auth.pds.techne.town | No | ??? |
 | ✅ awesom.caderz.cc | No | 0.4.208 |
 | ✅ axxium.promethean.rest | No | 0.4.5036 |
 | ✅ ayame.moe | No | 0.4.5051 |
 | ✅ b.ersei.net | No | 0.4.7001 |
-| ✅ b.lordfuckpuppy.social | No | 0.4.6000 |
+| ✅ b.lordfuckpuppy.social | No | 0.4.7001 |
 | ❌ b.neutral-human.net | No | 0.4.6000 |
 | ✅ b.yufushiro.dev | No | 0.4.6000 |
-| ❌ b16dbcd7db840b.app.lhr.life | No | ??? |
-| ✅ b3.hk | No | 0.4.6000 |
-| ✅ babfurs.social | No | 0.4.6000 |
+| ✅ b3.hk | No | 0.4.7001 |
+| ✅ babfurs.social | No | 0.4.7001 |
 | ✅ babu.dev | No | v0.1.16-ded443d7 |
 | ✅ bacterial.pub | No | 0.4.5027 |
 | ❌ badpds.avathefoxxo.gay | No | ??? |
 | ✅ bag.laugh.town | No | 0.5.62 |
-| ✅ bailey.protobase.at | No | 0.4.6000 |
+| ✅ bailey.protobase.at | No | 0.4.7001 |
 | ✅ bakara.hosts.hypercerts.dev | Yes | 0.4.6000 |
-| ✅ balasarius.co.uk | No | 0.4.6000 |
-| ✅ banana-party.objkt.dev | No | 0.4.6000 |
+| ✅ balasarius.co.uk | No | 0.4.7001 |
+| ✅ banana-party.objkt.dev | No | 0.4.7001 |
 | ✅ banjo.paullieberman.org | No | 0.4.219 |
-| ✅ barsinister.net | No | 0.4.6000 |
+| ✅ barsinister.net | No | 0.4.7001 |
 | ✅ baselbiet.free | Yes | 0.4.5051 |
-| ❌ bb-drill-85eb22e75009-source-pds.brightblur.app | No | ??? |
-| ❌ bb-drill-c454175ac981-source-pds.brightblur.app | No | ??? |
-| ❌ bb-drill-c454175ac981-target-pds.brightblur.app | No | ??? |
 | ❌ be50a096.one.olares.fashion | No | ??? |
-| ❌ beacon-staging.gitcoin.co | No | ??? |
-| ❌ beacon.gitcoin.co | No | ??? |
 | ✅ beagaydocrim.es | No | 0.4.219 |
 | ✅ bear1.croft.click | No | 0.68.2 |
 | ✅ beatrice.wtf | No | 0.4.138 |
-| ✅ beings.id | No | 0.4.6000 |
+| ✅ beings.id | No | 0.4.7001 |
 | ✅ bejust.social | No | 0.4.7001 |
 | ✅ beta.grapevyne.social | No | tranquil 0.9.1 |
 | ✅ bevenhall.net | No | 0.4.5027 |
 | ❌ bf6f1242.one.olares.fashion | No | ??? |
 | ✅ bigwave.social | No | 0.4.219 |
-| ✅ bishop.blue | No | 0.4.6000 |
-| ✅ bitemy.app | No | 0.4.6000 |
-| ✅ bitlevel.at | No | 0.4.6000 |
+| ✅ bishop.blue | No | 0.4.7001 |
+| ✅ bitemy.app | No | 0.4.7001 |
+| ✅ bitlevel.at | No | 0.4.7001 |
 | ✅ bivri.net | Yes | 0.4.5037 |
 | ✅ blacksky.app | Yes | N/A |
-| ✅ blackstar.quest | No | 0.4.6000 |
+| ✅ blackstar.quest | No | 0.4.7001 |
 | ✅ blanket.exentio.sexy | No | tranquil 0.10.0 |
 | ✅ blau.actinia.xyz | No | 0.4.7001 |
 | ✅ blcst.net | No | 0.4.5001 |
 | ✅ blep.cat | No | 0.4.6000 |
 | ✅ blinkers.dev | No | ??? |
-| ✅ blipbleep.xyz | No | 0.4.6000 |
+| ✅ blipbleep.xyz | No | 0.4.7001 |
 | ✅ block36.gay | No | 0.4.5009 |
-| ✅ blogsky.venki.dev | No | 0.4.6000 |
-| ✅ blonde.gg | No | 0.4.6000 |
-| ✅ bloo.ski | No | 0.4.6000 |
-| ✅ bloodmoon-network.de | No | 0.4.6000 |
+| ✅ blogsky.venki.dev | No | 0.4.7001 |
+| ✅ blonde.gg | No | 0.4.7001 |
+| ✅ bloo.ski | No | 0.4.7001 |
+| ✅ bloodmoon-network.de | No | 0.4.7001 |
 | ✅ blsky.ignohr.com | No | 0.4.5069 |
-| ✅ blu.pikafan.de | No | 0.4.6000 |
+| ✅ blu.pikafan.de | No | 0.4.7001 |
 | ❌ blue-74ed59.ci.autonomic.zone | No | ??? |
 | ❌ blue-b8fad0.ci.autonomic.zone | No | ??? |
-| ✅ blue-ocean.social | No | 0.4.6000 |
+| ✅ blue-ocean.social | No | 0.4.7001 |
 | ✅ blue.ahri.cloud | No | 0.4.5051 |
 | ✅ blue.alexraustin.com | No | 0.4.5027 |
-| ✅ blue.ciql.net | No | 0.4.6000 |
+| ✅ blue.ciql.net | No | 0.4.7001 |
 | ✅ blue.eldritch.gift | No | 0.4.182 |
 | ✅ blue.frazerm.com | No | 0.4.5069 |
 | ✅ blue.jbonomi.dev | No | 0.4.5027 |
 | ✅ blue.matios.pics | No | 0.4.193 |
-| ✅ blue.mocodbo.com | No | 0.4.6000 |
+| ✅ blue.mocodbo.com | No | 0.4.7001 |
 | ✅ blue.moncur.me.uk | No | 0.4.193 |
-| ✅ blue.opland.net | No | 0.4.5069 |
+| ✅ blue.opland.net | No | 0.4.7001 |
 | ✅ blue.passwor.de | No | 0.4.5051 |
-| ✅ blue.tsnx.net | No | 0.4.6000 |
+| ✅ blue.tsnx.net | No | 0.4.7001 |
 | ✅ blue.xerfec.fr | No | 0.4.7001 |
 | ✅ blueshifted.dev | No | 0.4.6000 |
-| ✅ bluesky-fediverse.francecentral.cloudapp.azure.com | No | 0.4.6000 |
+| ✅ bluesky-fediverse.francecentral.cloudapp.azure.com | No | 0.4.7001 |
 | ❌ bluesky-pds-mdrt.srv1843209.hstgr.cloud | No | 0.4.182 |
 | ✅ bluesky-pds-production.up.railway.app | No | 0.4.5051 |
 | ✅ bluesky-pds.at.fsl.sh | No | 0.4.6000 |
@@ -636,229 +583,225 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ bluesky.21crypto.ch | No | 0.4.67 |
 | ✅ bluesky.5i.fi | No | 0.4.5051 |
 | ❌ bluesky.abcraft19.dpdns.org | No | ??? |
-| ✅ bluesky.adriansmares.ro | No | 0.4.6000 |
-| ✅ bluesky.advancemed.com.au | No | 0.4.6000 |
+| ✅ bluesky.adriansmares.ro | No | 0.4.7001 |
+| ✅ bluesky.advancemed.com.au | No | 0.4.7001 |
 | ✅ bluesky.aevumdecessus.com | No | N/A |
 | ❌ bluesky.amaat.be | No | 0.4.6000 |
-| ❌ bluesky.aporter.xyz | No | 0.4.5037 |
-| ❌ bluesky.app.home179.fr | No | 0.4.6000 |
+| ✅ bluesky.aporter.xyz | No | 0.4.5037 |
 | ✅ bluesky.apprich-web.de | No | 0.4.7001 |
-| ✅ bluesky.asaken1021.net | No | 0.4.6000 |
-| ✅ bluesky.avaars.com | No | 0.4.6000 |
-| ✅ bluesky.babiak.dev | No | 0.4.6000 |
-| ✅ bluesky.bachar.co | No | 0.4.6000 |
+| ✅ bluesky.asaken1021.net | No | 0.4.7001 |
+| ✅ bluesky.avaars.com | No | 0.4.7001 |
+| ✅ bluesky.babiak.dev | No | 0.4.7001 |
+| ✅ bluesky.bachar.co | No | 0.4.7001 |
 | ✅ bluesky.bananastorm.com | No | 0.4.107 |
-| ✅ bluesky.barber-loera.com | No | 0.4.6000 |
+| ✅ bluesky.barber-loera.com | No | 0.4.7001 |
 | ✅ bluesky.basking.monster | No | 0.4.193 |
-| ✅ bluesky.benbrook.me | No | 0.4.6000 |
+| ✅ bluesky.benbrook.me | No | 0.4.7001 |
 | ✅ bluesky.bitbybitphoto.com | No | 0.4.5034 |
 | ❌ bluesky.bitbybitsynths.com | No | 0.4.5034 |
-| ✅ bluesky.blockcerts.io | No | 0.4.6000 |
-| ❌ bluesky.bottle.themcrew.online | No | ??? |
+| ✅ bluesky.blockcerts.io | No | 0.4.7001 |
 | ✅ bluesky.boucey.fr | No | 0.4.5065 |
-| ✅ bluesky.brodin.rocks | No | 0.4.6000 |
+| ✅ bluesky.brodin.rocks | No | 0.4.7001 |
 | ✅ bluesky.bryantserver.com | No | 0.4.5069 |
-| ❌ bluesky.bulwarkob.com | No | 0.4.6000 |
-| ✅ bluesky.casually.cat | No | 0.4.5069 |
-| ✅ bluesky.cdecker08.dev | No | 0.4.5069 |
-| ✅ bluesky.ciosciaa.net | No | 0.4.6000 |
-| ✅ bluesky.claycrib.net | No | 0.4.6000 |
+| ✅ bluesky.bulwarkob.com | No | 0.4.7001 |
+| ✅ bluesky.casually.cat | No | 0.4.7001 |
+| ✅ bluesky.cdecker08.dev | No | 0.4.7001 |
+| ✅ bluesky.ciosciaa.net | No | 0.4.7001 |
+| ✅ bluesky.claycrib.net | No | 0.4.7001 |
 | ✅ bluesky.cole.gb.net | No | 0.4.208 |
-| ✅ bluesky.constaq.se | No | 0.4.6000 |
+| ✅ bluesky.constaq.se | No | 0.4.7001 |
 | ✅ bluesky.coronacloud.love | No | 0.4.107 |
-| ✅ bluesky.crazher.com | No | 0.4.6000 |
+| ✅ bluesky.crazher.com | No | 0.4.7001 |
 | ✅ bluesky.crazycoder.dev | No | 0.4.6000 |
 | ✅ bluesky.cromulus.com | No | 0.4.67 |
 | ✅ bluesky.cryne.me | No | 0.4.107 |
 | ✅ bluesky.daleslacklondon.uk | No | 0.4.6000 |
-| ❌ bluesky.dannyrubio.dev | No | 0.4.5065 |
-| ✅ bluesky.dkpds.net | No | 0.4.6000 |
+| ✅ bluesky.dkpds.net | No | 0.4.7001 |
 | ✅ bluesky.drg.lol | No | 0.4.7001 |
-| ✅ bluesky.druid.fi | No | 0.4.6000 |
-| ✅ bluesky.dsimon.com | No | 0.4.6000 |
+| ✅ bluesky.druid.fi | No | 0.4.7001 |
+| ✅ bluesky.dsimon.com | No | 0.4.7001 |
 | ✅ bluesky.duck.moe | No | 0.4.204 |
-| ✅ bluesky.dylanw.dev | No | 0.4.6000 |
+| ✅ bluesky.dylanw.dev | No | 0.4.7001 |
 | ✅ bluesky.ebtegtman.com | No | 0.4.193 |
 | ✅ bluesky.ekgld.com | No | 0.4.5044 |
-| ✅ bluesky.epicliem.com | No | 0.4.6000 |
+| ✅ bluesky.epicliem.com | No | 0.4.7001 |
 | ✅ bluesky.erwanleboucher.dev | No | cocoon v0.16.0-0-gad90008 |
 | ✅ bluesky.fishnet.vip | No | 0.4.204 |
 | ✅ bluesky.foestauf.dev | No | 0.4.5069 |
-| ✅ bluesky.fr0sty1997.red | No | 0.4.6000 |
+| ✅ bluesky.fr0sty1997.red | No | 0.4.7001 |
 | ❌ bluesky.gare.au | No | 0.4.74 |
-| ✅ bluesky.gilltrick.com | No | 0.4.6000 |
-| ✅ bluesky.greifenhorst.de | No | 0.4.6000 |
-| ✅ bluesky.grotte.org | No | 0.4.6000 |
+| ✅ bluesky.gilltrick.com | No | 0.4.7001 |
+| ✅ bluesky.greifenhorst.de | No | 0.4.7001 |
+| ✅ bluesky.grotte.org | No | 0.4.7001 |
 | ✅ bluesky.gyozaguy.com | No | 0.4.6000 |
 | ✅ bluesky.haojia-wu.com | No | 0.4.67 |
 | ✅ bluesky.hare1039.top | No | 0.4.5009 |
 | ✅ bluesky.hka-cloud.de | No | 0.4.219 |
 | ✅ bluesky.home.notquite.me | No | 0.4.6000 |
-| ✅ bluesky.hotmilk.space | No | 0.4.6000 |
+| ✅ bluesky.hotmilk.space | No | 0.4.7001 |
 | ✅ bluesky.ii.coop | No | 0.4.6000 |
 | ❌ bluesky.inoreader.com | No | 0.4.6000 |
-| ✅ bluesky.itinthedatacenter.com | No | 0.4.6000 |
-| ✅ bluesky.j-makoto.online | No | 0.4.6000 |
-| ✅ bluesky.ja.meshiller.com | No | 0.4.6000 |
+| ✅ bluesky.itinthedatacenter.com | No | 0.4.7001 |
+| ✅ bluesky.j-makoto.online | No | 0.4.7001 |
+| ✅ bluesky.ja.meshiller.com | No | 0.4.7001 |
 | ✅ bluesky.jasonwilderphotography.com | No | 0.4.7001 |
 | ✅ bluesky.joyboycloud.xyz | No | 0.4.6000 |
-| ✅ bluesky.kevin-dee.com | No | 0.4.6000 |
-| ✅ bluesky.kiefer.dk | No | 0.4.6000 |
-| ✅ bluesky.kk7okt.net | No | 0.4.6000 |
-| ✅ bluesky.koehn.com | No | 0.4.6000 |
-| ✅ bluesky.kotzker.org | No | 0.4.6000 |
-| ✅ bluesky.kyledev.co | No | 0.4.5069 |
-| ✅ bluesky.lanacomrie.com | No | 0.4.5051 |
+| ✅ bluesky.kevin-dee.com | No | 0.4.7001 |
+| ✅ bluesky.kiefer.dk | No | 0.4.7001 |
+| ✅ bluesky.kk7okt.net | No | 0.4.7001 |
+| ✅ bluesky.koehn.com | No | 0.4.7001 |
+| ✅ bluesky.kotzker.org | No | 0.4.7001 |
+| ✅ bluesky.kyledev.co | No | 0.4.7001 |
+| ✅ bluesky.lanacomrie.com | No | 0.4.7001 |
 | ✅ bluesky.landlordsguild.com | No | 0.4.7001 |
-| ✅ bluesky.lazzurs.net | No | 0.4.6000 |
-| ✅ bluesky.lends.fr | No | 0.4.6000 |
-| ✅ bluesky.literatecomputing.com | No | 0.4.6000 |
-| ✅ bluesky.llarian.net | No | 0.4.6000 |
+| ✅ bluesky.lazzurs.net | No | 0.4.7001 |
+| ✅ bluesky.lends.fr | No | 0.4.7001 |
+| ✅ bluesky.literatecomputing.com | No | 0.4.7001 |
+| ✅ bluesky.llarian.net | No | 0.4.7001 |
 | ✅ bluesky.loopt.ca | No | 0.4.193 |
-| ✅ bluesky.mancity.com | No | 0.4.6000 |
-| ✅ bluesky.marcelstiller.com | No | 0.4.6000 |
+| ✅ bluesky.mancity.com | No | 0.4.7001 |
+| ✅ bluesky.marcelstiller.com | No | 0.4.7001 |
 | ✅ bluesky.marenubium.onmypc.net | No | 0.4.5034 |
 | ✅ bluesky.marud.fr | No | 0.4.5065 |
 | ✅ bluesky.massi1008.eu | No | 0.4.208 |
 | ✅ bluesky.masuhr.ch | No | 0.4.5069 |
 | ✅ bluesky.memohat.xyz | No | 0.4.5026 |
-| ✅ bluesky.mena.house | No | 0.4.6000 |
-| ✅ bluesky.mer-cantile.com | No | 0.4.6000 |
-| ✅ bluesky.metalbanana.net | No | 0.4.6000 |
-| ✅ bluesky.mingkai.me | No | 0.4.6000 |
+| ✅ bluesky.mena.house | No | 0.4.7001 |
+| ✅ bluesky.mer-cantile.com | No | 0.4.7001 |
+| ❌ bluesky.metalbanana.net | No | 0.4.6000 |
+| ✅ bluesky.mingkai.me | No | 0.4.7001 |
 | ✅ bluesky.mishki.digital | No | 0.4.67 |
 | ✅ bluesky.motchie.social | No | 0.4.5069 |
 | ✅ bluesky.mousses.xyz | No | 0.4.5051 |
 | ✅ bluesky.namisunami.com | No | 0.4.208 |
 | ✅ bluesky.neodi.us | No | 0.4.107 |
 | ✅ bluesky.nickthesick.com | No | 0.4.7001 |
-| ✅ bluesky.nissesdomain.org | No | 0.4.6000 |
+| ✅ bluesky.nissesdomain.org | No | 0.4.7001 |
 | ✅ bluesky.niya-it.nl | No | 0.4.193 |
 | ✅ bluesky.nord.digital | No | 0.4.74 |
 | ✅ bluesky.notify.kartoffel.cloud | No | 0.4.7001 |
-| ✅ bluesky.nprsucks.com | No | 0.4.6000 |
+| ✅ bluesky.nprsucks.com | No | 0.4.7001 |
 | ✅ bluesky.oneportals.com | No | 0.4.182 |
 | ✅ bluesky.onno.cool | No | 0.4.5027 |
 | ❌ bluesky.oursocials.xyz | No | 0.4.6000 |
 | ✅ bluesky.panakotta00.dev | No | 0.4.193 |
-| ❌ bluesky.patchokki.art | No | 0.4.193 |
+| ✅ bluesky.patchokki.art | No | 0.4.193 |
 | ❌ bluesky.pds.nouveauprintemps.org | No | 0.4.5009 |
 | ✅ bluesky.purdynet.com | No | 0.4.5034 |
-| ✅ bluesky.pygrammer.ru | No | 0.4.6000 |
-| ✅ bluesky.queerbeast.com | No | 0.4.6000 |
+| ✅ bluesky.pygrammer.ru | No | 0.4.7001 |
+| ✅ bluesky.queerbeast.com | No | 0.4.7001 |
 | ✅ bluesky.rampedindent.xyz | No | 0.4.219 |
-| ❌ bluesky.rebelonion.dev | No | 0.4.6000 |
-| ✅ bluesky.redeyesocial.com | No | 0.4.6000 |
+| ✅ bluesky.rebelonion.dev | No | 0.4.7001 |
+| ✅ bluesky.redeyesocial.com | No | 0.4.7001 |
 | ✅ bluesky.robots.beer | No | 0.4.5051 |
 | ✅ bluesky.rocketfilms.tv | No | 0.4.6000 |
 | ✅ bluesky.romaindupuy.tech | No | 0.4.5049 |
 | ✅ bluesky.rondie.org | No | 0.4.7001 |
 | ✅ bluesky.ropoko.net | No | 0.4.55 |
 | ✅ bluesky.rosafamily.net | No | 0.4.5037 |
-| ✅ bluesky.sakurariver.ca | No | 0.4.6000 |
+| ✅ bluesky.sakurariver.ca | No | 0.4.7001 |
 | ✅ bluesky.sanin.dev | No | 0.4.5034 |
 | ✅ bluesky.sbirchler.ch | No | 0.4.6000 |
-| ✅ bluesky.scalastic.io | No | 0.4.6000 |
+| ✅ bluesky.scalastic.io | No | 0.4.7001 |
 | ✅ bluesky.scam-mail.me | No | 0.4.67 |
 | ✅ bluesky.scfreiburg.com | No | 0.4.204 |
 | ✅ bluesky.schweren.dev | No | 0.4.7001 |
 | ✅ bluesky.scorpa.de | No | 0.4.5046 |
 | ✅ bluesky.sebbem.se | No | 0.4.7001 |
-| ✅ bluesky.shanly.fr | No | 0.4.6000 |
+| ✅ bluesky.shanly.fr | No | 0.4.7001 |
 | ✅ bluesky.shiny-task.com | No | 0.4.5051 |
 | ✅ bluesky.siacone.art | No | 0.4.6000 |
-| ✅ bluesky.skylord.io | No | 0.4.6000 |
+| ✅ bluesky.skylord.io | No | 0.4.7001 |
 | ✅ bluesky.skylt.ovh | No | 0.4.107 |
 | ✅ bluesky.smoothnet.org | No | 0.4.6000 |
-| ✅ bluesky.socket.es | No | 0.4.6000 |
-| ✅ bluesky.sopo.me | No | 0.4.6000 |
-| ✅ bluesky.speely.net | No | 0.4.6000 |
-| ✅ bluesky.starfyre.de | No | 0.4.6000 |
+| ✅ bluesky.socket.es | No | 0.4.7001 |
+| ✅ bluesky.sopo.me | No | 0.4.7001 |
+| ✅ bluesky.speely.net | No | 0.4.7001 |
+| ✅ bluesky.starfyre.de | No | 0.4.7001 |
 | ✅ bluesky.strawhats.cc | Yes | 0.4.6000 |
-| ✅ bluesky.sys64.dev | No | 0.4.6000 |
-| ✅ bluesky.talaria-tech.com | No | 0.4.6000 |
-| ✅ bluesky.tatakaibo.xyz | No | 0.4.6000 |
+| ✅ bluesky.sys64.dev | No | 0.4.7001 |
+| ✅ bluesky.talaria-tech.com | No | 0.4.7001 |
+| ✅ bluesky.tatakaibo.xyz | No | 0.4.7001 |
 | ✅ bluesky.techdragon.au | No | 0.4.6000 |
 | ✅ bluesky.theberts.com | No | 0.4.193 |
 | ✅ bluesky.thecrimsontint.com | No | 0.4.1-r9 |
 | ✅ bluesky.theoldbadger.me | No | 0.4.5027 |
-| ✅ bluesky.thereisnocat.com | No | 0.4.6000 |
+| ✅ bluesky.thereisnocat.com | No | 0.4.7001 |
 | ✅ bluesky.therobbiedavis.com | No | 0.4.7001 |
-| ✅ bluesky.theworldofythaq.com | No | 0.4.5069 |
-| ✅ bluesky.torchwood.me | No | 0.4.6000 |
+| ✅ bluesky.theworldofythaq.com | No | 0.4.7001 |
+| ✅ bluesky.torchwood.me | No | 0.4.7001 |
 | ✅ bluesky.trashlabs.de | No | 0.4.5051 |
 | ✅ bluesky.travisboss.xyz | No | 0.4.5069 |
 | ✅ bluesky.trev.app | No | 0.4.5051 |
 | ✅ bluesky.trojaner.dev | No | 0.4.6000 |
-| ✅ bluesky.unitedparadigms.studio | No | 0.4.6000 |
+| ✅ bluesky.unitedparadigms.studio | No | 0.4.7001 |
 | ✅ bluesky.vandervilt.com | No | 0.4.7001 |
 | ✅ bluesky.varney.fr | No | 0.4.5051 |
 | ✅ bluesky.victimcache.com | No | 0.4.5034 |
 | ✅ bluesky.virgile62150.fr | No | 0.4.193 |
-| ✅ bluesky.vishnurajeevan.com | No | 0.4.6000 |
-| ✅ bluesky.web.home.steahr.net | No | 0.4.6000 |
-| ✅ bluesky.xeronith.com | No | 0.4.6000 |
+| ✅ bluesky.vishnurajeevan.com | No | 0.4.7001 |
+| ✅ bluesky.web.home.steahr.net | No | 0.4.7001 |
+| ✅ bluesky.xeronith.com | No | 0.4.7001 |
 | ✅ bluesky.xsns.jp | No | 0.4.5069 |
-| ✅ bluesky.xuereb.family | No | 0.4.6000 |
-| ✅ bluesky.yorgos.net.gr | No | 0.4.6000 |
+| ✅ bluesky.xuereb.family | No | 0.4.7001 |
+| ✅ bluesky.yorgos.net.gr | No | 0.4.7001 |
 | ✅ bluesky.yperman.eu | No | 0.4.6000 |
-| ✅ bluesky.zergy.net | No | 0.4.6000 |
-| ✅ bluesky.zwangsjacken.net | No | 0.4.6000 |
-| ✅ blueskyb.org | No | 0.4.6000 |
+| ❌ bluesky.zergy.net | No | 0.4.6000 |
+| ✅ bluesky.zwangsjacken.net | No | 0.4.7001 |
+| ✅ blueskyb.org | No | 0.4.7001 |
 | ✅ blueskyflare.com | No | N/A |
 | ❌ blueskypds.apislogic.com | No | 0.4.6000 |
-| ✅ blueskypds.nunn.nu | No | 0.4.6000 |
-| ✅ blueskys.social | No | 0.4.6000 |
-| ✅ blusky.mando.club | No | 0.4.6000 |
-| ✅ blux.productions | No | 0.4.6000 |
+| ✅ blueskypds.nunn.nu | No | 0.4.7001 |
+| ✅ blueskys.social | No | 0.4.7001 |
+| ✅ blusky.mando.club | No | 0.4.7001 |
+| ✅ blux.productions | No | 0.4.7001 |
 | ✅ bn2b.com | No | 0.4.193 |
-| ✅ bnuuy.wtf | No | 0.4.6000 |
+| ✅ bnuuy.wtf | No | 0.4.7001 |
 | ✅ bolte.garden | No | 0.4.5065 |
-| ✅ bonedisk.com | No | 0.4.6000 |
+| ✅ bonedisk.com | No | 0.4.7001 |
 | ✅ bookhive.social | No | 0.4.7001 |
 | ✅ boomerland.de | No | tranquil 0.8.0 |
 | ✅ boskma.frl | No | 0.4.5051 |
 | ❌ bot.araul.in | No | 0.4.6000 |
-| ✅ bousky.social | No | 0.4.6000 |
-| ✅ bramley-lack.at | No | 0.4.6000 |
+| ✅ bousky.social | No | 0.4.7001 |
+| ✅ bramley-lack.at | No | 0.4.7001 |
 | ✅ breadcrumbs.id | No | tranquil 0.6.6 |
-| ✅ brgr.zone | No | 0.4.6000 |
-| ❌ brightblur-pds-check.joeinnes.workers.dev | No | ??? |
-| ✅ brioco.space | No | 0.4.6000 |
-| ✅ brittg.com | No | 0.4.5069 |
+| ✅ brgr.zone | No | 0.4.7001 |
+| ✅ brioco.space | No | 0.4.7001 |
+| ✅ brittg.com | No | 0.4.7001 |
 | ✅ broggl.farm | No | N/A |
-| ✅ bryant.family | No | 0.4.6000 |
-| ✅ bs.978live.com | No | 0.4.6000 |
-| ✅ bs.cafepots.net | No | 0.4.6000 |
-| ✅ bs.cqmn.sh | No | 0.4.6000 |
+| ✅ bryant.family | No | 0.4.7001 |
+| ✅ bs.978live.com | No | 0.4.7001 |
+| ✅ bs.cafepots.net | No | 0.4.7001 |
+| ✅ bs.cqmn.sh | No | 0.4.7001 |
 | ✅ bs.disruption-systems.com | No | 0.4.5051 |
 | ❌ bs.ellbur.com | No | 0.4.5027 |
-| ✅ bs.fribbynetwork.net | No | 0.4.6000 |
+| ✅ bs.fribbynetwork.net | No | 0.4.7001 |
 | ✅ bs.girlskissi.ng | No | 0.4.6000 |
 | ✅ bs.idiocy.org | No | 0.4.5051 |
 | ✅ bs.ilyamikcoder.com | No | 0.4.219 |
 | ❌ bs.janus.ovh | No | 0.4.6000 |
 | ✅ bs.jtophermedia.com | No | 0.4.5009 |
-| ✅ bs.kelbie.scot | No | 0.4.6000 |
-| ✅ bs.lastcallphotography.com | No | 0.4.6000 |
+| ✅ bs.kelbie.scot | No | 0.4.7001 |
+| ✅ bs.lastcallphotography.com | No | 0.4.7001 |
 | ✅ bs.lehtiin.eu | No | N/A |
 | ✅ bs.mattsteg.com | No | N/A |
-| ✅ bs.meowinter.net | No | 0.4.6000 |
+| ✅ bs.meowinter.net | No | 0.4.7001 |
 | ✅ bs.mgjer.de | No | 0.4.219 |
 | ✅ bs.musou.dev | No | 0.4.5037 |
-| ✅ bs.nzcow.com | No | 0.4.6000 |
+| ❌ bs.nzcow.com | No | 0.4.6000 |
 | ✅ bs.omniskop.de | No | 0.4.5051 |
 | ✅ bs.oomfie.space | No | 0.4.5051 |
 | ✅ bs.peterkramer.eu | No | 0.4.193 |
 | ✅ bs.podonaut.com | No | 0.4.208 |
 | ✅ bs.possumpat.io | No | 0.4.5051 |
-| ✅ bs.seyedjafari.com | No | 0.4.6000 |
+| ✅ bs.seyedjafari.com | No | 0.4.7001 |
 | ✅ bs.sincobertura.net | No | 0.4.5037 |
 | ❌ bs.syruptrap.net | No | 0.4.6000 |
 | ❌ bs.version30.net | No | 0.4.6000 |
-| ✅ bs1.stoiccebalrai.com | No | 0.4.6000 |
-| ✅ bsk.ujnet.org | No | 0.4.6000 |
-| ✅ bsky-on.rave.page | No | 0.4.6000 |
+| ✅ bs1.stoiccebalrai.com | No | 0.4.7001 |
+| ✅ bsk.ujnet.org | No | 0.4.7001 |
+| ✅ bsky-on.rave.page | No | 0.4.7001 |
 | ❌ bsky-pds-t1.exe.xyz | No | ??? |
 | ❌ bsky-pds-t2.exe.xyz | No | ??? |
 | ❌ bsky-pds-t3.exe.xyz | No | ??? |
@@ -868,142 +811,142 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ bsky-pds.h3z.jp | No | 0.4.5031 |
 | ✅ bsky-pds.lamberti.io | No | 0.4.6000 |
 | ✅ bsky-pds.nofollow.me | No | 0.4.6000 |
-| ✅ bsky-pds.ogamen.net | No | 0.4.6000 |
-| ✅ bsky-pds.petertanner.dev | No | 0.4.6000 |
+| ✅ bsky-pds.ogamen.net | No | 0.4.7001 |
+| ✅ bsky-pds.petertanner.dev | No | 0.4.7001 |
 | ✅ bsky-pds.sharky.codes | No | 0.4.182 |
 | ✅ bsky.0k.io | No | 0.4.5051 |
 | ✅ bsky.39music.dance | No | 0.4.7001 |
-| ✅ bsky.3v1lstuff.de | No | 0.4.6000 |
+| ✅ bsky.3v1lstuff.de | No | 0.4.7001 |
 | ✅ bsky.99rst.org | No | 0.4.6000 |
-| ✅ bsky.acerascal.com | No | 0.4.6000 |
+| ✅ bsky.acerascal.com | No | 0.4.7001 |
 | ✅ bsky.acrion.social | No | 0.4.5001 |
 | ✅ bsky.adadoai.com | No | 0.4.5027 |
-| ✅ bsky.adamjacobus.dev | No | 0.4.6000 |
+| ✅ bsky.adamjacobus.dev | No | 0.4.7001 |
 | ✅ bsky.aenead.net | No | 0.4.208 |
 | ✅ bsky.aeronef.app | No | 0.4.6000 |
 | ✅ bsky.africa | No | blue-nile-pds v1.0.0 |
-| ✅ bsky.air11.social | No | 0.4.6000 |
-| ✅ bsky.aki.cat | No | 0.4.6000 |
-| ✅ bsky.alahmn.at | No | 0.4.6000 |
+| ✅ bsky.air11.social | No | 0.4.7001 |
+| ✅ bsky.aki.cat | No | 0.4.7001 |
+| ✅ bsky.alahmn.at | No | 0.4.7001 |
 | ✅ bsky.alexheiss.de | No | 0.4.6000 |
 | ✅ bsky.aliel.fr | No | 0.4.138 |
 | ✅ bsky.allan.run | No | 0.4.5069 |
-| ✅ bsky.alljoin.me | No | 0.4.6000 |
+| ✅ bsky.alljoin.me | No | 0.4.7001 |
 | ✅ bsky.alyx.pink | No | 0.4.6000 |
 | ✅ bsky.anh.blue | No | 0.4.7001 |
-| ✅ bsky.anthonychavez.dev | No | 0.4.6000 |
+| ✅ bsky.anthonychavez.dev | No | 0.4.7001 |
 | ✅ bsky.antti.codes | No | 0.4.7001 |
 | ✅ bsky.aradine.com | No | 0.4.193 |
-| ✅ bsky.arkravenvt.com | No | 0.4.6000 |
+| ✅ bsky.arkravenvt.com | No | 0.4.7001 |
 | ✅ bsky.arslaan.studio | No | 0.4.98 |
 | ✅ bsky.asianpianoman.com | No | 0.4.7001 |
-| ✅ bsky.athemis.de | No | 0.4.5069 |
-| ✅ bsky.atout-france.fr | No | 0.4.6000 |
-| ✅ bsky.auxel.co | No | 0.4.182 |
+| ✅ bsky.athemis.de | No | 0.4.7001 |
+| ✅ bsky.atout-france.fr | No | 0.4.7001 |
+| ✅ bsky.auxel.co | No | 0.4.7001 |
 | ✅ bsky.average.name | No | 0.4.5034 |
 | ✅ bsky.ayma.cat | No | 0.4.5065 |
 | ✅ bsky.bagon.my.id | No | N/A |
 | ✅ bsky.bark.wolp.chat | No | 0.4.6000 |
 | ✅ bsky.based.zone | No | 0.4.5034 |
-| ✅ bsky.basil.quest | No | 0.4.6000 |
+| ✅ bsky.basil.quest | No | 0.4.7001 |
 | ✅ bsky.bbinfra.net | No | 0.4.188 |
-| ✅ bsky.beefboyz.com | No | 0.4.6000 |
-| ✅ bsky.benface.com | No | 0.4.6000 |
+| ✅ bsky.beefboyz.com | No | 0.4.7001 |
+| ✅ bsky.benface.com | No | 0.4.7001 |
 | ❌ bsky.benkubin.com | No | 0.4.6000 |
 | ✅ bsky.bepste.in | No | 0.4.219 |
 | ❌ bsky.bertola.dk | No | ??? |
 | ✅ bsky.bhisd.me | No | 0.4.219 |
-| ✅ bsky.bigboy.us | No | 0.4.6000 |
+| ✅ bsky.bigboy.us | No | 0.4.7001 |
 | ✅ bsky.bioluminescentgames.com | No | 0.4.6000 |
-| ✅ bsky.biu.im | No | 0.4.6000 |
-| ✅ bsky.black-carp.net | No | 0.4.6000 |
+| ✅ bsky.biu.im | No | 0.4.7001 |
+| ✅ bsky.black-carp.net | No | 0.4.7001 |
 | ✅ bsky.blakesmith.me | No | 0.4.6000 |
 | ✅ bsky.blazebone.com | No | 0.4.5065 |
-| ✅ bsky.bnuuy.xyz | No | 0.4.6000 |
-| ✅ bsky.bombsquad.dev | No | 0.4.6000 |
+| ✅ bsky.bnuuy.xyz | No | 0.4.7001 |
+| ✅ bsky.bombsquad.dev | No | 0.4.7001 |
 | ✅ bsky.bortle-host.io | No | 0.4.5049 |
 | ✅ bsky.brendongames.com | No | 0.4.6000 |
 | ✅ bsky.briantajuddin.com | No | 0.4.6000 |
-| ✅ bsky.broken-moon.net | No | 0.4.6000 |
+| ✅ bsky.broken-moon.net | No | 0.4.7001 |
 | ✅ bsky.brumm.family | No | 0.4.5051 |
-| ✅ bsky.buldy.eu | No | 0.4.6000 |
-| ✅ bsky.bytecafe.de | No | 0.4.6000 |
-| ✅ bsky.c14.li | No | 0.4.6000 |
+| ✅ bsky.buldy.eu | No | 0.4.7001 |
+| ✅ bsky.bytecafe.de | No | 0.4.7001 |
+| ✅ bsky.c14.li | No | 0.4.7001 |
 | ✅ bsky.c2dv.com | No | 0.4.138 |
-| ✅ bsky.caffeinated.computer | No | 0.4.5069 |
+| ✅ bsky.caffeinated.computer | No | 0.4.7001 |
 | ❌ bsky.cagan.sarl | No | 0.4.188 |
-| ✅ bsky.call-151.net | No | 0.4.6000 |
-| ✅ bsky.callmephilip.com | No | 0.4.6000 |
-| ✅ bsky.carolan.io | No | 0.4.6000 |
+| ✅ bsky.call-151.net | No | 0.4.7001 |
+| ✅ bsky.callmephilip.com | No | 0.4.7001 |
+| ✅ bsky.carolan.io | No | 0.4.7001 |
 | ✅ bsky.carrier.family | No | 0.4.158 |
-| ✅ bsky.catboy.baby | No | 0.4.6000 |
+| ✅ bsky.catboy.baby | No | 0.4.7001 |
 | ✅ bsky.catgirlpatchouli.online | No | 0.4.5026 |
 | ✅ bsky.ccisd.me | No | 0.4.219 |
-| ✅ bsky.chagge.com | No | 0.4.6000 |
-| ✅ bsky.chaotic.cx | No | 0.4.6000 |
-| ✅ bsky.chasalin.nl | No | 0.4.6000 |
+| ✅ bsky.chagge.com | No | 0.4.7001 |
+| ✅ bsky.chaotic.cx | No | 0.4.5069 |
+| ✅ bsky.chasalin.nl | No | 0.4.7001 |
 | ✅ bsky.chooch.us | No | 0.4.7001 |
-| ✅ bsky.chrise.com | No | 0.4.6000 |
+| ✅ bsky.chrise.com | No | 0.4.7001 |
 | ✅ bsky.chrispritchard.co.uk | No | 0.4.6000 |
-| ✅ bsky.chrisvanderloo.com | No | 0.4.6000 |
-| ✅ bsky.circuitrinos.com | No | 0.4.6000 |
+| ✅ bsky.chrisvanderloo.com | No | 0.4.7001 |
+| ✅ bsky.circuitrinos.com | No | 0.4.7001 |
 | ✅ bsky.cocopoops.com | No | 0.4.59 |
-| ✅ bsky.coffeesec.com | No | 0.4.6000 |
-| ✅ bsky.col.social | No | 0.4.6000 |
+| ✅ bsky.coffeesec.com | No | 0.4.7001 |
+| ✅ bsky.col.social | No | 0.4.7001 |
 | ✅ bsky.cooey.club | No | 0.4.219 |
-| ✅ bsky.coolkid2342.co.uk | No | 0.4.6000 |
+| ✅ bsky.coolkid2342.co.uk | No | 0.4.7001 |
 | ✅ bsky.corgi.pub | No | 0.4.5069 |
-| ✅ bsky.corneliusmadsen.dk | No | 0.4.6000 |
-| ✅ bsky.corvidiot.com | No | 0.4.6000 |
-| ✅ bsky.cpacket.com | No | 0.4.6000 |
-| ✅ bsky.cruzgott.com | No | 0.4.6000 |
+| ✅ bsky.corneliusmadsen.dk | No | 0.4.7001 |
+| ✅ bsky.corvidiot.com | No | 0.4.7001 |
+| ✅ bsky.cpacket.com | No | 0.4.7001 |
+| ✅ bsky.cruzgott.com | No | 0.4.7001 |
 | ✅ bsky.cvts.nz | No | 0.4.7001 |
 | ✅ bsky.cyrilsebek.cz | No | 0.4.193 |
-| ✅ bsky.danielkent.net | No | 0.4.6000 |
-| ✅ bsky.darrenmoffatt.com | No | 0.4.6000 |
+| ✅ bsky.danielkent.net | No | 0.4.7001 |
+| ✅ bsky.darrenmoffatt.com | No | 0.4.7001 |
 | ✅ bsky.davepeck.dev | No | 0.4.5049 |
-| ✅ bsky.day | No | 0.4.6000 |
+| ✅ bsky.day | No | 0.4.7001 |
 | ✅ bsky.dayl.in | No | 0.4.5051 |
 | ✅ bsky.de4d.lol | No | 0.4.5027 |
 | ✅ bsky.dead10ck.dev | No | 0.4.219 |
 | ✅ bsky.deltayeet.net | No | 0.4.5051 |
 | ✅ bsky.depertat.net | No | 0.4.5034 |
-| ✅ bsky.desblock.net | No | 0.4.6000 |
+| ✅ bsky.desblock.net | No | 0.4.7001 |
 | ✅ bsky.devcomp.xyz | No | 0.4.6000 |
-| ✅ bsky.discord.digital | No | 0.4.6000 |
+| ✅ bsky.discord.digital | No | 0.4.7001 |
 | ✅ bsky.dontremember.me | No | 0.4.67 |
 | ✅ bsky.dragon2611.net | No | 0.4.5037 |
 | ✅ bsky.dragonite.blog | No | 0.4.219 |
-| ✅ bsky.drakan.dev | No | cocoon v0.15.3-0-g505ae7e |
+| ✅ bsky.drakan.dev | No | cocoon v0.16.0-0-gad90008 |
 | ✅ bsky.dzuchun.ing | No | 0.4.5034 |
 | ✅ bsky.eagerpebble.com | No | 0.4.6000 |
-| ✅ bsky.eax.dev | No | 0.4.6000 |
+| ✅ bsky.eax.dev | No | 0.4.7001 |
 | ✅ bsky.ediug.tokyo | No | 0.4.6000 |
 | ✅ bsky.ee | No | :trollface: |
 | ✅ bsky.eleith.com | No | 0.4.6000 |
 | ✅ bsky.elektrine.com | No | 0.4.5046 |
-| ✅ bsky.eloquentpeasant.net | No | 0.4.6000 |
+| ✅ bsky.eloquentpeasant.net | No | 0.4.7001 |
 | ❌ bsky.emy.lu | No | 0.4.5051 |
 | ✅ bsky.enpitsulin.dev | No | 0.5.32 |
 | ✅ bsky.eternalwings.de | No | 0.4.5027 |
-| ✅ bsky.eu.com | No | 0.4.6000 |
-| ✅ bsky.extendtherapy.com | No | 0.4.6000 |
-| ✅ bsky.faceslog.com | No | 0.4.6000 |
+| ✅ bsky.eu.com | No | 0.4.7001 |
+| ✅ bsky.extendtherapy.com | No | 0.4.7001 |
+| ✅ bsky.faceslog.com | No | 0.4.7001 |
 | ✅ bsky.falasi.net | No | 0.4.208 |
-| ✅ bsky.fhta.co.uk | No | 0.4.6000 |
+| ✅ bsky.fhta.co.uk | No | 0.4.7001 |
 | ❌ bsky.floscodes.net | No | N/A |
 | ❌ bsky.forgettable.xyz | No | 0.4.6000 |
 | ❌ bsky.foxlair.nl | No | ??? |
 | ✅ bsky.fruths.com | No | 0.4.219 |
 | ✅ bsky.funami.tech | No | 0.4.5049 |
-| ✅ bsky.gagniard.org | No | 0.4.5069 |
+| ✅ bsky.gagniard.org | No | 0.4.7001 |
 | ✅ bsky.gear-hound.com | Yes | 0.4.5051 |
 | ✅ bsky.gearlicious.one | No | 0.4.6000 |
 | ❌ bsky.gigaslert.com | No | ??? |
 | ✅ bsky.gingertug.com | No | 0.4.5037 |
 | ✅ bsky.gizm0.dev | No | 0.4.6000 |
 | ✅ bsky.gknayzeh.com | No | 0.4.7001 |
-| ✅ bsky.glos24.pl | No | 0.4.6000 |
+| ✅ bsky.glos24.pl | No | 0.4.7001 |
 | ✅ bsky.goodanser.com | No | 0.4.5009 |
 | ✅ bsky.groet-infra.nl | No | 0.4.107 |
 | ✅ bsky.gsheps.net | No | 0.4.6000 |
@@ -1011,29 +954,29 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ bsky.hack13.me | No | 0.4.208 |
 | ✅ bsky.hacktak.eu | No | 0.4.204 |
 | ✅ bsky.haholula.kro.kr | No | 0.4.182 |
-| ✅ bsky.haworth.id.au | No | 0.4.6000 |
+| ✅ bsky.haworth.id.au | No | 0.4.7001 |
 | ✅ bsky.healthtech.wiki | Yes | 0.4.5051 |
-| ✅ bsky.hegre.com | No | 0.4.6000 |
-| ✅ bsky.hello.th3.re | No | 0.4.6000 |
-| ✅ bsky.helvetet.eu | No | 0.4.6000 |
-| ✅ bsky.hibanet.com | No | 0.4.6000 |
-| ✅ bsky.higgy.social | No | 0.4.6000 |
-| ✅ bsky.hisui.moe | No | 0.4.6000 |
-| ✅ bsky.hmt.social | No | 0.4.6000 |
-| ✅ bsky.hohbukuro.stream | No | 0.4.6000 |
+| ✅ bsky.hegre.com | No | 0.4.7001 |
+| ❌ bsky.hello.th3.re | No | 0.4.6000 |
+| ✅ bsky.helvetet.eu | No | 0.4.7001 |
+| ✅ bsky.hibanet.com | No | 0.4.7001 |
+| ✅ bsky.higgy.social | No | 0.4.7001 |
+| ✅ bsky.hisui.moe | No | 0.4.7001 |
+| ✅ bsky.hmt.social | No | 0.4.7001 |
+| ✅ bsky.hohbukuro.stream | No | 0.4.7001 |
 | ✅ bsky.homestuck.fr | No | 0.4.5027 |
 | ✅ bsky.hummird.online | No | 0.4.208 |
 | ✅ bsky.huscker.space | No | 0.4.208 |
 | ✅ bsky.hvn.network | No | 0.4.208 |
 | ✅ bsky.hydroakri.cc | No | 0.4.5051 |
 | ✅ bsky.hyena.network | No | 0.4.5027 |
-| ✅ bsky.hyprlab.co | No | 0.4.6000 |
-| ✅ bsky.hysh.jp | No | 0.4.6000 |
+| ✅ bsky.hyprlab.co | No | 0.4.7001 |
+| ❌ bsky.hysh.jp | No | 0.4.6000 |
 | ✅ bsky.i.taylorh.dev | No | 0.4.169 |
-| ✅ bsky.ignat.co | No | 0.4.6000 |
+| ✅ bsky.ignat.co | No | 0.4.7001 |
 | ✅ bsky.ijmacd.com | No | 0.4.74 |
 | ✅ bsky.iliop.dev | No | 0.4.6000 |
-| ✅ bsky.imdevinc.com | No | 0.4.6000 |
+| ✅ bsky.imdevinc.com | No | 0.4.7001 |
 | ✅ bsky.ina.horse | No | 0.4.6000 |
 | ❌ bsky.inkykat.dev | No | ??? |
 | ✅ bsky.integritaet.ch | No | 0.4.5065 |
@@ -1050,15 +993,15 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ bsky.jecalvert.com | No | 0.4.5009 |
 | ✅ bsky.jellyboo.net | No | 0.4.6000 |
 | ❌ bsky.jestdurance.fr | No | 0.4.208 |
-| ✅ bsky.jinjja.ninja | No | 0.4.6000 |
-| ✅ bsky.jltml.me | No | 0.4.6000 |
-| ✅ bsky.joeth.uk | No | 0.4.6000 |
-| ✅ bsky.jordo.zone | No | 0.4.6000 |
-| ✅ bsky.juje.co | No | 0.4.6000 |
+| ✅ bsky.jinjja.ninja | No | 0.4.7001 |
+| ✅ bsky.jltml.me | No | 0.4.7001 |
+| ❌ bsky.joeth.uk | No | 0.4.6000 |
+| ✅ bsky.jordo.zone | No | 0.4.7001 |
+| ✅ bsky.juje.co | No | 0.4.7001 |
 | ✅ bsky.kairu.nl | No | 0.4.188 |
-| ✅ bsky.karebu.gay | No | 0.4.6000 |
-| ✅ bsky.kazetsuki.com | No | 0.4.6000 |
-| ✅ bsky.kazto.net | No | 0.4.6000 |
+| ✅ bsky.karebu.gay | No | 0.4.7001 |
+| ✅ bsky.kazetsuki.com | No | 0.4.7001 |
+| ✅ bsky.kazto.net | No | 0.4.7001 |
 | ❌ bsky.keirn.net | No | 0.4.5051 |
 | ✅ bsky.kennelly.me | No | 0.4.5069 |
 | ✅ bsky.kevoun.com | No | 0.4.193 |
@@ -1066,36 +1009,36 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ bsky.kinnaird.scot | No | 0.4.138 |
 | ✅ bsky.kitsunehosting.net | No | 0.4.5027 |
 | ✅ bsky.kmaschta.me | No | 0.4.193 |
-| ✅ bsky.kraemer.cc | No | 0.4.6000 |
+| ✅ bsky.kraemer.cc | No | 0.4.7001 |
 | ✅ bsky.kretschmann.social | No | 0.4.219 |
 | ❌ bsky.kristofszalay.com | No | ??? |
-| ✅ bsky.krrd.ing | No | 0.4.6000 |
+| ✅ bsky.krrd.ing | No | 0.4.7001 |
 | ✅ bsky.krtko.me | No | 0.5.55 |
 | ✅ bsky.kurocon.nl | No | 0.4.7001 |
 | ✅ bsky.kyrazis.com | No | 0.4.7001 |
-| ✅ bsky.lethedata.com | No | 0.4.6000 |
+| ✅ bsky.lethedata.com | No | 0.4.7001 |
 | ✅ bsky.leximolab.com | No | 0.4.6000 |
 | ✅ bsky.liberatedphoenix.com | No | 0.4.6000 |
 | ✅ bsky.limes.pink | No | 0.4.7001 |
 | ✅ bsky.littletcg.fr | No | 0.4.193 |
-| ✅ bsky.lobadk.com | No | 0.4.6000 |
-| ✅ bsky.localecho.net | No | 0.4.6000 |
+| ✅ bsky.lobadk.com | No | 0.4.7001 |
+| ❌ bsky.localecho.net | No | 0.4.6000 |
 | ✅ bsky.lochetfamily.com | No | 0.4.5001 |
 | ✅ bsky.lonfas.org | No | 0.4.5051 |
-| ✅ bsky.louis.cloud | No | 0.4.6000 |
+| ✅ bsky.louis.cloud | No | 0.4.7001 |
 | ✅ bsky.lucas.love | No | 0.4.6000 |
-| ✅ bsky.lucaslower.com | No | 0.4.6000 |
+| ✅ bsky.lucaslower.com | No | 0.4.7001 |
 | ❌ bsky.luddite.dev | No | 0.4.219 |
 | ✅ bsky.lwis.me | No | 0.4.6000 |
 | ❌ bsky.madwitch.net | No | ??? |
-| ✅ bsky.majhul.vip | No | 0.4.6000 |
+| ✅ bsky.majhul.vip | No | 0.4.7001 |
 | ✅ bsky.makemake.site | No | 0.4.6000 |
 | ✅ bsky.maki325.me | No | 0.4.5009 |
-| ✅ bsky.marcreisner.com | No | 0.4.6000 |
-| ✅ bsky.martyloo.com | No | 0.4.6000 |
-| ✅ bsky.mawsandclaws.xyz | No | 0.4.6000 |
+| ✅ bsky.marcreisner.com | No | 0.4.7001 |
+| ✅ bsky.martyloo.com | No | 0.4.7001 |
+| ✅ bsky.mawsandclaws.xyz | No | 0.4.7001 |
 | ✅ bsky.maybeliam.com | No | 0.4.6000 |
-| ✅ bsky.mcduck-land.de | No | 0.4.6000 |
+| ✅ bsky.mcduck-land.de | No | 0.4.7001 |
 | ✅ bsky.mceyes.me | No | 0.4.6000 |
 | ✅ bsky.mcr.gb.net | No | 0.4.5001 |
 | ✅ bsky.meierhost.com | No | 0.4.6000 |
@@ -1104,93 +1047,93 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ bsky.metalgearludd.net | No | 0.4.188 |
 | ❌ bsky.micahgen2.com | No | 0.4.6000 |
 | ✅ bsky.mikehacks.io | No | 0.4.6000 |
-| ✅ bsky.mikewells.name | No | 0.4.6000 |
-| ✅ bsky.milesdean.net | No | 0.4.6000 |
-| ✅ bsky.missoulaanonymous.com | No | 0.4.6000 |
-| ✅ bsky.missoulasucks.com | No | 0.4.6000 |
+| ✅ bsky.mikewells.name | No | 0.4.7001 |
+| ✅ bsky.milesdean.net | No | 0.4.7001 |
+| ✅ bsky.missoulaanonymous.com | No | 0.4.7001 |
+| ✅ bsky.missoulasucks.com | No | 0.4.7001 |
 | ✅ bsky.mita.me | No | 0.4.5051 |
-| ✅ bsky.mjrm.us | No | 0.4.6000 |
+| ✅ bsky.mjrm.us | No | 0.4.7001 |
 | ✅ bsky.mkkey.net | No | 2026.12.15+f75ad8 |
 | ✅ bsky.mkultra.monster | No | 0.4.5051 |
-| ✅ bsky.moang.com.br | No | 0.4.6000 |
+| ✅ bsky.moang.com.br | No | 0.4.7001 |
 | ✅ bsky.montuori.net | No | 0.4.6000 |
 | ✅ bsky.morawski.my | No | 0.4.219 |
 | ✅ bsky.mothmechanics.de | No | 0.4.208 |
 | ✅ bsky.mrzablah.co | No | 0.4.136 |
 | ✅ bsky.mstar.dev | No | 0.4.208 |
-| ✅ bsky.mujaca.de | No | 0.4.6000 |
+| ✅ bsky.mujaca.de | No | 0.4.7001 |
 | ✅ bsky.mulambda.de | No | 0.4.5009 |
-| ✅ bsky.muzhaqi.com | No | 0.4.6000 |
+| ✅ bsky.muzhaqi.com | No | 0.4.7001 |
 | ✅ bsky.my.social.labs.ooo | No | 0.4.5051 |
 | ✅ bsky.mycapitolwatchdog.com | No | N/A |
-| ✅ bsky.myusernamesth.is | No | 0.4.6000 |
+| ✅ bsky.myusernamesth.is | No | 0.4.7001 |
 | ✅ bsky.nanao.moe | No | 0.4.5069 |
 | ✅ bsky.nasberry.net | No | 0.4.5037 |
-| ✅ bsky.nat20.lol | No | 0.4.6000 |
+| ✅ bsky.nat20.lol | No | 0.4.7001 |
 | ✅ bsky.nazigamingclan.com | No | 0.4.219 |
-| ✅ bsky.ncrypted.dev | No | 0.4.6000 |
+| ✅ bsky.ncrypted.dev | No | 0.4.7001 |
 | ❌ bsky.nebula.lgbt | No | 0.4.6000 |
 | ✅ bsky.nekojimi.moe | No | 0.4.74 |
-| ✅ bsky.neo0717.com | No | 0.4.6000 |
-| ✅ bsky.nerdcloud.cz | No | 0.4.6000 |
+| ✅ bsky.neo0717.com | No | 0.4.7001 |
+| ✅ bsky.nerdcloud.cz | No | 0.4.7001 |
 | ✅ bsky.nerdfest.dev | No | 0.4.6000 |
 | ✅ bsky.nerdyfam.social | No | 0.4.5051 |
-| ✅ bsky.nicheweb.dev | No | 0.4.6000 |
+| ✅ bsky.nicheweb.dev | No | 0.4.7001 |
 | ✅ bsky.nightshade.fun | No | 0.4.7001 |
 | ✅ bsky.niki-lee.com | No | 0.4.5009 |
-| ✅ bsky.noadcoco.fr | No | 0.4.6000 |
+| ✅ bsky.noadcoco.fr | No | 0.4.7001 |
 | ✅ bsky.nodemixaholic.com | No | 0.4.5051 |
-| ✅ bsky.nordisk.cloud | No | 0.4.6000 |
+| ✅ bsky.nordisk.cloud | No | 0.4.7001 |
 | ✅ bsky.noridev.moe | No | 0.4.6000 |
 | ✅ bsky.nrbrtspvk.com | No | 0.4.208 |
 | ✅ bsky.nullalley.com | Yes | 0.4.5051 |
-| ✅ bsky.ocelot.lol | No | 0.4.6000 |
-| ✅ bsky.octavarecords.com | No | 0.4.6000 |
+| ✅ bsky.ocelot.lol | No | 0.4.7001 |
+| ✅ bsky.octavarecords.com | No | 0.4.7001 |
 | ✅ bsky.odincc.net | No | 0.4.6000 |
-| ✅ bsky.ogre-man.com | No | 0.4.6000 |
+| ✅ bsky.ogre-man.com | No | 0.4.7001 |
 | ✅ bsky.ohnomer.com | No | 0.4.5009 |
-| ✅ bsky.olympichek.dev | No | 0.4.6000 |
-| ✅ bsky.opa42.me | No | 0.4.6000 |
+| ✅ bsky.olympichek.dev | No | 0.4.7001 |
+| ✅ bsky.opa42.me | No | 0.4.7001 |
 | ✅ bsky.owlsnest.nl | No | 0.4.6000 |
 | ✅ bsky.ozonize.hu | No | 0.5.31 |
-| ✅ bsky.parastor.net | No | 0.4.5069 |
+| ✅ bsky.parastor.net | No | 0.4.7001 |
 | ✅ bsky.participate.at | No | 0.4.208 |
 | ✅ bsky.pb.io | No | 0.4.5051 |
-| ✅ bsky.pds.sussch.space | No | 0.4.6000 |
+| ✅ bsky.pds.sussch.space | No | 0.4.7001 |
 | ✅ bsky.peteroceanmedia.com | No | 0.4.5009 |
 | ✅ bsky.phitchaw.at | No | N/A |
-| ✅ bsky.pink | No | 0.4.6000 |
-| ✅ bsky.pipiska.org | No | 0.4.6000 |
+| ✅ bsky.pink | No | 0.4.7001 |
+| ✅ bsky.pipiska.org | No | 0.4.7001 |
 | ✅ bsky.pitchstack.gg | No | 0.4.5051 |
-| ✅ bsky.pixp.cc | No | 0.4.6000 |
-| ✅ bsky.plasmatrap.com | No | 0.4.6000 |
-| ✅ bsky.plums.zip | No | 0.4.6000 |
+| ✅ bsky.pixp.cc | No | 0.4.7001 |
+| ✅ bsky.plasmatrap.com | No | 0.4.7001 |
+| ✅ bsky.plums.zip | No | 0.4.7001 |
 | ✅ bsky.pmj.rocks | No | 0.4.7001 |
 | ✅ bsky.polosk.uno | No | 0.4.5051 |
 | ✅ bsky.pratiksinha.com | Yes | 0.4.219 |
 | ✅ bsky.prdev.net | No | 0.4.208 |
-| ✅ bsky.preluderain.com | No | 0.4.6000 |
-| ✅ bsky.priyapartha.com | No | 0.4.6000 |
+| ✅ bsky.preluderain.com | No | 0.4.7001 |
+| ✅ bsky.priyapartha.com | No | 0.4.7001 |
 | ✅ bsky.proverbial.site | No | 0.4.182 |
 | ✅ bsky.puppygirl.fail | No | 0.4.6000 |
-| ✅ bsky.purposely.win | No | 0.4.6000 |
+| ✅ bsky.purposely.win | No | 0.4.7001 |
 | ✅ bsky.pve.dev | No | 0.4.6000 |
-| ✅ bsky.qualipsoft.com | No | 0.4.6000 |
-| ✅ bsky.ranranhome.info | No | 0.4.6000 |
+| ✅ bsky.qualipsoft.com | No | 0.4.7001 |
+| ✅ bsky.ranranhome.info | No | 0.4.7001 |
 | ✅ bsky.raptor-care.center | No | 0.4.7001 |
 | ✅ bsky.raybeam.online | No | 0.4.6000 |
 | ✅ bsky.raymaika.ca | No | 0.4.204 |
 | ✅ bsky.rc01.footsie.ai | No | 0.4.5051 |
 | ✅ bsky.rcockburn.com | No | 0.4.7001 |
 | ✅ bsky.rcolon.net | No | 0.4.211 |
-| ✅ bsky.readiefur.com | No | 0.4.6000 |
+| ✅ bsky.readiefur.com | No | 0.4.7001 |
 | ✅ bsky.reggi.com | No | 0.4.5009 |
 | ✅ bsky.remotenode.host | No | 0.4.5065 |
-| ✅ bsky.reve.land | No | 0.4.6000 |
+| ✅ bsky.reve.land | No | 0.4.7001 |
 | ✅ bsky.rjo.name | No | 0.4.5034 |
 | ✅ bsky.rominesmills.com | No | 0.4.208 |
-| ✅ bsky.roombob.cat | No | 0.4.6000 |
-| ✅ bsky.root.rs | No | 0.4.6000 |
+| ✅ bsky.roombob.cat | No | 0.4.7001 |
+| ✅ bsky.root.rs | No | 0.4.7001 |
 | ✅ bsky.rotkap.net | No | 0.4.5051 |
 | ✅ bsky.rp-taki.com | No | 0.4.5001 |
 | ✅ bsky.rpm.cc | No | 0.4.6000 |
@@ -1198,64 +1141,64 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ bsky.runhello.com | No | N/A |
 | ✅ bsky.rustamzh.com | No | 0.4.5027 |
 | ✅ bsky.ryuka-lucas.net | No | 0.4.6000 |
-| ✅ bsky.ryzuk.net | No | 0.4.6000 |
+| ✅ bsky.ryzuk.net | No | 0.4.7001 |
 | ✅ bsky.rznd.com.br | No | 0.4.6000 |
 | ✅ bsky.sage.id | No | 0.4.158 |
 | ✅ bsky.samahh.dev | No | 0.4.6000 |
-| ✅ bsky.samdornan.me | No | 0.4.6000 |
-| ✅ bsky.samulireijula.net | No | 0.4.6000 |
+| ✅ bsky.samdornan.me | No | 0.4.7001 |
+| ✅ bsky.samulireijula.net | No | 0.4.7001 |
 | ✅ bsky.samuliy.fi | No | 0.4.6000 |
-| ✅ bsky.scalix.social | No | 0.4.6000 |
+| ✅ bsky.scalix.social | No | 0.4.7001 |
 | ✅ bsky.scharmueller.net | No | 0.4.208 |
-| ✅ bsky.scot | No | 0.4.6000 |
-| ✅ bsky.scriptkitty.me | No | 0.4.6000 |
+| ✅ bsky.scot | No | 0.4.7001 |
+| ✅ bsky.scriptkitty.me | No | 0.4.7001 |
 | ✅ bsky.seanfitz.dev | No | 0.4.188 |
-| ✅ bsky.secretworld.social | No | 0.4.6000 |
+| ✅ bsky.secretworld.social | No | 0.4.7001 |
 | ✅ bsky.shadowdrake.org | No | 0.4.6000 |
-| ✅ bsky.shas.am | No | 0.4.6000 |
+| ✅ bsky.shas.am | No | 0.4.7001 |
 | ✅ bsky.shitposting.jetzt | No | 0.4.6000 |
-| ✅ bsky.shoreline.je | No | 0.4.6000 |
-| ✅ bsky.simply-vibing.com | No | 0.4.6000 |
+| ✅ bsky.shoreline.je | No | 0.4.7001 |
+| ✅ bsky.simply-vibing.com | No | 0.4.7001 |
 | ✅ bsky.simulakrum.cc | No | 0.4.5051 |
-| ❌ bsky.sirkorgo.com | No | 0.4.6000 |
-| ✅ bsky.skymarchini.net | No | 0.4.6000 |
-| ✅ bsky.sly.sh | No | 0.4.6000 |
+| ✅ bsky.sirkorgo.com | No | 0.4.7001 |
+| ✅ bsky.skymarchini.net | No | 0.4.7001 |
+| ✅ bsky.sly.sh | No | 0.4.7001 |
 | ✅ bsky.spencerboucher.com | No | 0.4.6000 |
 | ✅ bsky.spikehead.xyz | No | 0.4.208 |
-| ✅ bsky.spooky.gg | No | 0.4.6000 |
+| ✅ bsky.spooky.gg | No | 0.4.7001 |
 | ✅ bsky.spragueco.com | No | 0.4.5009 |
 | ✅ bsky.stage.tumeeto.com | No | 0.4.5051 |
-| ✅ bsky.starwolves.net | No | 0.4.6000 |
+| ✅ bsky.starwolves.net | No | 0.4.7001 |
 | ✅ bsky.stellarpride.com | No | 0.4.219 |
 | ✅ bsky.stg.sztupy.hu | No | 0.4.5034 |
 | ✅ bsky.stratospire.com | No | 0.4.6000 |
 | ✅ bsky.substandard.info | No | 0.4.219 |
 | ❌ bsky.summonhim.top | No | 0.4.6000 |
 | ✅ bsky.suwi.la | No | 0.4.5065 |
-| ✅ bsky.switzerny.org | No | 0.4.6000 |
+| ❌ bsky.switzerny.org | No | 0.4.6000 |
 | ❌ bsky.sztupy.hu | No | 0.4.5043 |
-| ❌ bsky.tainton.uk | No | 0.4.5069 |
+| ✅ bsky.tainton.uk | No | 0.4.7001 |
 | ❌ bsky.takeserver.web.id | No | 0.5.69 |
 | ✅ bsky.talkunafraid.co.uk | No | 0.4.193 |
-| ✅ bsky.tallcat.net | No | 0.4.6000 |
-| ✅ bsky.tangerine-systems.com | No | 0.4.6000 |
-| ✅ bsky.tangle.se | No | 0.4.6000 |
+| ✅ bsky.tallcat.net | No | 0.4.7001 |
+| ✅ bsky.tangerine-systems.com | No | 0.4.7001 |
+| ✅ bsky.tangle.se | No | 0.4.7001 |
 | ✅ bsky.tea-cats.co.uk | No | 0.6.4 |
-| ✅ bsky.tearow.com | No | 0.4.6000 |
+| ✅ bsky.tearow.com | No | 0.4.7001 |
 | ✅ bsky.techhangout.social | No | 0.4.5069 |
 | ✅ bsky.telosdrive.com | No | 0.4.193 |
-| ✅ bsky.tena-beji.com | No | 0.4.6000 |
-| ✅ bsky.teremich.de | No | 0.4.208 |
+| ✅ bsky.tena-beji.com | No | 0.4.7001 |
+| ❌ bsky.teremich.de | No | 0.4.208 |
 | ✅ bsky.tessa.works | No | N/A |
 | ✅ bsky.the-hive-mind.org | No | 0.4.5051 |
 | ✅ bsky.the-wired.org | No | 0.4.5009 |
-| ✅ bsky.thedelleutah.com | No | 0.4.6000 |
-| ✅ bsky.theorangeone.net | No | 0.4.6000 |
+| ✅ bsky.thedelleutah.com | No | 0.4.7001 |
+| ✅ bsky.theorangeone.net | No | 0.4.7001 |
 | ✅ bsky.theoswalds.com | No | 0.4.6000 |
-| ✅ bsky.thewiringundertheboard.net | No | 0.4.6000 |
+| ✅ bsky.thewiringundertheboard.net | No | 0.4.7001 |
 | ✅ bsky.timanon.de | No | 0.4.5051 |
-| ✅ bsky.tk439.net | No | 0.4.6000 |
-| ✅ bsky.tkhaldi.me | No | 0.4.6000 |
+| ✅ bsky.tk439.net | No | 0.4.7001 |
+| ✅ bsky.tkhaldi.me | No | 0.4.7001 |
 | ✅ bsky.tlbail.fr | No | 0.4.5009 |
 | ✅ bsky.travishenning.com | No | 0.4.5051 |
 | ✅ bsky.trez.wtf | No | 0.4.5069 |
@@ -1264,16 +1207,16 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ bsky.tvtyler.com | No | 0.4.193 |
 | ✅ bsky.unicornyrainbow.org | No | 0.4.5036 |
 | ✅ bsky.utaal.dev | No | 0.4.6000 |
-| ✅ bsky.v7508.eu | No | 0.4.6000 |
+| ✅ bsky.v7508.eu | No | 0.4.7001 |
 | ✅ bsky.vaguely.art | No | 0.4.6000 |
 | ✅ bsky.violoncello.ch | No | 0.4.5051 |
-| ✅ bsky.voege.net | No | 0.4.6000 |
-| ❌ bsky.vosky.fr | No | 0.4.6000 |
+| ✅ bsky.voege.net | No | 0.4.7001 |
+| ✅ bsky.vosky.fr | No | 0.4.7001 |
 | ✅ bsky.walljm.com | No | 0.4.5069 |
 | ✅ bsky.welch.network | No | 0.4.6000 |
-| ✅ bsky.whinis.com | No | 0.4.6000 |
+| ✅ bsky.whinis.com | No | 0.4.7001 |
 | ✅ bsky.wopr.systems | No | 0.4.5065 |
-| ✅ bsky.wtako.net | No | 0.4.6000 |
+| ✅ bsky.wtako.net | No | 0.4.7001 |
 | ✅ bsky.wtr.app | No | N/A |
 | ❌ bsky.xkingdark.net | No | 0.4.5051 |
 | ✅ bsky.yeet.fm | No | 0.4.219 |
@@ -1281,82 +1224,79 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ bsky.yozmusic.com | No | 0.4.193 |
 | ✅ bsky.zacred0rryn.top | No | 0.4.6000 |
 | ❌ bsky.zerojay.com | No | 0.6.6 |
-| ✅ bsky.zoeyvid.de | No | 0.4.6000 |
+| ✅ bsky.zoeyvid.de | No | 0.4.7001 |
 | ✅ bsky.zoner.work | No | 0.4.5051 |
-| ✅ bskybot.app | No | 0.4.6000 |
-| ✅ bskymail.app | No | 0.4.6000 |
-| ✅ bskymg.pds4u.de | No | 0.4.6000 |
-| ✅ bskypds.dothack.com | No | 0.4.6000 |
-| ✅ bskypds.fempolyhedron.dev | No | 0.4.6000 |
+| ✅ bskybot.app | No | 0.4.7001 |
+| ❌ bskymail.app | No | 0.4.6000 |
+| ✅ bskymg.pds4u.de | No | 0.4.7001 |
+| ✅ bskypds.dothack.com | No | 0.4.7001 |
+| ✅ bskypds.fempolyhedron.dev | No | 0.4.7001 |
 | ✅ bskypds.teli.games | No | 0.4.182 |
-| ✅ btucker.net | No | 0.4.5009 |
-| ✅ buehrle.io | No | 0.4.6000 |
+| ✅ btucker.net | No | 0.4.7001 |
+| ✅ buehrle.io | No | 0.4.7001 |
 | ✅ buenobunny.digital | No | 0.4.208 |
-| ✅ buffy.social | No | 0.4.6000 |
+| ✅ buffy.social | No | 0.4.7001 |
 | ✅ bulgarsociety.eu | No | 0.4.6000 |
-| ✅ buller.cc | No | 0.4.6000 |
-| ✅ bullshido.app | No | 0.4.6000 |
-| ✅ bumsco.de | No | 0.4.6000 |
+| ✅ buller.cc | No | 0.4.7001 |
+| ✅ bullshido.app | No | 0.4.7001 |
+| ✅ bumsco.de | No | 0.4.7001 |
 | ✅ bunpup.dev | No | 0.4.5051 |
-| ✅ burg.art | No | 0.4.5069 |
-| ✅ butterfly.vulpinecitrus.info | No | 0.4.6000 |
-| ✅ bylinesnetwork.social | No | 1.8.10 |
+| ✅ burg.art | No | 0.4.7001 |
+| ✅ butterfly.vulpinecitrus.info | No | 0.4.7001 |
+| ✅ bylinesnetwork.social | No | 1.16.0 |
 | ✅ bylisa.dev | No | 0.4.6000 |
-| ✅ bytelabs.social | No | 0.4.6000 |
+| ✅ bytelabs.social | No | 0.4.7001 |
 | ✅ bytescape.social | Yes | ??? |
-| ❌ c0000201.2dc50406.rbndr.us | No | ??? |
-| ❌ c0a80001.2dc50406.rbndr.us | No | ??? |
-| ✅ c0s.net | No | 0.4.6000 |
-| ✅ c2.z4.fyi | No | 0.4.6000 |
-| ❌ c7e67c99ba406e.app.lhr.life | No | ??? |
-| ❌ caamas.gravee.org | No | 0.4.6000 |
-| ✅ cabildo.ar | No | 0.4.6000 |
-| ✅ caelumcaeruleum.funcool.win | No | 0.4.6000 |
+| ✅ c0s.net | No | 0.4.7001 |
+| ✅ c2.z4.fyi | No | 0.4.7001 |
+| ✅ caamas.gravee.org | No | 0.4.7001 |
+| ✅ cabildo.ar | No | 0.4.7001 |
+| ✅ caelumcaeruleum.funcool.win | No | 0.4.7001 |
 | ✅ cafe.meowing.zip | No | 0.4.6000 |
 | ❌ cairn.seniordriver.au | Yes | ??? |
 | ✅ calebstein.net | No | 0.4.74 |
 | ✅ caliko.fr | No | 0.4.5027 |
 | ✅ camora.dev | No | 0.4.5051 |
-| ✅ camsmith.dev | No | 0.4.6000 |
-| ✅ capellini.social | No | 0.4.6000 |
-| ✅ caramelo.social.br | No | 0.4.6000 |
+| ✅ camsmith.dev | No | 0.4.7001 |
+| ✅ capellini.social | No | 0.4.7001 |
+| ✅ caramelo.social.br | No | 0.4.7001 |
 | ✅ carels.me | No | 0.4.5051 |
 | ✅ cascadia.social | No | 0.4.6000 |
-| ✅ caseyjr.micro.plumbing | No | 0.4.6000 |
+| ✅ caseyjr.micro.plumbing | No | 0.4.7001 |
 | ✅ castletown.darkworld.download | No | tranquil 0.6.7-deltarune-tomorrow |
-| ✅ casualmatt.ch | No | 0.4.6000 |
-| ✅ catgirls.social | No | 0.4.6000 |
-| ✅ cathrow.social | No | 0.4.6000 |
+| ✅ casualmatt.ch | No | 0.4.7001 |
+| ✅ catgirls.social | No | 0.4.7001 |
+| ✅ cathrow.social | No | 0.4.7001 |
 | ✅ cb4.endpointservices.workers.dev | No | ??? |
 | ✅ cb513.xyz | No | 0.4.6000 |
-| ✅ cc.peg.osaka | No | concrnt-atproto-bridge v0.0.4-dev.3+g81c66e3 |
+| ✅ cc.peg.osaka | No | concrnt-atproto-bridge v0.0.5-dev.4+g50e7c67 |
 | ✅ cc.ryotn.com | No | concrnt-atproto-bridge main |
 | ✅ cclabpro.org | No | 0.4.204 |
-| ✅ ccwglobal.insurancesky.app | No | 0.4.6000 |
+| ✅ ccwglobal.insurancesky.app | No | 0.4.7001 |
 | ✅ cdcs.dev | No | tranquil 0.10.0 |
 | ✅ cdha.kr | No | 0.4.5069 |
 | ✅ ce.ntipe.de | No | 0.4.7001 |
 | ✅ celestia.sh | No | 0.4.6000 |
-| ✅ celsi.social | No | 0.4.6000 |
+| ✅ celsi.social | No | 0.4.7001 |
 | ✅ certified-apppds-core-pr-base.up.railway.app | Yes | 0.7.1 |
 | ✅ certified.one | No | 0.6.6 |
 | ✅ chancellor.social | No | 0.4.6000 |
-| ✅ chaorace.net | No | 0.4.6000 |
+| ✅ chaorace.net | No | 0.4.7001 |
 | ✅ chat.skydeck.live | No | 0.4.5034 |
 | ✅ chat.totaldataloss.com | No | 0.4.208 |
 | ❌ cheeky.town | No | tranquil 0.8.0 |
-| ✅ chewie-lin.me | No | 0.4.6000 |
-| ✅ chfotofilm.dk | No | 0.4.6000 |
-| ✅ chicory.blue | No | 0.4.6000 |
+| ✅ chewie-lin.me | No | 0.4.7001 |
+| ✅ chfotofilm.dk | No | 0.4.7001 |
+| ✅ chicory.blue | No | 0.4.7001 |
 | ✅ chilled.chat | No | 0.4.5069 |
 | ✅ chime.auralglow.me | No | tranquil 0.6.6 |
 | ✅ chirp.forestfortheleaves.org | No | 0.4.5037 |
 | ✅ chitanda.moe | No | 0.4.204 |
 | ✅ choomga.ng | No | 0.4.138 |
-| ✅ chrisjenx.com | No | 0.4.6000 |
-| ✅ christianity.business | No | 0.4.6000 |
+| ✅ chrisjenx.com | No | 0.4.7001 |
+| ✅ christianity.business | No | 0.4.7001 |
 | ❌ chrxmu.info | No | ??? |
-| ✅ chrysalis.onely.space | No | 0.4.6000 |
+| ✅ chrysalis.onely.space | No | 0.4.7001 |
 | ✅ chubbs.me | No | 0.4.6000 |
 | ❌ cielbleu.souverain.ovh | No | 0.4.6000 |
 | ✅ cieloblu.xyz | Yes | 0.6.0 |
@@ -1365,65 +1305,63 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ cirrus.trespass.ing | Yes | cirrus 0.18.0 |
 | ✅ civicforge.solutions | No | 0.4.5051 |
 | ✅ clankpds.vukstajic.eu | No | 0.4.208 |
-| ✅ claros.ar | No | 0.4.6000 |
+| ✅ claros.ar | No | 0.4.7001 |
 | ✅ clay.rip | No | 0.4.5027 |
 | ✅ climateai.org | No | 0.5.34 |
+| ❌ cloud.xn--schchner-2za.de | No | ??? |
 | ✅ cloudbrain.social | No | ??? |
 | ✅ clusterfsck.com | No | 0.4.67 |
 | ✅ cocas-js.xsns.jp | No | 0.4.5069 |
 | ✅ cocoon-pds.atserver.farm | No | cocoon 0.11.3 |
-| ✅ cocoon.hailey.at | No | cocoon v0.17.0-atmos.6-0-gd015c5f |
+| ✅ cocoon.hailey.at | No | cocoon v0.17.0-local.1-0-ga21b3e9 |
 | ❌ cocoon.marin.fyi | No | cocoon ec9eb18 |
 | ✅ cocoon.serendipty01.dev | No | cocoon v0.15.3-0-g505ae7e |
 | ❌ cocoon.woke.city | No | ??? |
 | ✅ code.feldbach.haus | No | knot 1.20.1 |
-| ❌ code.isma.lol | No | knot 1.20.0 |
 | ✅ code.privsec.asia | No | 1.0.0 |
 | ✅ code.zyth.app | No | 1.0.0 |
-| ✅ codeandstrings.com | No | 0.4.6000 |
+| ✅ codeandstrings.com | No | 0.4.7001 |
 | ✅ colibri.social | No | 0.4.6000 |
 | ❌ colingodsey.com | No | ??? |
-| ✅ comind.network | No | 0.4.6000 |
+| ✅ comind.network | No | 0.4.7001 |
 | ✅ commit.billie.codes | No | knot 1.20.1 |
 | ✅ compressed.cubporn.zip | No | tranquil 0.10.0 |
 | ✅ computertouchers.fyi | No | 0.4.6000 |
-| ✅ computerwit.ch | No | 0.4.6000 |
-| ✅ comrade.earth | No | 0.4.6000 |
-| ❌ comrades.social | No | 0.4.5027 |
+| ✅ computerwit.ch | No | 0.4.7001 |
+| ✅ comrade.earth | No | 0.4.7001 |
 | ✅ comsmith.blue | No | 0.4.74 |
-| ✅ comstar.space | No | 0.4.6000 |
+| ✅ comstar.space | No | 0.4.7001 |
 | ✅ consciousness.stream | No | N/A |
 | ❌ conviction-jokes-locale-wma.trycloudflare.com | No | ??? |
-| ❌ corners-specialized-band-optimal.trycloudflare.com | No | ??? |
-| ✅ coseeker.org | No | 0.4.6000 |
+| ✅ coseeker.org | No | 0.4.7001 |
 | ✅ cosmi.cafe | No | 0.4.5001 |
-| ✅ couttsnet.com | No | 0.4.6000 |
+| ❌ cosmosis.hpy.at | No | ??? |
+| ✅ couttsnet.com | No | 0.4.7001 |
 | ✅ coventryrat.com | No | 0.4.193 |
-| ✅ cozy.me.uk | No | 0.4.6000 |
+| ✅ cozy.me.uk | No | 0.4.7001 |
 | ✅ cpds.up.railway.app | No | 0.0.1 |
 | ❌ cpfiffer--modal-pds-gateway-server.us-east.modal.direct | No | ??? |
 | ❌ cpfiffer--pds-gateway.us-east.modal.direct | No | ??? |
 | ✅ cpfiffer--thought-stream-host.us-east.modal.run | No | 0.15.0 |
 | ✅ cpfiffer-pds--pds-gateway.us-east.modal.direct | No | modal-pds |
-| ❌ craps-ascii-hampshire-championships.trycloudflare.com | Yes | 0.5.1 |
 | ❌ creature-solely-fiscal-mineral.trycloudflare.com | No | ??? |
-| ✅ cristini.social | No | 0.4.6000 |
+| ✅ cristini.social | No | 0.4.7001 |
 | ✅ crnlswn.com | No | 0.4.7001 |
 | ✅ cronoci.de | No | 0.4.6000 |
 | ✅ csw.im | No | tranquil 0.10.0 |
 | ✅ cubes.blue | No | 0.4.5051 |
 | ✅ cupcap.org | Yes | 0.4.226 |
 | ✅ curiosity.rip | No | 0.4.7001 |
-| ✅ cyberfortress.security | No | 0.4.6000 |
-| ✅ d.schlechter.info | No | 0.4.6000 |
+| ✅ cyberfortress.security | No | 0.4.7001 |
+| ✅ d.schlechter.info | No | 0.4.7001 |
 | ❌ d3b989ed.one.olares.fashion | No | ??? |
-| ✅ d3trosity.com | No | 0.4.6000 |
+| ✅ d3trosity.com | No | 0.4.7001 |
 | ✅ daemons.work | No | 0.4.6000 |
 | ✅ daniel-schmitt.de | No | 0.4.7001 |
-| ✅ daochi.eu | No | 0.4.6000 |
+| ✅ daochi.eu | No | 0.4.7001 |
 | ❌ dariusradius.com | No | 0.4.6000 |
-| ✅ darkmatter.rocks | No | 0.4.6000 |
-| ✅ data.cmd.wtf | No | 0.4.6000 |
+| ✅ darkmatter.rocks | No | 0.4.7001 |
+| ✅ data.cmd.wtf | No | 0.4.7001 |
 | ✅ data.johnecheck.org | No | tranquil 0.9.1 |
 | ✅ data.scoreflo.at | No | 0.4.5034 |
 | ✅ datalayers.eu | No | custorium-entryway v0.2.0 |
@@ -1433,16 +1371,16 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ dbshare-pds-test.exe.xyz | No | 0.4.6000 |
 | ✅ dbush.net | No | 0.4.6000 |
 | ✅ dcdev4.ticketh.xyz | No | 0.4.219 |
-| ✅ deadair.cloud | No | 0.4.6000 |
-| ✅ deadfrog.org | No | 0.4.6000 |
-| ✅ deadreckoning.io | No | 0.4.6000 |
+| ✅ deadair.cloud | No | 0.4.7001 |
+| ✅ deadfrog.org | No | 0.4.7001 |
+| ✅ deadreckoning.io | No | 0.4.7001 |
 | ✅ dearcoaster.com | No | 0.4.5034 |
-| ✅ deergoat.club | No | 0.4.6000 |
+| ✅ deergoat.club | No | 0.4.7001 |
 | ✅ deerhaven.io | No | 0.4.5069 |
-| ✅ defenestrum.com | No | 0.4.6000 |
-| ✅ dehub.club | No | 0.4.6000 |
-| ✅ deltaoffline.dev | No | 0.4.6000 |
-| ✅ demeulder.us | No | 0.4.6000 |
+| ✅ defenestrum.com | No | 0.4.7001 |
+| ✅ dehub.club | No | 0.4.7001 |
+| ✅ deltaoffline.dev | No | 0.4.7001 |
+| ✅ demeulder.us | No | 0.4.7001 |
 | ✅ demi.engineer | No | 0.5.29 |
 | ✅ demi.wtf | No | 0.5.65 |
 | ❌ demo.kyun.sh | No | ??? |
@@ -1455,9 +1393,9 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ dev-proxy.wsocial.dev | Yes | 0.4.208 |
 | ✅ dev.certified.app | No | 0.6.6 |
 | ✅ dev.chill.town | No | ??? |
-| ✅ dev.eu1.pwkl.social | No | 0.5.1 |
-| ✅ dev.unifist.social | No | 0.4.6000 |
-| ✅ dev.us1.pwkl.social | No | 0.5.21 |
+| ❌ dev.eu1.pwkl.social | No | 0.5.1 |
+| ✅ dev.unifist.social | No | 0.4.7001 |
+| ❌ dev.us1.pwkl.social | No | 0.5.21 |
 | ✅ dev2026111102.xsns.jp | No | 0.4.5069 |
 | ✅ devict.social | No | 0.4.6000 |
 | ✅ devlog.wouterdb.com | No | 0.4.5069 |
@@ -1466,16 +1404,14 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ dgens.dev | No | 0.4.74 |
 | ❌ did-key-zq3sha1eyvpsvwwqyj74xe5skph71kbkcgjgn88hrjte9kaqa.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3sha9sc14ywevdxt5m3anxxwobrqn7djx4uevkk7surfukj.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3sharq2ivedjbxiavv8pmynbspuyw6nwu6gszalhxn8gfns.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shaw59r2multqym1tgsccnfjgza8d9d8fnsk1ayrparjs1.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shb3cdobhqyugagcbmz8aklf9whpgfswuj4zbpmzdqixo3.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shbisqjnvayrhlsjn6oedpk2wrhjr9xbpkcpzv28er6d3c.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shbl1pzc2mtuyni2dmjxdaszwssftagatfjjt7gyrmajmm.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shc3wo71rk8xtzhhius5hhgyak1rlkzqd22rqcynpnnfmf.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shc5tccjdnybqkkiz3zxhdbw5ym4j8mb3mro2qshkawgz7.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3shc9tdkt67yslq9wahqywwix2gfvvtzstwsyvsg7ewbafg.xrpc.fedproxy.com | No | socialweb-pds |
+| ✅ did-key-zq3shc9tdkt67yslq9wahqywwix2gfvvtzstwsyvsg7ewbafg.xrpc.fedproxy.com | No | socialweb-pds |
 | ❌ did-key-zq3shcbnwlmcrdgeftgsr5uxkdj24152qfapyqxxmqa8nyy7b.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3shcll5eo9fdjcxv6gejdqwrnshksgvmqgurponetns8v5e.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shcnwpu4kbadsfz7xod9zch7kt8mygwnmmc6468qhxz3tw.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shcrws5ntpynrekfrpmbswiy49wqj7zppjkb1vtdmd3d8x.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shdkomjqbtar8j5bobkrvqff6tjlt6cybjgru9cxzz3js8.xrpc.fedproxy.com | No | ??? |
@@ -1492,15 +1428,14 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ did-key-zq3shfsjqfzejjiwqdkvhgdk8cx6jpmjqoulwjf64s8eekmxj.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shgali5vkbf6wmrjqm4w5dppbvgc4s84d5plknpqydrk4f.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shgbpbatqn11x6te9cv1kroqhwrakissrtggpqfgrgpcrb.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3shgdvedwqwmmzfd6ehjnc2vu13m1ebtkbsjvgch9uyggen.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shgivc7sxk8bqs7xfhuxg4j9dclfcd3eehtt69t8fy7vrb.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shgtfogpqb6tgectfronohc31sf5wrjfppfrmmwuymqnar.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shgvburzeacbhjawc5qdcuqja6psetleckgo72thpdbj67.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shh8vo89fid791ozchx6kssp4ffscbb8hymvqx9wc3n6ln.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shhhlw9suwgutschr8ogfqsxankfa3nhartbbkgnblmmw9.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3shhjbvvkceatuuz1fczvyvtmxvz234mpfflr5ogcojeyku.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shhjukxzmavbesrerf7q1hmn4dpxb21bparnifeztd1fmy.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shhlqxgof9j6aga1ibvwwlymaug2z71vyhvywy1tam7igj.xrpc.fedproxy.com | No | ??? |
+| ❌ did-key-zq3shhykrhcupixvlshhhxk59rmmaca31pijgcyfcbuityjvx.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shi5kb31zhpkzvyqgbhgxzkh62mvx2z1x2upmhgue8zpug.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shifw1dkgsf9dvvmwteh5msbmfgymuuuftcaytnjmnan5a.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shihumffv5oetwgshwva8j6a3rejehjecwhyaxhnmy3c1j.xrpc.fedproxy.com | No | ??? |
@@ -1523,24 +1458,23 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ did-key-zq3shmwfqurhlwwrxrr93qrfiddsh5bws3ynatnmitgrscs21.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shmydqefhiwgdt3m38wkqxupbb1ufdcckyth9durrgtljk.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shn62hbofjcnzexx4gyrsqv5sbcukgjdcydtejzrwj4ktk.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3shn8hl7w3ctpvbhb1a86ugdgqkcveitfuk2v96bfjsxqts.xrpc.fedproxy.com | No | socialweb-pds |
 | ❌ did-key-zq3shnbzijcplatg1xwck3vqep36glxkpe33pxbthwym2gn23.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shndcthpt4gjeawqesvrq2vqcnmqzyzmkysdtyjwac3k2t.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shndg3myt9gekrsmrdcmu8eiilva9x1khecj3of9nql8yh.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shng17jcwd9ezdlnnupy7gprhagd3tvmcmmbnsf7wrjhje.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shngmmqbtwbu4hqwccdn6gkuc1ti5ytowwse77hoh324pr.xrpc.fedproxy.com | No | ??? |
+| ✅ did-key-zq3shntdfe7u6ztcocmwvatfxuucl1tymed8zvvztcejhifyv.xrpc.fedproxy.com | No | socialweb-pds |
 | ❌ did-key-zq3shntnypwh6quxrs1uuqwttkorjw4m6ff1s7dy2ehv8cttm.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shnyoar4zch2hmsckmepbudqijtlqpyzvwyv4923pmgqo3.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3shnyqdw3w4cwxtwqm32knibnyxrhfhyu6panwpbjp19e2x.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3sho3ygkqyt4kjl6bevrxwrnzry4fq1bf3jm1htcmmmubpb.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3sho79yujravaedxlgj2ayl7avzraj5addzgsesdescahom.xrpc.fedproxy.com | No | ??? |
+| ❌ did-key-zq3shoa43pfhprxamirhr8wx6zkaf9hsmkfaiprpjgpznyhu2.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shocxad2uq54pxpxc4r57otr2vxcvo5kmb82mpseke9iyb.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shotbwt7rpevwest2bk3xedrcqj8kcrnkyqvuaaih1b3ck.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shp3rnpwhei9rr1igqui2kpd6zgqpdbjjpmv3ppykg65bj.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shpagpvep4sfb6clq4t2patnp6nvfdikagb3ujv9phhtyw.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shpdgj1y8bhdwocmrogskbhzmpggvseuzj4zc5k2wrrt86.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shpgepqqfaamda4lhyebjfjwlbxpeowulb5irwyd2mmzcd.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3shptg22nyn7csgnfldzwexf7ykex27bzpymgvka4rr9fzm.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shpysaazvvwanse9ysigcgbncdnvpsrkurwszcq12ckmte.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shq77hqttsppbdmfcbpw4d6ufkukxi1vguaz6gpe7frnzb.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shqbk9va7fgsaqsjfw9pt1sfqhnxwobbmabgjkatjczyai.xrpc.fedproxy.com | No | ??? |
@@ -1579,13 +1513,11 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ did-key-zq3shuczpuig9n9vaenekkebsesmkq52tgezedizygx3u1rwx.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shuvfdzti1ixa1j12z4zof5twoc6jqaupk8kfwpjpb8ggt.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shuvom7yhwrqizgpzhv5gvaha1volfvis4n88rntack5ms.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3shv2wab3bjrafufvpikzl7yvse2pllvg2x9rlu1f3eyedx.xrpc.fedproxy.com | No | ??? |
+| ❌ did-key-zq3shv3fegxaqh2zszpakljvuyjd92nmcy3vx4z8jhfyy4qip.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shv9rxxszm4nyhprmc5khpbsmpvm2nes9fi6fz7axc8mzo.xrpc.fedproxy.com | No | socialweb-pds |
 | ❌ did-key-zq3shvfpttjvijvremtwgwjbqnf6r87enui4qkwnxfump2whr.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shvgtiq14cedihw3tqrs6lbtvkjfbjqfrihw6yjekjavq2.xrpc.fedproxy.com | No | ??? |
 | ✅ did-key-zq3shvtc9ansg4cwqxkw8b5brgsef8wdaiqiuogzrktrqmcds.xrpc.fedproxy.com | No | socialweb-pds |
-| ❌ did-key-zq3shvtqvnrr4o5ad5secwxutnqyep567t9f7nqvyfggmxht1.xrpc.fedproxy.com | No | ??? |
-| ❌ did-key-zq3shvuznhajed3gctnmyg9n2tnju1wj2mqjp9g3r2vku58nc.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shvwvgvgzvgph8rt6yvqjwaf2afpelwcfyu4fm57w8ohv6.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shw9j3jim3kujhbabvr6mze7tsdtemaavadyesnwbq4tep.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shwbgxzevk3assuzv7gchubnjvedwhuuw1rc1rnpphmnmu.xrpc.fedproxy.com | No | ??? |
@@ -1597,6 +1529,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ did-key-zq3shx3w65usfc1tewkktcxnqw2yeh3x3jugwzmsxmjub8y4e.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shxdx8btfrtnd1ekzejsf3ft9jqwsvzyxpbmq7hj1pmxpe.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shxtomgjtnnsepebwv2faxvlgfba1uquxxnzul4hyagncd.xrpc.fedproxy.com | No | ??? |
+| ❌ did-key-zq3shxusew1clvuwaprk2vu7qdhsyyvnlrk3rwtnyajmgbfd3.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shynxr7zwatwzbprijegykvshbso4i77na6avp2plx3te2.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shyowkzl3yafpmruqbmijtwetnlzt249sk6kjlppam948v.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shyrxmytyqmu4uvnhjihiq5u4tdrenim75j2ldnbrgdjvf.xrpc.fedproxy.com | No | ??? |
@@ -1607,48 +1540,46 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ did-key-zq3shzyhpxby764hegv4rwmhm6zsryjgmyrdqugj22yjwgmkh.xrpc.fedproxy.com | No | ??? |
 | ❌ did-key-zq3shzyu3auajrokjhajpspgn3vmmxpqmu83oype5oewhuxn4.xrpc.fedproxy.com | No | ??? |
 | ✅ disbursement.center | No | 0.4.5069 |
-| ✅ dispark.org | No | 0.4.6000 |
-| ✅ divy.zone | No | 0.4.6000 |
-| ✅ diyhuman.ca | No | 0.4.6000 |
+| ✅ dispark.org | No | 0.4.7001 |
+| ✅ divy.zone | No | 0.4.7001 |
+| ✅ diyhuman.ca | No | 0.4.7001 |
 | ✅ dl-pds.na47.io | No | 0.4.208 |
-| ✅ dmrg.yokohama | No | 0.4.6000 |
+| ✅ dmrg.yokohama | No | 0.4.7001 |
 | ✅ dobrev.net | No | 0.4.208 |
-| ✅ doft.blue | No | 0.4.6000 |
-| ✅ doggos.life | No | 0.4.6000 |
+| ✅ doft.blue | No | 0.4.7001 |
+| ✅ doggos.life | No | 0.4.7001 |
 | ✅ dogpark.social | No | 0.4.5027 |
-| ✅ dollhouse.click | No | 0.4.6000 |
-| ✅ doublebi.ch | No | 0.4.6000 |
-| ✅ dower.com.au | No | 0.4.6000 |
-| ✅ dreamstate.nu | No | 0.4.6000 |
+| ✅ dollhouse.click | No | 0.4.7001 |
+| ✅ doublebi.ch | No | 0.4.7001 |
+| ✅ dower.com.au | No | 0.4.7001 |
+| ✅ dreamstate.nu | No | 0.4.7001 |
 | ✅ drews.website | No | 0.4.5051 |
 | ✅ ds.raceef.com | No | 0.4.5037 |
 | ✅ dummy.to | No | N/A |
-| ✅ earth.snowpulse.net | Yes | 0.4.6000 |
-| ✅ eatmybruises.com | No | 0.4.6000 |
-| ✅ ecow.dev | No | 0.4.6000 |
+| ✅ earth.snowpulse.net | Yes | 0.4.7001 |
+| ✅ eatmybruises.com | No | 0.4.7001 |
+| ✅ ecow.dev | No | 0.4.7001 |
 | ✅ ed209.dev | No | 0.4.6000 |
 | ✅ edbd.boats | No | 0.4.5037 |
-| ❌ eeb787471afd57.app.lhr.life | No | ??? |
 | ✅ eepy.day | No | 0.4.6001 |
-| ✅ eicar-test-file.zip | No | 0.4.6000 |
+| ✅ eicar-test-file.zip | No | 0.4.7001 |
 | ✅ ekamdor.social | Yes | ??? |
 | ✅ eldritch.buzz | No | 0.4.5037 |
 | ✅ ellab.club | No | 0.4.5037 |
-| ✅ elly.meme | No | 0.4.5069 |
+| ✅ elly.meme | No | 0.4.7001 |
 | ✅ elmalditobatman.com | No | 0.4.208 |
-| ✅ emma.pubmed.science | No | 0.4.6000 |
+| ✅ emma.pubmed.science | No | 0.4.7001 |
 | ✅ emuman.net | No | 0.4.208 |
 | ✅ enanan.staging.soopy.moe | No | knot 1.20.0 |
 | ✅ enchiridion.gg | No | N/A |
 | ✅ encrypted.group | No | 0.4.5051 |
 | ✅ engram.within.website | No | 0.4.5009 |
 | ✅ enoki.ohjann.world | No | 0.4.208 |
-| ❌ enquiry-tail-til-latino.trycloudflare.com | No | ??? |
 | ✅ epds1.test.certified.app | No | 0.7.1 |
 | ✅ epochal.quest | No | 0.4.7001 |
-| ✅ erdella.com | No | 0.4.6000 |
+| ✅ erdella.com | No | 0.4.7001 |
 | ✅ ericson.net | No | 0.4.5027 |
-| ✅ eris.cat | No | 0.4.6000 |
+| ✅ eris.cat | No | 0.4.7001 |
 | ✅ es-atproto-setup-squirrel.uk | Yes | 0.6.0 |
 | ✅ eslar.de | No | 0.4.6000 |
 | ✅ etna.pyroclastic.cloud | Yes | ??? |
@@ -1656,20 +1587,21 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ eu1.pwkl.social | No | N/A |
 | ✅ eu2.pwkl.social | No | 0.5.1 |
 | ✅ eurosky.social | Yes | 0.6.0 |
-| ✅ eursky.com | No | 0.4.6000 |
+| ✅ eursky.com | No | 0.4.7001 |
 | ✅ evan-brass.net | No | cocoon v0.15.3 |
-| ✅ eve.snowpulse.net | Yes | 0.4.6000 |
+| ✅ eve.snowpulse.net | Yes | 0.4.7001 |
 | ✅ eveepup.me | No | 0.4.5069 |
 | ❌ eventsatrc.info | No | 0.4.5046 |
-| ✅ evil.gay | No | 0.4.6000 |
+| ✅ evil.gay | No | 0.4.7001 |
 | ❌ example.com | No | ??? |
 | ✅ exeverse.net | No | 0.4.219 |
 | ✅ exp.justin-stanley.com | No | 0.4.6000 |
-| ✅ expdmn-834735.com | No | 0.4.6000 |
-| ✅ extradimensional.space | No | 0.4.6000 |
+| ✅ expdmn-834735.com | No | 0.4.7001 |
+| ✅ extradimensional.space | No | 0.4.7001 |
 | ✅ ezpds-staging.up.railway.app | No | custos v0.21.1 |
-| ✅ f3dr.com | No | 0.4.6000 |
+| ✅ f3dr.com | No | 0.4.7001 |
 | ❌ f5382f3d.one.olares.fashion | No | ??? |
+| ❌ fa0bea1c391cf1.app.lhr.life | No | ??? |
 | ✅ fablud.de | No | 0.4.5065 |
 | ❌ fairway.iameli.link | No | streamplace v0.13.5-506c4db1 |
 | ✅ family-social-group-host.fly.dev | No | 0.10.0 |
@@ -1678,53 +1610,52 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ feldt.systems | No | 0.4.6000 |
 | ✅ fellows.town | No | 0.4.6000 |
 | ✅ firiusfoxx.live | No | 0.4.5037 |
-| ✅ fixate.social | No | 0.4.6000 |
+| ✅ fixate.social | No | 0.4.7001 |
 | ✅ fjf.jp | No | 0.4.5037 |
 | ✅ flint.mitten.social | No | 0.4.219 |
-| ✅ flnf.hu | No | 0.4.6000 |
-| ✅ floret.pet | No | 0.4.6000 |
+| ✅ flnf.hu | No | 0.4.7001 |
+| ✅ floret.pet | No | 0.4.7001 |
 | ❌ fluffylaika.fyi | No | 0.4.6000 |
-| ✅ fmpds.cacheblasters.com | Yes | 0.4.6000 |
+| ✅ fmpds.cacheblasters.com | Yes | 0.4.7001 |
 | ✅ forge.notsobad.dev | No | knot 1.20.1 |
 | ✅ forum-hietzing.at | No | 0.4.219 |
 | ✅ foxhole.lgbt | No | 0.4.5034 |
 | ✅ fr.knot.random.sh | No | knot 1.20.1 |
 | ✅ fractal-pds.net | No | tranquil 0.6.7 |
-| ✅ frahm.social | No | 0.4.6000 |
-| ✅ framily.email | No | 0.4.6000 |
-| ✅ fratik.pl | No | 0.4.6000 |
-| ✅ freedata.wiki | No | 0.4.6000 |
-| ✅ french.dog | No | 0.4.6000 |
+| ✅ frahm.social | No | 0.4.7001 |
+| ✅ framily.email | No | 0.4.7001 |
+| ✅ fratik.pl | No | 0.4.7001 |
+| ✅ freedata.wiki | No | 0.4.7001 |
+| ✅ french.dog | No | 0.4.7001 |
 | ✅ friedrichsen.online | No | 0.4.208 |
-| ✅ frog.pizza | No | 0.4.6000 |
-| ✅ frog.rocks | No | 0.4.6000 |
-| ✅ frogspace.dev | No | 0.4.6000 |
+| ✅ frog.pizza | No | 0.4.7001 |
+| ✅ frog.rocks | No | 0.4.7001 |
+| ✅ frogspace.dev | No | 0.4.7001 |
 | ✅ fuck.scd.lol | No | 0.4.182 |
-| ❌ fuckelonmusk.social | No | 0.4.6000 |
 | ✅ funbot.tplinkdns.com | No | 0.4.5027 |
 | ✅ funkypenguin-bluesky-pds.elfhosted.com | No | 0.4.6000 |
-| ✅ fwcr.de | No | 0.4.6000 |
+| ❌ fwcr.de | No | 0.4.6000 |
 | ❌ gabriex.xyz | No | 0.4.6000 |
 | ✅ gainforest.id | No | 0.6.4 |
 | ✅ garbler.net | No | 0.4.6000 |
-| ✅ gary.moe | No | 0.4.6000 |
-| ✅ gay.pet | No | 0.4.6000 |
+| ✅ gary.moe | No | 0.4.7001 |
+| ✅ gay.pet | No | 0.4.7001 |
 | ✅ gaze.systems | No | 0.4.5051 |
-| ✅ gbears.social | No | 0.4.6000 |
+| ✅ gbears.social | No | 0.4.7001 |
 | ✅ gdbay.net | No | gdbay-local |
 | ✅ geese.blue | No | 0.4.6000 |
 | ✅ gems.xyz | No | 0.4.5032 |
-| ✅ gendalph.net | No | 0.4.6000 |
-| ✅ gennrich.fyi | No | 0.4.6000 |
+| ✅ gendalph.net | No | 0.4.7001 |
+| ✅ gennrich.fyi | No | 0.4.7001 |
 | ✅ geoffrey.cc | No | 0.4.5069 |
 | ✅ gf3sgsbv3t6.freeslab.net | No | freeslab |
 | ❌ gh.groups-t2.dev.openmeet.net | No | 0.14.0 |
 | ✅ gh1.host.atmo.garden | Yes | 0.15.0 |
-| ✅ ghostzero.de | No | 0.4.6000 |
-| ✅ ghoul.systems | No | 0.4.6000 |
-| ✅ gifthood.social | No | 0.4.6000 |
+| ✅ ghostzero.de | No | 0.4.7001 |
+| ✅ ghoul.systems | No | 0.4.7001 |
+| ✅ gifthood.social | No | 0.4.7001 |
 | ✅ gilchrist.scot | No | 0.4.5051 |
-| ✅ giosky.social | No | 0.4.6000 |
+| ✅ giosky.social | No | 0.4.7001 |
 | ✅ girl.technology | No | 0.4.5069 |
 | ✅ girlkisser.top | No | 0.4.5034 |
 | ✅ gist.afrilingua.ai | No | 0.4.5009 |
@@ -1740,29 +1671,31 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ git.recoil.org | No | knot 1.20.1 |
 | ❌ git.rishab.org | No | knot 1.20.1 |
 | ✅ git.rysieko.pl | No | knot 1.20.2 |
-| ❌ gitfed.mauve.haus | No | knot 1.20.0 |
+| ✅ git.wrok.in | No | knot 1.20.1 |
+| ✅ gitfed.mauve.haus | No | knot 1.20.0 |
 | ✅ gleam-pds.exe.xyz | Yes | 0.1.0 |
 | ✅ gluck.dev | No | 0.4.5051 |
-| ✅ gmandialectic.dev | No | 0.4.6000 |
+| ✅ gmandialectic.dev | No | 0.4.7001 |
 | ✅ gmd55-mm.hf.space | Yes | 0.4.12 |
 | ✅ gmd55-z.hf.space | Yes | 0.4.12 |
-| ✅ gnarg.live | No | 0.4.6000 |
+| ✅ gnarg.live | No | 0.4.7001 |
 | ✅ go.indiemusi.ch | No | 0.4.219 |
-| ✅ goblin.club | No | 0.4.6000 |
-| ✅ goldenteacher.protobase.at | No | 0.4.6000 |
+| ✅ goblin.club | No | 0.4.7001 |
+| ❌ goeo.lol | No | ??? |
+| ✅ goldenteacher.protobase.at | No | 0.4.7001 |
 | ✅ goldmanfl.com | No | 0.4.5069 |
-| ✅ goodmkt.id | Yes | 0.4.6000 |
+| ✅ goodmkt.id | Yes | 0.4.7001 |
 | ✅ governance.chive.pub | No | 0.4.208 |
 | ✅ gpmidi.net | No | 0.4.5065 |
-| ✅ gpp.green | No | 0.4.6000 |
-| ✅ grapevyne.social | No | 0.4.6000 |
+| ✅ gpp.green | No | 0.4.7001 |
+| ✅ grapevyne.social | No | 0.4.7001 |
 | ✅ greenhouse.lgbt | No | tranquil 0.9.0 |
 | ✅ greenhouse.sh | No | knot 1.20.0 |
 | ✅ grethchen.de | No | 0.4.5037 |
 | ✅ greysky.social | No | 0.4.74 |
 | ❌ grilledcheese.app | Yes | ??? |
-| ✅ grnknght.app | No | 0.4.6000 |
-| ✅ groules.fr | No | 0.4.6000 |
+| ✅ grnknght.app | No | 0.4.7001 |
+| ✅ groules.fr | No | 0.4.7001 |
 | ✅ group-host.com | No | 0.15.0 |
 | ✅ group.computertouchers.fyi | No | 0.9.0 |
 | ✅ group.nbaglivo.dev | Yes | 0.14.0 |
@@ -1773,14 +1706,16 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ groups-t1.dev.openmeet.net | Yes | 0.14.0 |
 | ✅ groups-test.scenereport.app | No | 0.15.0 |
 | ✅ groups.atmosynth.at | No | 0.8.0 |
+| ✅ groups.bringyourown.computer | No | 0.15.0 |
 | ✅ groups.citizeninfra.org | No | 0.15.0 |
 | ✅ groups.codingattempts.com | No | 0.9.0 |
-| ✅ groups.delve.town | No | 0.8.0 |
+| ✅ groups.delve.town | Yes | 0.15.0 |
 | ✅ groups.dogpark.space | No | 0.15.0 |
 | ✅ groups.eptss.at | No | 0.14.0 |
 | ✅ groups.eurosky.social | No | 0.15.0 |
 | ✅ groups.grain.social | Yes | 0.14.0 |
 | ✅ groups.kinspaces.social | Yes | 0.15.0 |
+| ✅ groups.mycopunk.it | No | 0.15.0 |
 | ✅ groups.oniondao.dev | No | 0.15.0 |
 | ✅ groups.professorbutts.com | No | 0.14.0 |
 | ✅ groups.robocracy.org | No | 0.13.0 |
@@ -1794,59 +1729,58 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ gruen.lol | No | 0.4.74 |
 | ✅ gsv-pds.stevej.workers.dev | No | 0.1.0 |
 | ✅ gumby.social | No | 0.4.219 |
-| ✅ gwood.uk | No | 0.4.6000 |
-| ✅ gzlx.social | No | 0.4.6000 |
+| ✅ gwood.uk | No | 0.4.7001 |
+| ✅ gzlx.social | No | 0.4.7001 |
 | ❌ h0h0h0.res260.xyz | No | 0.4.6000 |
 | ✅ habanero.f5.si | No | 0.4.6000 |
-| ✅ hackdefendr.com | No | 0.4.6000 |
+| ✅ hackdefendr.com | No | 0.4.7001 |
 | ✅ hadow.fr | No | 0.4.7001 |
 | ✅ haiku.garden | No | tranquil 0.6.5 |
 | ✅ hallam.io | No | 0.4.7001 |
 | ✅ halo-cedar.exe.xyz | No | knot 1.20.0 |
-| ✅ halosix.net | No | 0.4.6000 |
-| ✅ hamili.net | No | 0.4.6000 |
-| ✅ hammyy.xyz | No | 0.4.6000 |
-| ✅ harb.net.au | No | 0.4.5069 |
+| ✅ halosix.net | No | 0.4.7001 |
+| ✅ hamili.net | No | 0.4.7001 |
+| ✅ hammyy.xyz | No | 0.4.7001 |
+| ✅ harb.net.au | No | 0.4.7001 |
 | ❌ harbor.520212.xyz | No | ??? |
 | ✅ harshnoise.social | Yes | 0.4.5051 |
-| ✅ haruhwa.com | No | 0.4.6000 |
-| ✅ hbudd.com | No | 0.4.5069 |
+| ✅ haruhwa.com | No | 0.4.7001 |
+| ✅ hbudd.com | No | 0.4.7001 |
 | ❌ hearth.emerald-cobra.ts.net | No | 0.15.0-rc.6+3521380bc1 |
 | ❌ hearth.nearhorizon.site | No | 0.4.208 |
-| ✅ helges.net | No | 0.4.6000 |
-| ✅ helium.wetschysour.com | No | 0.4.6000 |
-| ✅ hellobrock.com | No | 0.4.6000 |
+| ✅ helges.net | No | 0.4.7001 |
+| ✅ helium.wetschysour.com | No | 0.4.7001 |
+| ✅ hellobrock.com | No | 0.4.7001 |
 | ✅ hellthread.pro | No | 0.4.5069 |
 | ✅ heredia.social | No | 0.4.7001 |
-| ✅ hereticsasylum.com | No | 0.4.6000 |
+| ✅ hereticsasylum.com | No | 0.4.7001 |
 | ❌ hermespds.org | No | tranquil 0.9.1 |
 | ✅ hermitary.brad.quest | No | 0.4.6000 |
-| ✅ hesperus.io | No | 0.4.6000 |
-| ✅ hey.checkoutmy.link | No | 0.4.6000 |
-| ✅ heymrbass.com | No | 0.4.6000 |
+| ✅ hesperus.io | No | 0.4.7001 |
+| ✅ hey.checkoutmy.link | No | 0.4.7001 |
+| ✅ heymrbass.com | No | 0.4.7001 |
 | ✅ hold.biglargeclarke.com | No | 0.4.999 |
 | ✅ hold.cetacean.club | No | 0.4.999 |
 | ❌ hold.finxol.eu | No | 0.4.999 |
 | ✅ hold.hexlab.foo | No | 0.4.999 |
 | ✅ hold.neuros.is | No | 0.4.999 |
 | ✅ hold.styx.mrijke.nl | No | 0.4.999 |
-| ❌ hold.zezura.xyz | No | 0.4.999 |
+| ✅ hold.zezura.xyz | No | 0.4.999 |
 | ✅ hold01.atcr.io | No | 0.4.999 |
 | ✅ home-servarr.com | No | 0.4.5051 |
 | ✅ home.at.noetic.work | No | 0.4.5034 |
 | ✅ home.daum.dev | No | tranquil 0.9.0 |
 | ✅ homura.pet | No | tranquil 0.6.7 |
-| ✅ hooray.social | No | 0.4.6000 |
+| ✅ hooray.social | No | 0.4.7001 |
 | ✅ host.knight.cool | Yes | 0.4.6000 |
 | ✅ host.xiepsilonalumni.org | No | 0.8.0 |
-| ✅ hosting.xtosky.com | No | 0.4.6000 |
+| ✅ hosting.xtosky.com | No | 0.4.7001 |
 | ✅ householder.dev | Yes | 0.4.5009 |
 | ✅ howhow.stream | No | 0.4.7001 |
-| ❌ hplus.social | No | 0.5.64 |
+| ✅ hplus.social | No | 0.7.2 |
 | ✅ htpc.stargazer-bearded.ts.net | No | 0.4.6000 |
-| ❌ httpbin.org | No | ??? |
 | ✅ humperdink.me | No | 0.4.193 |
-| ✅ huxian-lab.net | No | 0.4.6000 |
+| ✅ huxian-lab.net | No | 0.4.7001 |
 | ✅ i0.tf | No | 0.4.193 |
 | ✅ i6y.me | No | 0.4.5009 |
 | ✅ iameli.com | No | 0.4.5049 |
@@ -1855,93 +1789,91 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ id.karlbrig.ht | Yes | cirrus 0.19.0 |
 | ✅ id.kin.community | Yes | 0.6.6 |
 | ✅ id.mytinygiraffe.com | No | 0.4.6000 |
-| ✅ id.testnet.f7y.xyz | No | 0.4.6000 |
+| ✅ id.testnet.f7y.xyz | No | 0.4.7001 |
 | ❌ id.vibemarket.pheise.de | No | 0.4.6000 |
-| ✅ iiinova.com | No | 0.4.6000 |
-| ❌ iixfv-45-197-4-6.free.pinggy.net | No | ??? |
+| ✅ iiinova.com | No | 0.4.7001 |
 | ❌ import-test.grippy.dev | No | 0.0.0 |
 | ✅ impossibleto.win | Yes | 0.4.5051 |
 | ✅ inexorabledawn.com | No | 0.4.7001 |
-| ❌ infobahn.taijee.xyz | No | ??? |
 | ✅ infoveinx.lol | No | 0.4.5051 |
 | ✅ inklets.art | No | 0.4.6000 |
 | ✅ internal-socials.ypch.live | No | 0.4.208 |
 | ✅ internect.ing | No | 0.4.6000 |
-| ✅ intin.us | No | 0.4.6000 |
+| ✅ intin.us | No | 0.4.7001 |
 | ✅ ioachim.eu.org | No | 0.4.74 |
-| ✅ is.angstridden.net | No | 0.4.6000 |
+| ✅ is.angstridden.net | No | 0.4.7001 |
 | ✅ is.horse | No | 0.4.7001 |
 | ❌ isola.to | No | ??? |
-| ✅ itsbradmorgan.com | No | 0.4.6000 |
+| ✅ itsbradmorgan.com | No | 0.4.7001 |
 | ✅ ivanamat.es | No | 0.4.74 |
 | ✅ ivonunes.uk | No | ??? |
 | ❌ izznat.com | No | ??? |
-| ✅ izzybizzy.xyz | No | 0.4.6000 |
-| ✅ j23n.com | No | 0.4.6000 |
-| ✅ jabberstory.net | No | 0.4.6000 |
-| ✅ jacklaurence.com | No | 0.4.6000 |
-| ✅ jaipasinter.net | No | 0.4.6000 |
-| ✅ jameuwu.com | No | 0.4.6000 |
-| ✅ japantravel.tips | No | 0.4.6000 |
-| ✅ jaredstark.social | No | 0.4.6000 |
-| ✅ jarrett.app | No | 0.4.6000 |
-| ✅ jasonmc.com | No | 0.4.6000 |
-| ✅ jaycee.space | No | 0.4.6000 |
-| ✅ jaym.in | No | 0.4.6000 |
-| ✅ jayporeon.net | No | 0.4.6000 |
-| ✅ jaysky.de | No | 0.4.6000 |
+| ✅ izzybizzy.xyz | No | 0.4.7001 |
+| ✅ j23n.com | No | 0.4.7001 |
+| ✅ jabberstory.net | No | 0.4.7001 |
+| ✅ jacklaurence.com | No | 0.4.7001 |
+| ✅ jaipasinter.net | No | 0.4.7001 |
+| ❌ jameuwu.com | No | 0.4.6000 |
+| ✅ japantravel.tips | No | 0.4.7001 |
+| ✅ jaredstark.social | No | 0.4.7001 |
+| ✅ jarrett.app | No | 0.4.7001 |
+| ✅ jasonmc.com | No | 0.4.7001 |
+| ✅ jaycee.space | No | 0.4.7001 |
+| ✅ jaym.in | No | 0.4.7001 |
+| ✅ jayporeon.net | No | 0.4.7001 |
+| ✅ jaysky.de | No | 0.4.7001 |
 | ✅ jcaicedo.com | No | N/A |
-| ✅ jedillama.social | No | 0.4.6000 |
-| ✅ jellyf.sh | No | 0.4.6000 |
-| ✅ jerrett.blue | No | 0.4.6000 |
-| ✅ jess.papergraffiti.com | No | 0.4.6000 |
+| ✅ jedillama.social | No | 0.4.7001 |
+| ✅ jellyf.sh | No | 0.4.7001 |
+| ✅ jerrett.blue | No | 0.4.7001 |
+| ✅ jess.papergraffiti.com | No | 0.4.7001 |
 | ✅ jesse.news | No | archival |
-| ✅ jessicaferguson.net | No | 0.4.6000 |
+| ✅ jessicaferguson.net | No | 0.4.7001 |
 | ✅ jetbridge.byjp.me | No | ??? |
-| ✅ jhixson.net | No | 0.4.6000 |
+| ✅ jhixson.net | No | 0.4.7001 |
 | ✅ jis.work | No | 0.4.5037 |
 | ✅ jluther.org | Yes | cirrus 0.12.0 |
-| ✅ jockstrap.cloud | No | tranquil 0.8.0 |
-| ✅ joeljoeljoel.com | No | 0.4.6000 |
+| ✅ jockstrap.cloud | No | tranquil 0.10.0 |
+| ✅ joeljoeljoel.com | No | 0.4.7001 |
 | ✅ joey-stelyph.spirallex.com | Yes | ??? |
 | ✅ jordan.linkntunnel.com | No | 0.4.6000 |
 | ✅ joris.sh | No | 0.4.74 |
-| ✅ josipantolis.from.hr | No | 0.4.6000 |
-| ✅ jp1.pds.atsea.id | No | 0.4.6000 |
+| ✅ josipantolis.from.hr | No | 0.4.7001 |
+| ✅ jp1.pds.atsea.id | No | 0.4.7001 |
 | ✅ jplt.com | No | 0.4.6000 |
-| ✅ jswan.dev | No | 0.4.6000 |
+| ✅ jswan.dev | No | 0.4.7001 |
 | ✅ juche.social | No | N/A |
 | ✅ juergen.vejmelka.de | No | 0.4.107 |
 | ❌ juniper-pds.sp00ky.net | No | N/A |
 | ✅ juri.woach.me | No | 0.4.6000 |
-| ✅ justwisdomthings.dev | No | 0.4.6000 |
+| ✅ justwisdomthings.dev | No | 0.4.7001 |
 | ❌ juuze.de | No | 0.4.5069 |
 | ✅ k.tombl.net | No | knot 1.20.2 |
 | ✅ k.vagabond.sh | No | knot 1.20.1 |
-| ✅ ka.st | No | 0.4.6000 |
-| ✅ kachi.pe.kr | No | 0.4.6000 |
+| ✅ ka.st | No | 0.4.7001 |
+| ✅ kachi.pe.kr | No | 0.4.7001 |
 | ✅ kadisa.hosts.hypercerts.dev | Yes | 0.4.6000 |
-| ✅ kaibi.xyz | No | 0.4.6000 |
-| ✅ kaillou.nc | No | 0.4.6000 |
-| ✅ kairos.solar | No | 0.4.6000 |
-| ✅ kaloncpu57.site | No | 0.4.6000 |
-| ✅ kanoah.pl | No | 0.4.6000 |
+| ✅ kaibi.xyz | No | 0.4.7001 |
+| ✅ kaillou.nc | No | 0.4.7001 |
+| ✅ kairos.solar | No | 0.4.7001 |
+| ✅ kaloncpu57.site | No | 0.4.7001 |
+| ✅ kanoah.pl | No | 0.4.7001 |
 | ✅ kape.xyz | No | N/A |
 | ✅ katproto.girlonthemoon.xyz | No | 0.4.5051 |
 | ✅ kazuiton.com | No | tranquil 0.7.1 |
 | ✅ keith.business | No | 0.4.5051 |
-| ✅ kekeg.com | No | 0.4.6000 |
-| ✅ kevindoyon.com | No | 0.4.6000 |
+| ✅ kekeg.com | No | 0.4.7001 |
+| ✅ kevindoyon.com | No | 0.4.7001 |
 | ❌ keyte.me | No | ??? |
 | ✅ kill9.net | No | 0.4.5069 |
 | ✅ kimbia.social | No | N/A |
-| ✅ kinectricity.social | No | 0.4.6000 |
+| ✅ kinectricity.social | No | 0.4.7001 |
 | ✅ kingdom.1randomprince.life | No | 0.4.107 |
 | ✅ kissingbuddies.kralsei.stream | No | krisware 0.0.2-deltarune-tomorrow |
 | ❌ kitch.social | No | 0.4.6000 |
-| ✅ kmack.app | No | 0.4.6000 |
-| ✅ kmbx.live | No | 0.4.6000 |
-| ✅ knitting.pdsaas-staging.xyz | No | git-7df8e84 |
+| ✅ kmack.app | No | 0.4.7001 |
+| ✅ kmbx.live | No | 0.4.7001 |
+| ✅ knitting.pdsaas-staging.xyz | No | git-8035084 |
 | ✅ knoop.nimmerfort.eu | No | knot 1.20.1 |
 | ✅ knot-dev.anirudh-s-account.workers.dev | No | knot 2.0.0 |
 | ✅ knot.0xbf.ch | No | knot 1.20.1 |
@@ -1962,11 +1894,12 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot.atproto.fr | No | knot 1.20.1 |
 | ✅ knot.attic.zbrox.com | No | knot 1.20.2 |
 | ✅ knot.averyrive.rs | No | knot 1.20.1 |
+| ✅ knot.axelhax.net | No | knot 1.20.2 |
 | ✅ knot.azf.no | No | knot 1.20.1 |
 | ✅ knot.babariviere.com | No | knot 1.20.1 |
 | ✅ knot.badil.fr | No | knot 1.20.0 |
 | ✅ knot.balhopper.net | No | knot 1.20.1 |
-| ❌ knot.bas.sh | No | knot 1.20.2 |
+| ✅ knot.bas.sh | No | knot 1.20.2 |
 | ✅ knot.based.enterprises | No | knot 1.20.1 |
 | ✅ knot.beardic.us | No | knot 1.20.1 |
 | ✅ knot.beeauvin.com | No | knot 1.20.1 |
@@ -2022,7 +1955,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot.elliotblackburn.com | No | knot 1.20.0 |
 | ✅ knot.encrypted.group | No | knot 1.20.1 |
 | ✅ knot.endless.li | No | knot 1.20.1 |
-| ❌ knot.equinoxx.dev | No | knot 1.20.1 |
+| ✅ knot.equinoxx.dev | No | knot 1.20.1 |
 | ✅ knot.eric.wien | No | knot 1.20.0 |
 | ✅ knot.etiennel.dev | No | knot 1.20.0 |
 | ✅ knot.evil.gay | No | knot 2.0.0 |
@@ -2042,17 +1975,18 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot.grustle.app | No | knot 1.20.2 |
 | ✅ knot.guid.foo | No | knot 1.20.1 |
 | ✅ knot.gumbyscout.xyz | No | knot 1.20.0 |
-| ✅ knot.gxbs.dev | No | knot 1.20.1 |
+| ❌ knot.gxbs.dev | No | knot 1.20.1 |
 | ✅ knot.hanna.lol | No | knot 1.20.1 |
 | ✅ knot.hartforge.dev | No | knot 1.20.1 |
 | ✅ knot.hauleth.dev | No | knot 1.20.1 |
-| ✅ knot.havmand.eu | No | knot 1.20.0 |
+| ❌ knot.havmand.eu | No | knot 1.20.0 |
 | ✅ knot.haze.cool | No | knot 1.20.2 |
 | ✅ knot.hollingworth.nl | No | knot 1.20.1 |
 | ✅ knot.homefree.host | No | knot 1.20.1 |
 | ✅ knot.humberto.io | No | knot 1.20.1 |
 | ✅ knot.hwsc.link | No | knot 1.20.0 |
 | ✅ knot.iamtheno.name | No | knot 1.20.0 |
+| ✅ knot.ianpark.dev | No | knot 1.20.1 |
 | ✅ knot.igav.ink | No | knot 1.20.1 |
 | ✅ knot.indexx.dev | No | knot 1.20.0 |
 | ✅ knot.isabelroses.com | No | ??? |
@@ -2060,7 +1994,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot.jannschu.de | No | knot 1.20.2 |
 | ✅ knot.jcollie.dev | No | knot 1.20.1 |
 | ✅ knot.jeeves.reo101.xyz | No | knot 1.20.2 |
-| ✅ knot.jfa.dev | No | knot 1.20.1 |
+| ✅ knot.jfa.dev | No | knot 1.20.2 |
 | ✅ knot.joh.dev | No | knot 1.20.1 |
 | ✅ knot.jtanguy.me | No | knot 1.20.0 |
 | ✅ knot.juanlu.space | No | knot 1.20.0 |
@@ -2073,9 +2007,9 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot.krh.me | No | knot 1.20.2 |
 | ✅ knot.kun.is | No | N/A |
 | ✅ knot.ladas552.me | No | knot 1.20.0 |
-| ❌ knot.laika.onl | No | knot 1.20.1 |
 | ✅ knot.lamalditag.com | No | knot 1.20.0 |
 | ✅ knot.lassul.us | No | knot 1.20.2 |
+| ✅ knot.lavate.ch | No | knot 1.20.1 |
 | ✅ knot.leaep.me | No | knot 1.20.0 |
 | ✅ knot.leoqi.ca | No | knot 1.20.1 |
 | ✅ knot.lexicon.garden | No | knot 1.20.0 |
@@ -2087,7 +2021,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot.lvdar.nl | No | knot 1.20.2 |
 | ✅ knot.madoka.systems | No | knot 1.20.1 |
 | ✅ knot.maelstrom.dev | No | knot 1.20.1 |
-| ✅ knot.magnusson.space | No | knot 1.20.1 |
+| ✅ knot.magnusson.space | No | knot 1.20.2 |
 | ❌ knot.makecomputers.work | No | knot 1.20.0 |
 | ✅ knot.malpercio.dev | No | knot 1.20.2 |
 | ✅ knot.meisterlala.dev | No | knot 1.20.1 |
@@ -2152,6 +2086,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot.quine.de | No | knot 1.20.0 |
 | ✅ knot.racc.cloud | No | knot 1.20.1 |
 | ✅ knot.rachel.supply | No | knot 1.20.2 |
+| ✅ knot.rcia.dev | No | knot 1.20.2 |
 | ❌ knot.redstudio.dev | No | knot 1.20.1 |
 | ✅ knot.rei.gay | No | knot 1.20.1 |
 | ❌ knot.rishab.org | No | ??? |
@@ -2198,14 +2133,14 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot.tempo.ludos.city | No | knot 1.20.0 |
 | ✅ knot.thalheim.io | No | knot 1.20.1 |
 | ✅ knot.thewordnerd.info | No | knot 1.20.1 |
-| ✅ knot.thirtyseventh.xyz | No | knot 1.20.0 |
+| ❌ knot.thirtyseventh.xyz | No | knot 1.20.0 |
 | ✅ knot.thomaschatting.dev | No | knot 1.20.0 |
 | ✅ knot.tjh.dev | No | knot 1.20.2 |
-| ✅ knot.tlecommunity.com | No | knot 1.20.1 |
+| ❌ knot.tlecommunity.com | No | knot 1.20.1 |
 | ✅ knot.tngl.cow.computer | No | knot 1.20.2 |
 | ✅ knot.tomplanche.com | No | knot 1.20.0 |
 | ✅ knot.trev.zip | No | knot 1.20.1 |
-| ✅ knot.tuinberg.nl | No | knot 1.20.2 |
+| ❌ knot.tuinberg.nl | No | knot 1.20.2 |
 | ✅ knot.undheim.io | No | knot 1.20.0 |
 | ✅ knot.uprph.dev | No | knot 1.20.1 |
 | ✅ knot.valentine.zip | No | knot 1.20.2 |
@@ -2229,7 +2164,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot.youkai.karui.moe | No | knot 1.20.1 |
 | ✅ knot.zeetech.io | No | knot 1.20.2 |
 | ✅ knot.zenmaya.xyz | No | knot 1.20.2 |
-| ❌ knot.zezura.xyz | No | knot 1.20.1 |
+| ✅ knot.zezura.xyz | No | knot 1.20.1 |
 | ✅ knot.zio.blue | No | knot 1.20.1 |
 | ✅ knot.zucchero.cafe | No | knot 1.20.2 |
 | ❌ knot.zytolga.net | No | knot 1.20.0 |
@@ -2238,90 +2173,91 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ knot2-artifacts.anirudh-s-account.workers.dev | No | knot 2.0.0 |
 | ✅ knot2.snugnook.org | No | knot 1.20.1 |
 | ✅ knot2.thoriumworks.com | No | knot 1.20.0 |
-| ✅ knotbin.xyz | No | 0.4.6000 |
-| ❌ knotted.cubporn.zip | No | knot 1.20.1 |
+| ✅ knotbin.xyz | No | 0.4.7001 |
+| ✅ knotted.cubporn.zip | No | knot 1.20.1 |
 | ✅ kobold.one | No | 0.4.5009 |
-| ✅ koliloks.social | No | 0.4.6000 |
-| ✅ kolkrabensky.de | No | 0.4.6000 |
-| ✅ kolonieblagen.de | No | 0.4.6000 |
-| ✅ komaverse.com | No | 0.4.6000 |
+| ✅ koliloks.social | No | 0.4.7001 |
+| ✅ kolkrabensky.de | No | 0.4.7001 |
+| ✅ kolonieblagen.de | No | 0.4.7001 |
+| ✅ komaverse.com | No | 0.4.7001 |
 | ✅ konpeki.solutions | No | 0.4.5051 |
 | ✅ koree.social | No | ??? |
 | ✅ krantz.social | No | 0.4.5051 |
 | ✅ krekeny.eny.space | No | 0.4.204 |
-| ✅ krotscheck.social | No | 0.4.6000 |
+| ✅ krotscheck.social | No | 0.4.7001 |
 | ✅ kry.pt | No | 0.4.208 |
 | ✅ kumorizora.net | No | 0.4.5051 |
 | ❌ kusshie.com | No | 0.4.5001 |
-| ✅ kuuak.ch | No | 0.4.6000 |
+| ✅ kuuak.ch | No | 0.4.7001 |
 | ❌ l2v2p.nl | No | 0.4.6000 |
 | ✅ lab.martianbase.net | No | 0.4.6000 |
-| ✅ lacunabsky.org | No | 0.4.6000 |
-| ✅ lacunas.net | No | 0.4.6000 |
+| ✅ lacunabsky.org | No | 0.4.7001 |
+| ✅ lacunas.net | No | 0.4.7001 |
 | ✅ lakeblood.ca | No | 0.4.5046 |
 | ✅ lam4i.uk | No | 0.4.5027 |
-| ✅ langan.id | No | 0.4.6000 |
+| ❌ lamp.wtf | No | ??? |
+| ✅ langan.id | No | 0.4.7001 |
 | ✅ languid-groups.fly.dev | No | 0.8.0 |
-| ✅ lani.here | No | 0.4.6000 |
-| ✅ lansley.com | No | 0.4.6000 |
+| ✅ lani.here | No | 0.4.7001 |
+| ✅ lansley.com | No | 0.4.7001 |
 | ✅ latexdrone.com | No | N/A |
 | ✅ lemon.skin | No |  |
 | ✅ lestak.sh | No | 0.4.5069 |
 | ❌ libertycap-e2e.protobase.at | No | ??? |
-| ✅ libertycap.protobase.at | No | 0.4.6000 |
+| ✅ libertycap.protobase.at | No | 0.4.7001 |
 | ✅ lichen-fuzz-pds.gtest.commoninternet.net | No | 0.4.5034 |
 | ✅ lichen-pds-ci.gtest.commoninternet.net | No | 0.4.5034 |
 | ✅ lichen-pds.gtest.commoninternet.net | No | 0.4.5034 |
-| ✅ likes.blue | No | 0.4.6000 |
-| ✅ liliangomes.com | No | 0.4.6000 |
+| ✅ likes.blue | No | 0.4.7001 |
+| ✅ liliangomes.com | No | 0.4.7001 |
 | ✅ lilys.computer | No | 0.4.6000 |
-| ✅ limitof.xyz | No | 0.4.6000 |
+| ✅ limitof.xyz | No | 0.4.7001 |
 | ✅ link.samus.link | No | 0.4.67 |
 | ✅ litcoaching.app | No | 0.4.6000 |
 | ✅ livtet.group | No | 0.8.0 |
-| ✅ localpds.computer | No | 0.4.6000 |
+| ✅ localpds.computer | No | 0.4.7001 |
 | ✅ locus.nearhorizon.app | No | 0.3.0 |
 | ✅ logue.bot | No | N/A |
 | ❌ lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol.lol | No | ??? |
 | ✅ lolc.at | No | 0.4.5069 |
 | ✅ lore.farm | No | ??? |
-| ✅ losers.club | No | 0.4.6000 |
-| ✅ losh.online | No | 0.4.6000 |
+| ✅ losers.club | No | 0.4.7001 |
+| ✅ losh.online | No | 0.4.7001 |
 | ✅ luapds.dreary.dev | No | 0.1.0 |
 | ✅ lumihanki.net | No | 0.4.67 |
 | ❌ lv154.net | No | 0.4.6000 |
-| ✅ lythiox.com | No | 0.4.6000 |
+| ✅ lythiox.com | No | 0.4.7001 |
 | ✅ mackc.org | No | 0.4.208 |
 | ✅ macrottie.dev | No | 0.4.5051 |
 | ✅ madeorsk.com | No | 0.4.5027 |
-| ✅ madsquirrel.social | No | 0.4.6000 |
-| ❌ magallan.online | Yes | 0.4.188 |
+| ✅ madsquirrel.social | No | 0.4.7001 |
+| ✅ magallan.online | Yes | 0.4.188 |
 | ✅ magic.duneeryksson.com | No | N/A |
-| ✅ magicite.social | No | 0.4.6000 |
+| ✅ magicite.social | No | 0.4.7001 |
 | ✅ maid.doll.gl | No | 0.4.6000 |
 | ✅ mailbox-pds-staging.axxium.promethean.rest | No | 0.4.5036 |
-| ✅ malone.social | No | 0.4.6000 |
+| ✅ malone.social | No | 0.4.7001 |
 | ❌ management-stood-inbox-shine.trycloudflare.com | No | ??? |
 | ✅ mangin.com | No | 0.4.5001 |
-| ✅ mangla.xyz | No | 0.4.6000 |
+| ✅ mangla.xyz | No | 0.4.7001 |
 | ✅ manhattan.distraction.engineer | No | 0.4.17 |
 | ❌ maquis196.io | No | ??? |
 | ✅ marcoabis.it | No | 0.4.67 |
 | ✅ margin.cafe | Yes | tranquil 0.10.0 |
-| ✅ marian-social.de | No | 0.4.6000 |
+| ✅ marian-social.de | No | 0.4.7001 |
 | ❌ mariana.on.amber.tel | No | ??? |
 | ✅ markfalk.com | No | 0.4.193 |
-| ✅ marshall.sh | No | 0.4.6000 |
+| ✅ marshall.sh | No | 0.4.7001 |
 | ✅ marta.fail | No | 0.4.6000 |
 | ❌ math-anon.com | No | 0.4.6000 |
 | ✅ matrix.ft.uam.es | No | knot 1.20.0 |
-| ❌ mattdyson.org | No | 0.4.5069 |
-| ✅ matthewzipkin.com | No | 0.4.6000 |
+| ✅ mattdyson.org | No | 0.4.5069 |
+| ✅ matthewzipkin.com | No | 0.4.7001 |
 | ✅ mattjones.xyz | No | 0.4.193 |
 | ✅ maximumcannot.live | No | 0.4.193 |
-| ✅ maxsteele.me | No | 0.4.6000 |
+| ✅ maxsteele.me | No | 0.4.7001 |
 | ✅ mc-utxphgo0eb.bunny.run | No | 0.4.6000 |
-| ✅ me.jonbishop.com | No | 0.4.6000 |
+| ✅ me.jonbishop.com | No | 0.4.7001 |
 | ✅ me.plutopotam.us | No | 0.4.74 |
 | ✅ me.rasc.ch | No | 0.4.6000 |
 | ✅ meangrape.com | No | 0.4.5009 |
@@ -2334,135 +2270,135 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ meows.gay | No | 0.4.204 |
 | ❌ meri-first-agent.exe.xyz | No | ??? |
 | ✅ mew.problemeowtic.net | No | 0.4.6000 |
-| ✅ michaeltgreen.social | No | 0.4.6000 |
-| ✅ micro.blog.br | No | 0.4.6000 |
+| ✅ michaeltgreen.social | No | 0.4.7001 |
+| ✅ micro.blog.br | No | 0.4.7001 |
 | ❌ middlemarchbot.adamvinueza.dev | No | ??? |
 | ✅ migration-bluesky.infra-dev02.com | No | 0.4.5069 |
-| ✅ mijnbluesky.nl | No | 0.4.6000 |
-| ✅ mike9.click | No | 0.4.6000 |
+| ✅ mijnbluesky.nl | No | 0.4.7001 |
+| ✅ mike9.click | No | 0.4.7001 |
 | ✅ minastas.social | No | tranquil 0.6.7 |
-| ✅ minnesota.earth | No | 0.4.6000 |
-| ✅ minnywho.fyi | No | 0.4.6000 |
+| ✅ minnesota.earth | No | 0.4.7001 |
+| ✅ minnywho.fyi | No | 0.4.7001 |
 | ✅ mir.cee.wtf | No | 0.4.5009 |
 | ✅ miren.team | No | 0.4.208 |
 | ✅ mistforge.social | No | 0.4.67 |
-| ✅ miyulab.dev | No | 0.4.6000 |
+| ✅ miyulab.dev | No | 0.4.7001 |
 | ✅ mlb.st | No | 0.4.74 |
 | ✅ mmattbtw-xd.hf.space | Yes | N/A |
 | ✅ mmattbtw-xd2.hf.space | Yes | 0.4.208 |
 | ✅ mmattbtw-xd3.hf.space | Yes | 0.4.208 |
 | ✅ mmattbtw-xd4.hf.space | Yes | 0.4.208 |
-| ✅ mobheadfireball.com | No | 0.4.6000 |
+| ✅ mobheadfireball.com | No | 0.4.7001 |
 | ❌ mochafur.com | No | 0.4.6000 |
 | ✅ mod1-pds.ssaavedra.eu | No | 0.4.5051 |
 | ✅ modernleft.network | No | 0.4.5069 |
 | ✅ mongoose.world | No | mongoose |
 | ❌ monolith.a2.social | No | 0.11.1 |
-| ✅ monolith.chadtmiller.com | No | 0.12.1 |
+| ✅ monolith.chadtmiller.com | No | 0.12.2 |
 | ✅ monstergirl.channel | No | 0.4.5069 |
 | ✅ moondancer.pm | No | 0.4.5049 |
 | ❌ morrien.de | No | 0.4.182 |
-| ✅ mosel00.net | No | 0.4.6000 |
-| ✅ moth.bz | No | 0.4.6000 |
-| ✅ motherofgoddesses.win | Yes | 0.4.6000 |
-| ✅ mpi-bluesky-pds.mpi-sws.org | No | 0.4.6000 |
-| ✅ mpowers.net | No | 0.4.6000 |
+| ✅ mosel00.net | No | 0.4.7001 |
+| ✅ moth.bz | No | 0.4.7001 |
+| ✅ motherofgoddesses.win | Yes | 0.4.7001 |
+| ✅ mpi-bluesky-pds.mpi-sws.org | No | 0.4.7001 |
+| ✅ mpowers.net | No | 0.4.7001 |
 | ✅ mraow.party | No | 0.4.5034 |
 | ✅ mraz.org | No | 0.4.5009 |
 | ✅ mtb.wtf | No | 0.4.6000 |
 | ✅ muave.me | No | N/A |
 | ✅ murrax.dev | No | 0.4.5009 |
-| ✅ muscled.xyz | No | 0.4.6000 |
+| ✅ muscled.xyz | No | 0.4.7001 |
 | ✅ mybluesky.link | No | 0.4.5009 |
 | ❌ mycelial.network | No | ??? |
-| ✅ mycelial.social | No | 0.4.6000 |
+| ✅ mycelial.social | No | 0.4.7001 |
 | ✅ mychat.pics | Yes | 0.4.5037 |
-| ✅ mypds.cc | No | 0.4.6000 |
-| ✅ mypds.lol | No | 0.4.6000 |
+| ✅ mypds.cc | No | 0.4.7001 |
+| ✅ mypds.lol | No | 0.4.7001 |
 | ✅ myrestone.land | No | 0.4.5037 |
-| ✅ mystacloud.social | No | 0.4.6000 |
+| ✅ mystacloud.social | No | 0.4.7001 |
 | ✅ mythision.com | No | 0.4.67 |
 | ✅ n3rdsky.com | No | 0.4.193 |
 | ✅ nahida.blue | No | 0.5.10-lpnet |
 | ✅ nak.haniwar.com | No | concrnt-atproto-bridge v0.0.5-dev.4+g50e7c67 |
 | ✅ napa-node-01.watershed-agent.dev | Yes | 0.4.5037 |
-| ✅ narka.xyz | No | 0.4.6000 |
-| ✅ natpds.natalie.ee | No | 0.4.6000 |
+| ✅ narka.xyz | No | 0.4.7001 |
+| ✅ natpds.natalie.ee | No | 0.4.7001 |
 | ✅ nattermere.com | No | ??? |
-| ✅ nblaker.com | No | 0.4.6000 |
-| ✅ ndako.at | No | 0.4.6000 |
-| ✅ nebu.land | No | 0.4.6000 |
+| ✅ nblaker.com | No | 0.4.7001 |
+| ✅ ndako.at | No | 0.4.7001 |
+| ✅ nebu.land | No | 0.4.7001 |
 | ✅ neilsoult.com | No | 0.4.5069 |
-| ✅ nest.ansxor.ca | No | 0.4.6000 |
+| ✅ nest.ansxor.ca | No | 0.4.7001 |
 | ✅ nest.axtch.eu | No | 0.4.6000 |
-| ✅ netdeaf.com | No | 0.4.6000 |
+| ✅ netdeaf.com | No | 0.4.7001 |
 | ✅ netrose.de | No | 0.4.5051 |
 | ✅ network.hukoubook.com | No | 0.4.5037 |
-| ✅ newdisabledsouth.community | No | 1.14.10 |
+| ✅ newdisabledsouth.community | No | 1.16.0 |
 | ✅ nexuspds.org | No | 0.4.6000 |
-| ✅ nickgnome.com | No | 0.4.6000 |
+| ✅ nickgnome.com | No | 0.4.7001 |
 | ✅ nihilist.cloud | No | 0.4.6000 |
 | ✅ niximac.co | No | 0.4.5034 |
 | ❌ noahguillory.net | No | 0.4.6000 |
-| ✅ nobs.pleasehurt.us | No | 0.4.6000 |
+| ✅ nobs.pleasehurt.us | No | 0.4.7001 |
 | ❌ nondeferrable-gwendolyn-fashionably.ngrok-free.dev | No | ??? |
-| ✅ noodledraggy.party | No | 0.4.6000 |
-| ✅ noodles.name | No | 0.4.6000 |
+| ✅ noodledraggy.party | No | 0.4.7001 |
+| ✅ noodles.name | No | 0.4.7001 |
 | ✅ nooker.social | No | 0.4.5009 |
-| ✅ nortelnet.works | No | 0.4.6000 |
+| ✅ nortelnet.works | No | 0.4.7001 |
 | ✅ northsky.social | No | N/A |
 | ✅ nosey.social | No | 0.4.6000 |
 | ✅ nospoon.red | No | 0.4.7001 |
 | ✅ noted.at | No | N/A |
 | ❌ notsobad.dev | No | ??? |
-| ✅ npmx.social | Yes | 0.4.6000 |
-| ✅ nsky.it | No | 0.4.6000 |
+| ✅ npmx.social | Yes | 0.4.7001 |
+| ✅ nsky.it | No | 0.4.7001 |
 | ✅ nstar.social | No | 0.4.7001 |
-| ✅ nvll.xyz | No | 0.4.6000 |
-| ✅ nw.social | No | 0.4.6000 |
-| ✅ oablglas.meynier.bzh | No | 0.4.6000 |
-| ✅ ob-sky.net | No | 0.4.6000 |
+| ✅ nvll.xyz | No | 0.4.7001 |
+| ✅ nw.social | No | 0.4.7001 |
+| ✅ oablglas.meynier.bzh | No | 0.4.7001 |
+| ✅ ob-sky.net | No | 0.4.7001 |
 | ✅ obecnymatematik.cz | No | 0.4.7001 |
-| ✅ oblique.jojjjajjr.net | No | 0.4.6000 |
-| ✅ observable.art | No | 0.4.219 |
+| ✅ oblique.jojjjajjr.net | No | 0.4.7001 |
+| ❌ observable.art | No | 0.4.219 |
 | ✅ obsolete.social | No | 0.4.6000 |
 | ✅ octopus.rotimsarth.com | No | 0.4.7001 |
 | ✅ oddtech.now | No | 0.4.208 |
 | ✅ odyniec.org | No | 0.4.5046 |
 | ✅ offprint.social | No | 0.4.6000 |
 | ✅ offsky.de | No | 0.4.219 |
-| ✅ oge.social | No | 0.4.6000 |
+| ✅ oge.social | No | 0.4.7001 |
 | ✅ okgodoit.com | No | 0.4.5051 |
 | ❌ old-pds.swansons.at | No | 0.4.6000 |
 | ❌ oldpds-production.up.railway.app | No | ??? |
 | ✅ oleander.one | No | 0.4.5034 |
 | ✅ omnsft.eu | No | tranquil 0.10.0 |
-| ✅ omoch.ing | No | 0.4.6000 |
-| ✅ on.gwynnie.gay | No | 0.4.6000 |
-| ✅ onsocial.uk | No | 0.4.6000 |
-| ✅ opencommons.dev | No | 0.4.6000 |
+| ✅ omoch.ing | No | 0.4.7001 |
+| ✅ on.gwynnie.gay | No | 0.4.7001 |
+| ✅ onsocial.uk | No | 0.4.7001 |
+| ✅ opencommons.dev | No | 0.4.7001 |
 | ✅ openlore.jeffbailey.us | No | 0.4.5034 |
 | ✅ opensocial.fyi | No | ??? |
 | ✅ opnshelf.social | No | tranquil 0.9.1 |
-| ❌ opposed-park-lay-stake.trycloudflare.com | No | ??? |
 | ✅ orangepi-zero-3w.rocksky.social | Yes | clojure-pds v0.1.0-dev |
 | ✅ orerar.nu | No | iamesh-pds 1.0 |
 | ✅ org.bomb.sh | No | 0.14.0 |
 | ✅ org.tngl.sh | No | tranquil 0.7.1 |
 | ✅ oromit.de | No | 0.4.193 |
-| ✅ osney.vc | No | 0.4.6000 |
-| ✅ otasora.blue | No | 0.4.6000 |
+| ✅ osney.vc | No | 0.4.7001 |
+| ✅ otasora.blue | No | 0.4.7001 |
+| ✅ otium.id | No | 0.4.7001 |
 | ✅ ouracorn.house | No | 1.14.8 |
-| ✅ ourbubble.net | No | 0.4.6000 |
+| ✅ ourbubble.net | No | 0.4.7001 |
 | ❌ ourmind.space | No | ??? |
 | ✅ outof.coffee | No | 0.4.5049 |
-| ✅ ownsky.org | No | 0.4.6000 |
-| ✅ oxose.org | No | 0.4.6000 |
+| ✅ ownsky.org | No | 0.4.7001 |
+| ✅ oxose.org | No | 0.4.7001 |
 | ✅ oyster.pds.eny.network | No | 0.4.208 |
-| ✅ oysterarchery.com | No | 0.4.6000 |
+| ✅ oysterarchery.com | No | 0.4.7001 |
 | ✅ p.0rs.org | No | 0.4.5051 |
-| ✅ p.kojira.io | No | 0.4.6000 |
-| ✅ p.sive.rs | No | 0.4.6000 |
+| ✅ p.kojira.io | No | 0.4.7001 |
+| ✅ p.sive.rs | No | 0.4.7001 |
 | ✅ packet.science | No | 0.4.5034 |
 | ✅ padstone.zena-lang.dev | No | 0.0.1 |
 | ✅ pantonius.dev | No | 0.4.188 |
@@ -2472,27 +2408,20 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ patchshifter.com | No | 0.4.5051 |
 | ✅ pauljr.rocks | No | 0.4.193 |
 | ✅ pavluk.org | No | N/A |
-| ✅ pawgslayers.club | No | 0.4.6000 |
-| ✅ paws.nya.pub | No | 0.4.5027 |
-| ✅ pbs.boringosint.fr | No | 0.4.6000 |
+| ✅ pawgslayers.club | No | 0.4.7001 |
+| ❌ paws.nya.pub | No | 0.4.5027 |
+| ✅ pbs.boringosint.fr | No | 0.4.7001 |
 | ✅ pdn-staging.host.newnal.id | No | 0.9.5032 |
 | ✅ pdn1.host.newnal.id | Yes | 0.9.5032 |
 | ✅ pdpds.dholms.at | No | 0.4.5062 |
-| ✅ pds-130-110-238-163.nip.io | Yes | 0.4.6000 |
-| ❌ pds-a7h364ik.funlist.space | No | ??? |
-| ❌ pds-abmkyh5l.bluetide.space | No | ??? |
-| ❌ pds-ajoctujs.bluetide.space | No | ??? |
-| ✅ pds-alpha.skycave.space | No | 0.4.6000 |
-| ❌ pds-aokt2ett.funlist.space | No | ??? |
+| ✅ pds-130-110-238-163.nip.io | Yes | 0.4.7001 |
+| ✅ pds-alpha.skycave.space | No | 0.4.7001 |
 | ✅ pds-at.doesnotexist.club | No | 0.4.5034 |
 | ✅ pds-atp.baconbytes.net | No | 0.4.5034 |
-| ✅ pds-atproto.matias49.eu | No | 0.4.6000 |
+| ✅ pds-atproto.matias49.eu | No | 0.4.7001 |
 | ✅ pds-b.214510.xyz | No | 0.4.5051 |
-| ❌ pds-bfasagut.bluetide.space | No | ??? |
-| ❌ pds-biu7rxt7.funlist.space | No | ??? |
-| ✅ pds-bluesky.asml.berkmancenter.org | No | 0.4.6000 |
+| ✅ pds-bluesky.asml.berkmancenter.org | No | 0.4.7001 |
 | ✅ pds-c.214510.xyz | No | 0.4.5051 |
-| ❌ pds-cirrus-trial.brightblur.app | No | ??? |
 | ✅ pds-dev.heart-land.io | No | 0.4.6000 |
 | ✅ pds-dev.kartar.ai | No | 0.4.6000 |
 | ✅ pds-dev.lenooby09.tech | No | PDS1.1-ACCT.36-ID.18-INV.2-ADM.10-MOD.1-REPO.17-BLOB.7-OPS.28-SYN |
@@ -2501,68 +2430,49 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds-dev.woori.town | No | 0.4.7001 |
 | ✅ pds-dev.wsocial.dev | No | 0.5.21 |
 | ✅ pds-e4067ea1f0004321852f0c67a179c0ed.subcult.tv | No | 0.4.5036 |
-| ❌ pds-ejtmgnj6.funlist.space | No | ??? |
-| ❌ pds-enjkssgu.funlist.space | No | ??? |
-| ❌ pds-etar5plr.funlist.space | No | ??? |
 | ✅ pds-eu-west4.test.certified.app | No | 0.4.176 |
-| ❌ pds-flxztzex.bluetide.space | No | ??? |
-| ❌ pds-fusnu5pn.funlist.space | No | ??? |
-| ❌ pds-g7hqk2yz.funlist.space | No | ??? |
 | ✅ pds-gl3tv4i4.bluetide.space | No | ??? |
-| ❌ pds-glchhmdb.funlist.space | No | ??? |
-| ❌ pds-gqy75ycp.funlist.space | No | ??? |
 | ✅ pds-hoocc44cco0g0c840sw04o84.app.hel.shrug.host | No | 0.4.182 |
-| ❌ pds-jao7x4ri.funlist.space | No | ??? |
 | ❌ pds-lab-qy6liak4.jeremie.com | No | ??? |
-| ✅ pds-languid.quasigod.xyz | No | 0.4.6000 |
-| ❌ pds-mazbs4pu.funlist.space | No | ??? |
+| ✅ pds-languid.quasigod.xyz | No | 0.4.7001 |
 | ✅ pds-message-demo-2.nate-8fe.workers.dev | Yes | 0.1.0 |
 | ✅ pds-message-demo.nate-8fe.workers.dev | Yes | 0.1.0 |
 | ❌ pds-move-qy6liak4.jeremie.com | No | ??? |
 | ✅ pds-mtgorvgw.bluetide.space | No | ??? |
-| ❌ pds-mti2xemj.funlist.space | No | ??? |
-| ❌ pds-n7krjo4y.funlist.space | No | ??? |
-| ✅ pds-nb.whey.party | No | 0.4.6000 |
+| ✅ pds-nb.whey.party | No | 0.4.7001 |
 | ✅ pds-nc5yi76r.bluetide.space | No | ??? |
-| ✅ pds-nd.whey.party | No | 0.4.6000 |
-| ❌ pds-one.modelo.social | Yes | 0.7.0 |
+| ✅ pds-nd.whey.party | No | 0.4.7001 |
+| ✅ pds-one.modelo.social | Yes | 0.7.0 |
 | ❌ pds-production-153f8788.up.railway.app | No | 0.4.6000 |
 | ✅ pds-production-e399.up.railway.app | No | 0.5.7 |
-| ❌ pds-rjrwll6d.funlist.space | No | ??? |
 | ✅ pds-ru.weat.media | No | 0.4.5051 |
 | ✅ pds-spaces-staging.flow.industries | No | 0.7.1 |
-| ✅ pds-spike.wayid.ai | No | 0.4.6000 |
+| ✅ pds-spike.wayid.ai | No | 0.4.7001 |
 | ✅ pds-stage.wsocial.dev | No | 0.6.1 |
 | ✅ pds-staging.k8s.witchcraft.systems | No | tranquil 0.10.0 |
 | ✅ pds-staging.supper.party | No | ??? |
-| ✅ pds-staging.usebillet.com | No | 0.4.6000 |
+| ✅ pds-staging.usebillet.com | No | 0.4.7001 |
 | ❌ pds-t3.example.com | No | ??? |
-| ❌ pds-t6nm37nw.funlist.space | No | ??? |
 | ✅ pds-test.arjunkrishna.dev | Yes | cirrus 0.19.0 |
-| ✅ pds-test.icocofun.net | No | 0.4.6000 |
+| ✅ pds-test.icocofun.net | No | 0.4.7001 |
 | ✅ pds-test.keithhacks.cyou | No | 0.4.169 |
 | ✅ pds-test.scenereport.app | No | 0.4.6000 |
-| ❌ pds-tqpowzov.funlist.space | No | ??? |
-| ❌ pds-tw4yxend.bluetide.space | No | ??? |
-| ❌ pds-ucvx7ekc.funlist.space | No | ??? |
 | ✅ pds-wscxgkgq.bluetide.space | No | ??? |
-| ❌ pds-xhpuqdwf.bluetide.space | No | ??? |
-| ❌ pds-yhp5mobf.funlist.space | No | ??? |
 | ✅ pds-ymam49fgj516sp8qvl63kv1e.lighthouse-d.stme-int.com | No | 0.4.182 |
 | ✅ pds-zvdcuhk2.bluetide.space | No | ??? |
-| ✅ pds.0x2142.systems | No | 0.4.6000 |
+| ✅ pds.0x2142.systems | No | 0.4.7001 |
 | ✅ pds.0xbf.ch | No | 0.4.5069 |
 | ✅ pds.1095.me | Yes | 0.4.219 |
 | ✅ pds.1270010.xyz | No | 0.4.7001 |
 | ✅ pds.13willow.com | No | 0.4.5026 |
 | ✅ pds.172-93-215-200.sslip.io | No | 0.5.52 |
 | ✅ pds.1gn15.com | No | 0.4.5034 |
-| ✅ pds.1kb.app | No | 0.4.6000 |
+| ✅ pds.1kb.app | No | 0.4.7001 |
 | ✅ pds.2000.nyc | No | tranquil 0.9.1 |
 | ✅ pds.360.cymru | No | 0.4.169 |
 | ✅ pds.3chome-biyori.bid | No | 0.4.5051 |
-| ✅ pds.3drx.top | No | 0.4.6000 |
-| ✅ pds.4096.one | No | 0.4.6000 |
+| ✅ pds.3drx.top | No | 0.4.7001 |
+| ✅ pds.4096.one | No | 0.4.7001 |
 | ✅ pds.40hz.org | No | cocoon dev-b85bbdab849c4e4c3d483c5a80e0009794ca5767 |
 | ✅ pds.520212.xyz | No | 0.4.6000 |
 | ✅ pds.5jiji.com | No | tranquil 0.10.0 |
@@ -2570,16 +2480,15 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.7rnx.net | No | N/A |
 | ✅ pds.7x6.net | No | 0.4.5051 |
 | ✅ pds.8vr.cc | No | 0.4.5069 |
-| ✅ pds.9021007.xyz | No | 0.4.6000 |
+| ✅ pds.9021007.xyz | No | 0.4.7001 |
 | ✅ pds.92-6-12-197.sslip.io | No | 0.4.6000 |
 | ✅ pds.a2.rip | No | 0.4.5037 |
 | ✅ pds.a2.social | No | 0.12.1 |
-| ❌ pds.a2.zone | No | v0.25.1 |
 | ❌ pds.aaron212.com | No | ??? |
 | ✅ pds.aaronf86.tech | No | 0.4.6000 |
-| ✅ pds.aaronsalmon.com | No | 0.4.6000 |
+| ✅ pds.aaronsalmon.com | No | 0.4.7001 |
 | ✅ pds.abbeylan.com | No | 0.4.193 |
-| ✅ pds.abcson.cc | No | 0.4.6000 |
+| ✅ pds.abcson.cc | No | 0.4.7001 |
 | ✅ pds.abhirath.net | Yes | cirrus 0.18.0 |
 | ✅ pds.acey.sh | No | tranquil 0.10.0 |
 | ✅ pds.achus.in | Yes | 0.4.182 |
@@ -2587,31 +2496,31 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.aclaniakea3141.top | No | 0.4.5051 |
 | ✅ pds.acreetionos.org | No | 0.4.5027 |
 | ❌ pds.adamsapple.org | No | 0.4.6000 |
-| ✅ pds.adamwolf.org | No | 0.4.6000 |
+| ✅ pds.adamwolf.org | No | 0.4.7001 |
 | ✅ pds.adichotomy.com | No | 0.4.172 |
-| ✅ pds.adikus.dev | No | 0.4.6000 |
+| ✅ pds.adikus.dev | No | 0.4.7001 |
 | ✅ pds.adorelink.com | No | 0.4.5051 |
-| ✅ pds.advanced-eschatonics.com | No | 0.4.6000 |
-| ✅ pds.adversarial.lol | No | 0.4.6000 |
+| ✅ pds.advanced-eschatonics.com | No | 0.4.7001 |
+| ✅ pds.adversarial.lol | No | 0.4.7001 |
 | ✅ pds.aeantipov.com | No | 0.4.5027 |
-| ✅ pds.afeedhshaji.in | No | 0.4.6000 |
+| ✅ pds.afeedhshaji.in | No | 0.4.7001 |
 | ✅ pds.afontaine.dev | No | 0.4.5037 |
 | ✅ pds.agave.technology | No | tranquil 0.7.1 |
 | ✅ pds.agentidentity.one | No | 0.4.5051 |
 | ✅ pds.agentmarts.com | No | 0.4.6000 |
 | ❌ pds.agh1973.ca | No | ??? |
 | ✅ pds.agproto.frociaggine.com | No | 0.4.6000 |
-| ✅ pds.agus.dev | No | 0.4.6000 |
-| ✅ pds.ah-web.org | No | 0.4.6000 |
+| ✅ pds.agus.dev | No | 0.4.7001 |
+| ✅ pds.ah-web.org | No | 0.4.7001 |
 | ❌ pds.aicensus.co | Yes | 0.4.5051 |
 | ✅ pds.aidanlavis.dev | Yes | cirrus 0.20.2 |
 | ✅ pds.aiepco.com | Yes | 0.4.5027 |
 | ✅ pds.ailecareer.com | No | 0.5.34 |
-| ✅ pds.aioukoku.net | No | 0.4.6000 |
+| ✅ pds.aioukoku.net | No | 0.4.7001 |
 | ✅ pds.aitorres.com | No | 0.4.6000 |
 | ✅ pds.ajbird.net | No | tranquil 0.10.0 |
-| ✅ pds.ajcool.space | No | 0.4.6000 |
-| ✅ pds.akcelerator.events | No | 0.4.6000 |
+| ✅ pds.ajcool.space | No | 0.4.7001 |
+| ✅ pds.akcelerator.events | No | 0.4.7001 |
 | ✅ pds.akebono-kotoba.bid | No | 0.4.5051 |
 | ✅ pds.akizuki.best | No | 0.4.6000 |
 | ✅ pds.akky.gay | No | tranquil 0.10.0 |
@@ -2621,16 +2530,16 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.alexvds.com | No | tranquil 0.7.1 |
 | ✅ pds.alghul.com | No | 0.4.5009 |
 | ✅ pds.alice.tf | No | 0.4.6000 |
-| ✅ pds.alivetech.org | No | 0.4.6000 |
-| ✅ pds.alizardguy.com | No | 0.4.6000 |
-| ✅ pds.allishare.com | No | 0.4.6000 |
+| ✅ pds.alivetech.org | No | 0.4.7001 |
+| ✅ pds.alizardguy.com | No | 0.4.7001 |
+| ✅ pds.allishare.com | No | 0.4.7001 |
 | ✅ pds.allthingsembedded.online | No | 0.4.6000 |
 | ✅ pds.allura.moe | No | cocoon v0.9.0-4-g4bd740d |
 | ✅ pds.althaea.zone | No | 0.4.5051 |
 | ✅ pds.alxre.net | No | 0.4.5049 |
 | ✅ pds.alyxia.dev | No | 0.4.74 |
 | ✅ pds.amethyst.house | No | 0.1.0 |
-| ✅ pds.amosmos.es | No | 0.4.6000 |
+| ✅ pds.amosmos.es | No | 0.4.7001 |
 | ✅ pds.amy.sh | No | 0.4.5037 |
 | ✅ pds.andrewstiefel.net | No | 0.4.182 |
 | ✅ pds.aneris.org | No | 0.5.32 |
@@ -2639,25 +2548,25 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.angussoftware.dev | No | 0.4.5009 |
 | ✅ pds.anish.land | No | tranquil 0.10.0 |
 | ✅ pds.ankarhem.dev | No | 0.4.5051 |
-| ✅ pds.ankeshbharti.com | No | 0.4.6000 |
+| ✅ pds.ankeshbharti.com | No | 0.4.7001 |
 | ✅ pds.ansbl.social | No | 0.4.6000 |
 | ✅ pds.anthers.social | No | 0.4.6000 |
 | ✅ pds.anthonyloria.dev | Yes | cirrus 0.13.0 |
 | ✅ pds.antitech.app | No | 0.4.6000 |
 | ✅ pds.anturated.dev | No | 0.4.5051 |
-| ✅ pds.anymanystreams.cc | No | 0.4.6000 |
+| ✅ pds.anymanystreams.cc | No | 0.4.7001 |
 | ✅ pds.aosa.ca | No | 0.4.6000 |
 | ✅ pds.aozorado.bid | No | 0.4.5051 |
 | ✅ pds.ap2.io | No | 0.4.6000 |
 | ✅ pds.apcn.nz | No | 0.4.5034 |
 | ✅ pds.applicate.info | No | 0.4.6000 |
 | ✅ pds.apps.atmoresphere.eu | No | 0.4.6000 |
-| ✅ pds.aquaapp.online | Yes | 0.4.6000 |
-| ✅ pds.areafiftyone.dev | No | 0.4.6000 |
+| ✅ pds.aquaapp.online | Yes | 0.4.7001 |
+| ✅ pds.areafiftyone.dev | No | 0.4.7001 |
 | ✅ pds.areolagrundle.xyz | No | 0.4.5009 |
 | ✅ pds.argand.org | No | 0.4.7001 |
 | ✅ pds.arkensys.dedyn.io | No | cocoon v0.16.0 |
-| ❌ pds.arknet.media | No | 0.4.5009 |
+| ✅ pds.arknet.media | No | 0.4.5009 |
 | ✅ pds.artifish.ca | No | 0.4.6000 |
 | ✅ pds.ashhhleyyy.dev | No | 0.4.5051 |
 | ❌ pds.asocials.tech | No | 0.4.5065 |
@@ -2666,36 +2575,36 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.astra.lgbt | No | 0.4.6000 |
 | ❌ pds.astromahri.space | No | 0.4.6000 |
 | ✅ pds.at-group.chat | No | 0.4.5034 |
-| ✅ pds.at.arthomnix.dev | No | 0.4.6000 |
+| ✅ pds.at.arthomnix.dev | No | 0.4.7001 |
 | ✅ pds.at.eltele.no | No | tranquil 0.9.1 |
-| ✅ pds.at.gotink.be | No | 0.4.5069 |
+| ✅ pds.at.gotink.be | No | 0.4.7001 |
 | ✅ pds.at.jojojux.de | No | 0.4.6000 |
-| ✅ pds.at.logik.al | No | 0.4.6000 |
-| ✅ pds.at.tt4.net | No | 0.4.6000 |
+| ✅ pds.at.logik.al | No | 0.4.7001 |
+| ✅ pds.at.tt4.net | No | 0.4.7001 |
 | ✅ pds.at.vpzom.click | No | 0.4.138 |
 | ✅ pds.atbb.space | No | 0.4.5051 |
-| ✅ pds.atchan.net | No | 0.4.6000 |
+| ✅ pds.atchan.net | No | 0.4.7001 |
 | ✅ pds.atctwo.net | No | 0.4.219 |
 | ✅ pds.atforge.org | No | N/A |
 | ❌ pds.atmoresphere.eu | No | 0.4.6000 |
-| ✅ pds.atmosphere.money | No | 0.4.6000 |
+| ✅ pds.atmosphere.money | No | 0.4.7001 |
 | ✅ pds.atmotorcity.social | No | 0.4.5051 |
 | ❌ pds.atomicitytech.com | No | ??? |
-| ✅ pds.atpota.to | No | 0.4.6000 |
+| ✅ pds.atpota.to | No | 0.4.7001 |
 | ✅ pds.atproto.conrad.cafe | No | tranquil 0.6.6 |
-| ✅ pds.atproto.dk | No | 0.4.6000 |
+| ✅ pds.atproto.dk | No | 0.4.7001 |
 | ✅ pds.atproto.fox1e.dev | No | tranquil 0.7.1 |
-| ✅ pds.atproto.fr | No | tranquil 0.9.1 |
+| ✅ pds.atproto.fr | No | tranquil 0.10.0 |
 | ✅ pds.atproto.hugeblank.dev | No | N/A |
-| ✅ pds.atproto.ooo | No | 0.4.6000 |
-| ✅ pds.attilagyorffy.net | No | 0.4.5069 |
+| ✅ pds.atproto.ooo | No | 0.4.7001 |
+| ✅ pds.attilagyorffy.net | No | 0.4.7001 |
 | ✅ pds.augustabt.com | No | 0.4.7001 |
 | ✅ pds.aura-creators.fr | No | 0.4.5034 |
 | ❌ pds.auridh.me | No | ??? |
 | ✅ pds.austinmudd.com | No | 0.6.4 |
 | ✅ pds.australian-pharmacognosy.org | No | 0.4.5034 |
-| ✅ pds.authority-one.com | No | 0.4.6000 |
-| ✅ pds.autopoet.uk | No | 0.4.6000 |
+| ✅ pds.authority-one.com | No | 0.4.7001 |
+| ✅ pds.autopoet.uk | No | 0.4.7001 |
 | ✅ pds.autumn.industries | No | 0.4.5069 |
 | ✅ pds.averyrive.rs | No | 0.4.7001 |
 | ✅ pds.awildfaerie.com | No | tranquil 0.10.0 |
@@ -2706,51 +2615,50 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.axxa.dev | No | 0.4.6000 |
 | ✅ pds.ayai.dev | No | 0.4.5046 |
 | ✅ pds.ayourt.ch | No | 0.4.5051 |
-| ✅ pds.azuero.me | No | 0.4.6000 |
+| ✅ pds.azuero.me | No | 0.4.7001 |
 | ❌ pds.b4t.to | No | 0.4.188 |
 | ✅ pds.babariviere.com | No | tranquil 0.10.0 |
 | ✅ pds.babu.dev | No | N/A |
 | ✅ pds.babyharlan.com | No | 0.4.7001 |
-| ✅ pds.bacon.lol | No | 0.4.6000 |
+| ✅ pds.bacon.lol | No | 0.4.7001 |
 | ✅ pds.badcerts.club | No | 0.4.5059 |
-| ✅ pds.badpenny.mn | No | 0.4.6000 |
+| ✅ pds.badpenny.mn | No | 0.4.7001 |
 | ✅ pds.baker-smith.au | No | 0.4.193 |
 | ✅ pds.bapu.app | No | 0.4.6000 |
-| ✅ pds.barbequeer.net | No | 0.4.6000 |
+| ✅ pds.barbequeer.net | No | 0.4.7001 |
 | ✅ pds.barelymaking.it | No | 0.4.5027 |
 | ✅ pds.barkshark.xyz | No | 0.4.5051 |
-| ❌ pds.bas.sh | No | 0.4.6000 |
+| ✅ pds.bas.sh | No | 0.4.6000 |
 | ✅ pds.based.enterprises | No | tranquil 0.10.0 |
 | ✅ pds.bausor.dev | No | 0.5.57 |
 | ✅ pds.beacon-staging.gitcoin.co | Yes | 0.5.38 |
-| ❌ pds.beacon.gitcoin.co | No | ??? |
 | ✅ pds.bear.fyi | No | 0.4.208 |
-| ✅ pds.beardednudist.com | No | 0.4.6000 |
+| ✅ pds.beardednudist.com | No | 0.4.7001 |
 | ✅ pds.bearlthr.com | No | 0.4.204 |
 | ❌ pds.beau.house | No | ??? |
 | ✅ pds.beckitrue.com | No | 0.4.5009 |
 | ✅ pds.beee.gay | No | 0.4.5034 |
-| ✅ pds.beerdev.co.uk | No | 0.4.6000 |
+| ✅ pds.beerdev.co.uk | No | 0.4.7001 |
 | ✅ pds.behri.org | No | tranquil 0.9.1 |
-| ✅ pds.ben.town | No | 0.4.6000 |
+| ✅ pds.ben.town | No | 0.4.7001 |
 | ✅ pds.benmask.com | No | 0.4.5051 |
 | ✅ pds.beoriginal.social | No | 0.4.5069 |
-| ✅ pds.bernd.network | No | 0.7.1 |
+| ✅ pds.bernd.network | No | 0.7.2 |
 | ✅ pds.bewearlover94.ca | No | 0.4.5051 |
-| ✅ pds.beyouraego.com | No | 0.4.6000 |
+| ✅ pds.beyouraego.com | No | 0.4.7001 |
 | ✅ pds.bigdadbear.com | No | 0.4.6000 |
 | ✅ pds.bigporn.top | No | cocoon v0.15-0-gec9eb18 |
-| ✅ pds.billy.wales | No | 0.4.6000 |
+| ✅ pds.billy.wales | No | 0.4.7001 |
 | ❌ pds.biscuits.at | No | tranquil 0.9.1 |
 | ✅ pds.bitfolio.biz | No | 0.4.158 |
 | ✅ pds.bius.moe | No | 0.4.5069 |
 | ✅ pds.blair.gg | No | 0.4.6000 |
 | ✅ pds.blam.pw | No | 0.4.6000 |
-| ✅ pds.blowdart.blue | No | 0.4.6000 |
+| ✅ pds.blowdart.blue | No | 0.4.7001 |
 | ✅ pds.blueish.me | No | tranquil 0.10.0 |
 | ✅ pds.bluesea.social | No | 0.6.0 |
-| ✅ pds.bluesky.addo.art | No | 0.4.6000 |
-| ✅ pds.bluesky.andreas-klingler.de | No | 0.4.6000 |
+| ✅ pds.bluesky.addo.art | No | 0.4.7001 |
+| ✅ pds.bluesky.andreas-klingler.de | No | 0.4.7001 |
 | ✅ pds.bluesky.docker.house | No | 0.6.1 |
 | ✅ pds.bluesky.saltyfox.one | No | 0.6.1 |
 | ✅ pds.bluesky.sindt.org | No | 0.4.74 |
@@ -2763,58 +2671,58 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.boop.fi | No | tranquil 0.9.0 |
 | ✅ pds.bootstrapd.org | No | 0.4.5034 |
 | ✅ pds.bossley.com | No | 0.4.5051 |
-| ✅ pds.bowverse.fr | No | 0.4.6000 |
+| ✅ pds.bowverse.fr | No | 0.4.7001 |
 | ✅ pds.boyslop.dev | No | 0.4.5051 |
 | ✅ pds.bradpeebler.com | No | 0.4.5051 |
-| ✅ pds.braxuss.eu | No | 0.4.6000 |
+| ✅ pds.braxuss.eu | No | 0.4.7001 |
 | ✅ pds.breach.blue | No | 0.4.6000 |
-| ✅ pds.bretton.dev | No | 0.4.6000 |
+| ✅ pds.bretton.dev | No | 0.4.7001 |
 | ✅ pds.brianflynn.lol | No | tranquil 0.10.0 |
-| ✅ pds.bridgebeats.link | No | 0.4.6000 |
+| ✅ pds.bridgebeats.link | No | 0.4.7001 |
 | ✅ pds.bringyourown.computer | No | 0.4.6000 |
 | ✅ pds.broid.app | No | 0.4.6000 |
 | ✅ pds.bromance.land | No | 0.4.5009 |
-| ✅ pds.bruno.zip | No | 0.4.6000 |
+| ✅ pds.bruno.zip | No | 0.4.7001 |
 | ✅ pds.brunob.lv | No | 0.4.5069 |
 | ✅ pds.brunoj.com | No | 0.4.5051 |
 | ✅ pds.brycenaddison.com | No | 0.4.74 |
-| ✅ pds.bscharm.com | No | 0.4.6000 |
+| ✅ pds.bscharm.com | No | 0.4.7001 |
 | ✅ pds.bsky.browserid.me | No | 0.4.6000 |
 | ✅ pds.bsky.ln4.net | No | 0.4.6000 |
-| ✅ pds.bsky.sats4.life | No | 0.4.6000 |
+| ✅ pds.bsky.sats4.life | No | 0.4.7001 |
 | ✅ pds.bsky.transgirl.fr | No | 0.4.5027 |
 | ✅ pds.bsky.yinzcloud.net | Yes | 0.4.5051 |
 | ✅ pds.bspoke.social | No | 0.4.6000 |
 | ✅ pds.buffadoo.nl | No | 0.4.219 |
 | ✅ pds.builtbybrendan.com | No | 0.4.5069 |
-| ✅ pds.bullfrogit.net | No | 0.4.6000 |
-| ✅ pds.bungles.net | No | 0.4.6000 |
+| ✅ pds.bullfrogit.net | No | 0.4.7001 |
+| ✅ pds.bungles.net | No | 0.4.7001 |
 | ✅ pds.burger.systems | No | 0.4.5037 |
 | ✅ pds.burgerware.co.uk | No | tranquil 0.9.1 |
 | ✅ pds.butwho.org | No | 0.4.5069 |
-| ✅ pds.byecorps.com | No | 0.4.6000 |
-| ✅ pds.c-stellar.net | No | 0.4.6000 |
+| ✅ pds.byecorps.com | No | 0.4.7001 |
+| ✅ pds.c-stellar.net | No | 0.4.7001 |
 | ✅ pds.c2homelab.com | No | 0.4.107 |
-| ✅ pds.cacheblasters.com | No | 0.4.6000 |
-| ✅ pds.cannadb.net | No | 0.4.6000 |
-| ✅ pds.captainc.at | No | 0.4.6000 |
-| ✅ pds.capturevoices.com | No | 0.4.6000 |
-| ✅ pds.cara.city | No | 0.4.6000 |
+| ✅ pds.cacheblasters.com | No | 0.4.7001 |
+| ✅ pds.cannadb.net | No | 0.4.7001 |
+| ✅ pds.captainc.at | No | 0.4.7001 |
+| ✅ pds.capturevoices.com | No | 0.4.7001 |
+| ✅ pds.cara.city | No | 0.4.7001 |
 | ✅ pds.caramel.dog | No | tranquil 0.7.1 |
 | ✅ pds.caruanafamily.net | No | 0.4.193 |
-| ✅ pds.casaconejo.net | No | 0.4.6000 |
+| ✅ pds.casaconejo.net | No | 0.4.7001 |
 | ✅ pds.catbird.blue | No | 0.6.1 |
-| ✅ pds.cauda.cloud | No | 0.4.6000 |
+| ✅ pds.cauda.cloud | No | 0.4.7001 |
 | ✅ pds.cdbrdr.com | No | 0.4.5051 |
 | ✅ pds.celosia.zip | No | 0.4.7001 |
 | ✅ pds.cerapter.me | No | 0.4.5027 |
 | ✅ pds.cgp.eco | No | 0.4.5051 |
 | ✅ pds.ch.fo | No | tranquil 0.6.6 |
-| ✅ pds.ch0.dev | No | 0.4.6000 |
+| ✅ pds.ch0.dev | No | 0.4.7001 |
 | ❌ pds.chadtmiller.com | No | N/A |
-| ✅ pds.chagwood.dev | No | 0.4.6000 |
+| ✅ pds.chagwood.dev | No | 0.4.7001 |
 | ✅ pds.chameth.com | No | 0.4.5051 |
-| ✅ pds.chaoticweg.cc | No | 0.4.6000 |
+| ✅ pds.chaoticweg.cc | No | 0.4.7001 |
 | ✅ pds.charlws.com | No | 0.4.6000 |
 | ✅ pds.cherishly.date | No | 0.4.6000 |
 | ✅ pds.cherry.computer | No | 0.4.5027 |
@@ -2822,13 +2730,13 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.chiccou.net | No | 0.4.5034 |
 | ✅ pds.chickadeelookout.one | No | tranquil 0.10.0 |
 | ✅ pds.chir.rs | No | 0.4.5065 |
-| ✅ pds.chive.pub | No | 0.4.6000 |
-| ✅ pds.cholun.me | No | 0.4.6000 |
+| ✅ pds.chive.pub | No | 0.4.7001 |
+| ✅ pds.cholun.me | No | 0.4.7001 |
 | ✅ pds.choyai.dev | No | tranquil 0.7.1 |
 | ✅ pds.chrispaganon.com | No | 0.4.6000 |
 | ✅ pds.chrisparsons.dev | No | 0.4.5044 |
 | ✅ pds.christiansystems.org | No | 0.4.5051 |
-| ✅ pds.christophernixon.de | No | 0.4.6000 |
+| ✅ pds.christophernixon.de | No | 0.4.7001 |
 | ✅ pds.chubby.wang | No | 0.4.5034 |
 | ✅ pds.chunky.tech | No | 0.4.158 |
 | ✅ pds.chunkyguys.com | No | tranquil 0.7.0 |
@@ -2841,11 +2749,11 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.clxxiii.dev | No | tranquil 0.10.0 |
 | ✅ pds.cmacr.ae | No | tranquil 0.6.2 |
 | ✅ pds.cocoro-plan.com | No | 0.4.5051 |
-| ✅ pds.codeburke.social | No | 0.4.6000 |
+| ✅ pds.codeburke.social | No | 0.4.7001 |
 | ✅ pds.codelif.in | No | 0.4.5027 |
 | ✅ pds.codename47.co.uk | No | 0.4.6000 |
 | ✅ pds.codingattempts.com | No | 0.4.6000 |
-| ✅ pds.cold-albion.net | No | 0.4.6000 |
+| ✅ pds.cold-albion.net | No | 0.4.7001 |
 | ✅ pds.coldsteel.io | No | 0.4.5051 |
 | ✅ pds.coldwa.st | Yes | 0.6.6 |
 | ✅ pds.colingodsey.com | No | 0.4.6000 |
@@ -2871,19 +2779,19 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.cow.computer | No | tranquil 0.10.0 |
 | ✅ pds.cowrus.com | No | 0.4.5069 |
 | ❌ pds.cozysky.quest | No | ??? |
-| ✅ pds.cpek6.com | No | 0.4.6000 |
-| ✅ pds.cpricedomain.net | No | 0.4.6000 |
-| ✅ pds.crashkeys.dev | No | 0.4.5034 |
-| ✅ pds.crate.social | No | 1.3.0+f6c464ee71d407a7df0bc64e29587ba89ed44539 |
-| ✅ pds.crepererum.net | No | 0.4.6000 |
-| ✅ pds.crimson.ninja | No | tranquil 0.8.0 |
+| ✅ pds.cpek6.com | No | 0.4.7001 |
+| ✅ pds.cpricedomain.net | No | 0.4.7001 |
+| ✅ pds.crashkeys.dev | No | 0.4.5051 |
+| ✅ pds.crate.social | No | 1.3.0+94a665edf69bee35eaeefd28413bbb8fa5e6adc3 |
+| ✅ pds.crepererum.net | No | 0.4.7001 |
+| ✅ pds.crimson.ninja | No | tranquil 0.10.0 |
 | ✅ pds.cro.pics | No | 0.4.6000 |
-| ✅ pds.cryblue.net | No | 0.4.6000 |
-| ✅ pds.cryminals.com | No | 0.4.6000 |
+| ✅ pds.cryblue.net | No | 0.4.7001 |
+| ✅ pds.cryminals.com | No | 0.4.7001 |
 | ✅ pds.cssints.dev | No | ??? |
 | ✅ pds.cuddlepile.eu | No | tranquil 0.8.0 |
 | ✅ pds.cuducos.me | No | 0.4.6000 |
-| ✅ pds.cupcakehy.com | No | 0.4.6000 |
+| ✅ pds.cupcakehy.com | No | 0.4.7001 |
 | ✅ pds.cursive.info | No | 0.4.219 |
 | ❌ pds.custorium.eu | No | custorium v0.9.1-0.20261215211739-2224295b8ba2+dirty |
 | ✅ pds.cutie.zone | No | 0.4.5051 |
@@ -2894,11 +2802,11 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.dadavidtseng.com | Yes | 0.4.219 |
 | ✅ pds.dadoum.zone | No | 0.4.5051 |
 | ✅ pds.daft.games | No | 0.4.193 |
-| ✅ pds.dallasthe.dev | No | 0.4.6000 |
-| ❌ pds.dane.sh | No | 0.4.5069 |
+| ✅ pds.dallasthe.dev | No | 0.4.7001 |
+| ✅ pds.dane.sh | No | 0.4.5069 |
 | ✅ pds.daniellemaywood.uk | No | tranquil 0.10.0 |
-| ✅ pds.danni.id | No | 0.4.6000 |
-| ✅ pds.dantemarone.com | No | 0.4.6000 |
+| ✅ pds.danni.id | No | 0.4.7001 |
+| ✅ pds.dantemarone.com | No | 0.4.7001 |
 | ✅ pds.darn.fish | No | N/A |
 | ✅ pds.daroche.me | No | tranquil 0.10.0 |
 | ✅ pds.dataslut.pet | No | 0.4.5065 |
@@ -2914,7 +2822,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.deep-thought.earth | No | 0.4.6000 |
 | ✅ pds.deertopia.net | No | tranquil 0.10.0 |
 | ❌ pds.default.actor | No | 0.4.6000 |
-| ✅ pds.del32.org | No | 0.4.6000 |
+| ✅ pds.del32.org | No | 0.4.7001 |
 | ✅ pds.deloughry.co.uk | No | 0.4.5049 |
 | ✅ pds.delve.town | No | 0.6.0 |
 | ✅ pds.demeester.fr | No | 0.4.5051 |
@@ -2926,30 +2834,30 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.dev.site | No | 0.4.5027 |
 | ✅ pds.dev2.wsocial.dev | No | 0.5.21 |
 | ✅ pds.dev3.wsocial.dev | No | 0.6.1 |
-| ✅ pds.devarno.com | No | 0.4.6000 |
+| ✅ pds.devarno.com | No | 0.4.7001 |
 | ✅ pds.devcat.one | No | tranquil 0.10.0 |
 | ❌ pds.devins.page | No | ??? |
 | ✅ pds.devolve.gg | No | 0.4.6000 |
 | ❌ pds.devsky.app | No | 0.4.6000 |
 | ✅ pds.devtools.foo | No | 0.4.5009 |
 | ❌ pds.devvm21599.pnb0.fbinfra.net | No | ??? |
-| ✅ pds.dewdrop.dog | No | 0.4.6000 |
+| ✅ pds.dewdrop.dog | No | 0.4.7001 |
 | ✅ pds.dholms.xyz | No | 0.4.6000 |
 | ✅ pds.did.bot | No | 38ba015527bc |
 | ✅ pds.did.md | Yes | 0.5.34 |
-| ✅ pds.diligentdilettante.com | No | 0.4.6000 |
+| ✅ pds.diligentdilettante.com | No | 0.4.7001 |
 | ❌ pds.dimenzio.me | No | 0.4.6000 |
 | ✅ pds.dinakernel.com | Yes | 0.4.208 |
-| ✅ pds.discussional.social | No | 0.4.6000 |
-| ✅ pds.disruptnow.app | No | 0.4.6000 |
+| ✅ pds.discussional.social | No | 0.4.7001 |
+| ✅ pds.disruptnow.app | No | 0.4.7001 |
 | ✅ pds.divine.video | No | 1.14.6 |
 | ✅ pds.dizzywolf.house | No | 0.4.5051 |
 | ✅ pds.djara.dev | No | 0.4.208 |
 | ✅ pds.dkbhadeshiya.me | No | 0.4.7001 |
 | ✅ pds.dlun.ch | No | 0.4.6000 |
-| ✅ pds.dneaves.com | No | 0.4.6000 |
-| ✅ pds.dnsgo.eu | No | 0.4.6000 |
-| ✅ pds.doctorjeal.com | No | 0.4.6000 |
+| ✅ pds.dneaves.com | No | 0.4.7001 |
+| ✅ pds.dnsgo.eu | No | 0.4.7001 |
+| ✅ pds.doctorjeal.com | No | 0.4.7001 |
 | ❌ pds.doesnmlab.xyz | No | ??? |
 | ✅ pds.doesthings.online | No | 0.4.6000 |
 | ✅ pds.doggirl.love | No | tranquil 0.9.1 |
@@ -2958,7 +2866,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.doll.systems | No | tranquil 0.10.0 |
 | ✅ pds.dollware.net | No | N/A |
 | ✅ pds.dominikhofer.me | No | 0.4.6000 |
-| ✅ pds.downtime.zone | No | 0.4.6000 |
+| ✅ pds.downtime.zone | No | 0.4.7001 |
 | ✅ pds.dr0p.info | No | 0.4.219 |
 | ✅ pds.draboros.net | No | N/A |
 | ✅ pds.dragonfruit.dev | No | tranquil 0.9.1 |
@@ -2967,14 +2875,14 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.drawings-and-code.eu | No | 0.4.5051 |
 | ✅ pds.dream-code.app | No | 0.4.5051 |
 | ✅ pds.dreamteam.boo | No | tranquil 0.7.1 |
-| ✅ pds.dreary.dev | No | 0.4.6000 |
-| ✅ pds.drillreview.com | No | 0.4.6000 |
+| ✅ pds.dreary.dev | No | 0.4.7001 |
+| ✅ pds.drillreview.com | No | 0.4.7001 |
 | ✅ pds.dsx.sh | No | tranquil 0.9.1 |
 | ✅ pds.dtth.ch | No | tranquil 0.10.0 |
 | ✅ pds.dustinniles.com | No | 0.4.5069 |
 | ❌ pds.dwarflogic.net | No | 0.4.6000 |
 | ✅ pds.dylanmeeks.engineer | No | 0.4.5034 |
-| ✅ pds.e-lee.io | No | 0.4.6000 |
+| ✅ pds.e-lee.io | No | 0.4.7001 |
 | ✅ pds.e0n.sh | No | 0.4.5034 |
 | ✅ pds.easyselfhost.com | No | 0.4.138 |
 | ✅ pds.ebalsa.org | No | tranquil 0.10.0 |
@@ -2985,10 +2893,10 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.edouard.paris | No | 0.4.6000 |
 | ✅ pds.edriffles.us | Yes | 0.5.29 |
 | ✅ pds.edwardh.dev | No | tranquil 0.9.1 |
-| ✅ pds.ejmg.is | No | 0.4.6000 |
+| ✅ pds.ejmg.is | No | 0.4.7001 |
 | ✅ pds.eldridge.cam | No | 0.4.6000 |
-| ✅ pds.eleknet.dk | No | 0.4.67 |
-| ✅ pds.eliotbeer.co.uk | No | 0.4.6000 |
+| ❌ pds.eleknet.dk | No | 0.4.67 |
+| ✅ pds.eliotbeer.co.uk | No | 0.4.7001 |
 | ✅ pds.elladunbar.com | No | 0.4.6000 |
 | ✅ pds.ellie.town | No | 0.4.5034 |
 | ✅ pds.ellinet13.com | No | 0.4.5027 |
@@ -2996,26 +2904,26 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.elxx.net | No | 0.4.5049 |
 | ✅ pds.emi-zakki.bid | No | 0.4.5051 |
 | ✅ pds.emo.gay | No | tranquil 0.9.1 |
-| ✅ pds.enderman.boo | No | 0.4.6000 |
-| ✅ pds.endrun.io | No | 0.4.6000 |
+| ✅ pds.enderman.boo | No | 0.4.7001 |
+| ✅ pds.endrun.io | No | 0.4.7001 |
 | ✅ pds.eniworks.net | No | 0.4.204 |
 | ✅ pds.enticedwanderer.com | No | 0.4.5046 |
 | ✅ pds.erechorse.com | No | 0.4.5069 |
 | ✅ pds.erican.dev | No | 0.4.6000 |
 | ✅ pds.ericwaetke.de | No | tranquil 0.10.0 |
-| ✅ pds.eriskii.net | No | 0.4.6000 |
+| ✅ pds.eriskii.net | No | 0.4.7001 |
 | ✅ pds.escapeangle.com | No | 0.4.5051 |
-| ✅ pds.eski.dev | No | 0.4.6000 |
+| ✅ pds.eski.dev | No | 0.4.7001 |
 | ✅ pds.eu.sovrn.at | No | 1.3.0+sovrn.64d3863f |
 | ✅ pds.eukleia.ai | No | ??? |
 | ✅ pds.eva.ac | No | tranquil 0.7.1 |
 | ✅ pds.evanphx.dev | No | 0.4.5009 |
-| ✅ pds.evanston.social | No | 0.4.6000 |
+| ✅ pds.evanston.social | No | 0.4.7001 |
 | ✅ pds.everydayimshuflin.com | No | tranquil 0.9.1 |
 | ✅ pds.everynothing.net | No | 0.4.5009 |
-| ✅ pds.evilcyberhacker.net | No | 0.4.6000 |
+| ✅ pds.evilcyberhacker.net | No | 0.4.7001 |
 | ✅ pds.ewert.foo | No | 0.4.5009 |
-| ✅ pds.ext.iatfei.com | No | 0.4.6000 |
+| ✅ pds.ext.iatfei.com | No | 0.4.7001 |
 | ✅ pds.fabricacorp.com | No | 0.15.0+7b35df9876 |
 | ✅ pds.fabricio.gay | No | cocoon 0.13.0 |
 | ✅ pds.fadeover.org | No | tranquil 0.10.0 |
@@ -3027,64 +2935,64 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.fbxl.net | No | 0.4.5009 |
 | ✅ pds.federate.to | No | 0.4.5036 |
 | ✅ pds.fedi.my.id | No | N/A |
-| ✅ pds.feedclassic.com | No | 0.4.6000 |
+| ✅ pds.feedclassic.com | No | 0.4.7001 |
 | ✅ pds.feldbach.haus | No | tranquil 0.6.0 |
 | ✅ pds.femi.dev | No | 0.4.182 |
 | ✅ pds.feraldaemon.com | No | 0.4.6000 |
 | ✅ pds.ferox.cc | No | 0.4.5051 |
-| ❌ pds.ffi.lol | No | 0.4.219 |
-| ✅ pds.ffxxi.com | No | 0.4.6000 |
-| ✅ pds.fifo-f.eu | No | 0.4.6000 |
+| ✅ pds.ffi.lol | No | 0.4.219 |
+| ✅ pds.ffxxi.com | No | 0.4.7001 |
+| ✅ pds.fifo-f.eu | No | 0.4.7001 |
 | ❌ pds.filek.cz | No | ??? |
 | ✅ pds.fileorbit.cloud | Yes | tranquil 0.9.1 |
 | ✅ pds.fileshare.se | No | 0.4.5051 |
 | ✅ pds.filmograph.io | No | 0.4.5051 |
-| ✅ pds.finallycanuck.ca | No | 0.4.6000 |
+| ✅ pds.finallycanuck.ca | No | 0.4.7001 |
 | ✅ pds.fireproof.website | No | tranquil 0.10.0 |
-| ✅ pds.fischr.org | No | 0.4.5069 |
-| ✅ pds.fishingrocery.site | No | 0.4.6000 |
+| ✅ pds.fischr.org | No | 0.4.7001 |
+| ✅ pds.fishingrocery.site | No | 0.4.7001 |
 | ✅ pds.flamingos-cant.xyz | No | 0.4.5009 |
-| ✅ pds.flicknow.xyz | No | 0.4.6000 |
+| ✅ pds.flicknow.xyz | No | 0.4.7001 |
 | ✅ pds.flixa.stream | No | 0.4.5051 |
-| ✅ pds.floofware.net | No | 0.4.6000 |
+| ✅ pds.floofware.net | No | 0.4.7001 |
 | ✅ pds.flow.industries | No | 0.7.1 |
-| ✅ pds.flurry.sh | No | 0.4.6000 |
+| ✅ pds.flurry.sh | No | 0.4.7001 |
 | ✅ pds.focusedhunts.net | No | 0.4.193 |
-| ✅ pds.follk.net | No | 0.4.6000 |
+| ✅ pds.follk.net | No | 0.4.7001 |
 | ✅ pds.folw.social | No | 0.5.34 |
 | ❌ pds.forevenza.com | No | 0.4.5051 |
 | ✅ pds.fortiscustodia.co | No | 0.4.5051 |
-| ✅ pds.foto-log.com | No | 0.4.6000 |
+| ✅ pds.foto-log.com | No | 0.4.7001 |
 | ✅ pds.foxnet.systems | No | tranquil 0.10.0 |
 | ✅ pds.foxwitch.net | No | N/A |
 | ✅ pds.foyerr.app | No | tranquil 0.6.6 |
 | ✅ pds.fpl.dev | No | 0.4.5009 |
 | ❌ pds.fps.social | No | v0.17.4 |
 | ✅ pds.freddy.us | No | 0.4.5051 |
-| ✅ pds.freeborn.cloud | No | 0.4.6000 |
-| ✅ pds.freemind.chat | No | 0.4.6000 |
+| ✅ pds.freeborn.cloud | No | 0.4.7001 |
+| ✅ pds.freemind.chat | No | 0.4.7001 |
 | ✅ pds.freemix.fm | No | 0.4.6000 |
 | ✅ pds.freeroam.cc | No | 0.4.5027 |
 | ✅ pds.friendmeat.org | No | 0.4.5009 |
-| ✅ pds.frncs.eu | No | 0.4.6000 |
+| ✅ pds.frncs.eu | No | 0.4.7001 |
 | ✅ pds.fryuni.dev | Yes | cirrus 0.19.0-fork.3 |
 | ✅ pds.fuad.im | No | 0.4.219 |
 | ✅ pds.fudini.app | No | 0.4.5051 |
 | ✅ pds.furbism.com | No | 0.4.6001 |
 | ✅ pds.furtenbach.social | No | 0.4.6000 |
 | ✅ pds.futur.blue | No | pegasus 95bb2c2 |
-| ✅ pds.fy5zl.workers.dev | No | 0.4.6000 |
+| ✅ pds.fy5zl.workers.dev | No | 0.4.7001 |
 | ✅ pds.fzn.gg | No | 0.4.107 |
 | ✅ pds.gabbie.blue | No | tranquil 0.10.0 |
 | ✅ pds.gabsesh.online | No | 0.4.5065 |
-| ✅ pds.gael.social | No | 0.4.6000 |
-| ❌ pds.galifrey.dev | No | 0.4.6000 |
+| ✅ pds.gael.social | No | 0.4.7001 |
+| ✅ pds.galifrey.dev | No | 0.4.6000 |
 | ✅ pds.gamesgamesgamesgames.games | No | 0.4.5034 |
 | ✅ pds.gander.social | Yes | N/A |
 | ✅ pds.gandersocial.dev | Yes | 1.1.0 |
 | ✅ pds.ganz.gay | No | tranquil 0.10.0 |
-| ✅ pds.gautier.dev | No | 0.4.5069 |
-| ✅ pds.gaycatgirl.sex | No | 0.4.6000 |
+| ✅ pds.gautier.dev | No | 0.4.7001 |
+| ✅ pds.gaycatgirl.sex | No | 0.4.7001 |
 | ✅ pds.gaywolf.net | No | 0.4.5051 |
 | ✅ pds.gearhead.blue | No | 0.4.6000 |
 | ❌ pds.gelly.dev | No | 0.4.6000 |
@@ -3094,45 +3002,46 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.ggoulart.com | No | 0.4.6000 |
 | ✅ pds.gigaonion.com | No | 0.4.7001 |
 | ✅ pds.gigawatt.nl | No | 0.4.5051 |
-| ✅ pds.gigq.com | No | 0.4.6000 |
-| ✅ pds.girlfag.club | No | 0.4.6000 |
+| ✅ pds.gigq.com | No | 0.4.7001 |
+| ✅ pds.girlfag.club | No | 0.4.7001 |
 | ✅ pds.girlies.moe | No | tranquil 0.8.0 |
-| ✅ pds.gitlost.net | No | 0.4.6000 |
+| ✅ pds.gitlost.net | No | 0.4.7001 |
 | ✅ pds.gjessing.io | No | 0.4.6000 |
 | ✅ pds.glados.computer | No | cocoon 1667274 |
 | ✅ pds.glowers.club | No | matrix-appservice-atproto |
 | ❌ pds.gnm.dev | No | 0.4.6000 |
 | ✅ pds.goat.navy | No | N/A |
 | ✅ pds.goddess.systems | No | 0.4.208 |
-| ✅ pds.godless-america.com | No | 0.4.6000 |
+| ✅ pds.godless-america.com | No | 0.4.7001 |
 | ✅ pds.goldentooth.net | No | 0.4.208 |
 | ✅ pds.goldweaver.systems | No | tranquil 0.8.0 |
 | ✅ pds.goo.garden | No | tranquil 0.9.1 |
-| ✅ pds.googleballs.com | No | 0.4.6000 |
+| ❌ pds.googleballs.com | No | 0.4.6000 |
 | ✅ pds.gore.pet | No | 0.4.5069 |
-| ✅ pds.grabau.dev | No | 0.4.6000 |
+| ✅ pds.grabau.dev | No | 0.4.7001 |
 | ✅ pds.grantgunner.org | No | 0.4.219 |
 | ✅ pds.grapejam.de | No | 0.4.6000 |
 | ✅ pds.graphvision.studio | No | ??? |
 | ✅ pds.greengoods.app | No | 0.4.6000 |
-| ✅ pds.groundmist.xyz | No | 0.4.6000 |
+| ✅ pds.groundmist.xyz | No | 0.4.7001 |
 | ❌ pds.guibi.dev | No | ??? |
 | ✅ pds.guid.foo | No | 0.4.7001 |
-| ✅ pds.gwaves.tv | No | 0.4.6000 |
+| ✅ pds.gwaves.tv | No | 0.4.7001 |
 | ❌ pds.gympiepermaculture.com.au | Yes | 0.4.6000 |
 | ✅ pds.gza.jp | No | 0.4.193 |
-| ✅ pds.hadley.life | No | 0.4.6000 |
+| ✅ pds.hadley.life | No | 0.4.7001 |
 | ✅ pds.hadsie.com | No | 0.6.1 |
-| ❌ pds.haglund.dev | No | cocoon 505ae7e |
+| ✅ pds.haglund.dev | No | cocoon 2987091 |
 | ❌ pds.haha.computer | No | at-ground-up |
 | ✅ pds.hakase.life | No | 0.4.6000 |
 | ✅ pds.halvacoffee.fyi | No | tranquil 0.9.1 |
 | ✅ pds.hanabi-design.com | No | 0.4.5051 |
 | ✅ pds.happyproto.at | No | 1.5.1+bbb1cc0c85eaa805fc283274d5f2957d0b15b37c |
+| ✅ pds.hari.cafe | No | 0.4.6000 |
 | ✅ pds.harpoon-ipa.com | No | 0.4.6000 |
 | ✅ pds.hausherr.net | No | tranquil 0.9.1 |
 | ✅ pds.haven.software | No | matrix-appservice-atproto |
-| ✅ pds.haydoniv.com | No | 0.4.6000 |
+| ✅ pds.haydoniv.com | No | 0.4.7001 |
 | ✅ pds.hazeleaf.nya.je | No | N/A |
 | ✅ pds.hearth.blue | No | 0.4.5009 |
 | ✅ pds.heavenban.me | No | 0.4.5051 |
@@ -3140,30 +3049,30 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.heizle.net | No | 0.4.6000 |
 | ✅ pds.helegrod.dev | No | 0.4.5065 |
 | ✅ pds.henry.town | No | 0.4.6000 |
-| ✅ pds.hermes-x.social | No | 0.4.6000 |
-| ✅ pds.herve.bzh | No | 0.4.6000 |
-| ✅ pds.herve.tech | No | 0.4.6000 |
+| ✅ pds.hermes-x.social | No | 0.4.7001 |
+| ✅ pds.herve.bzh | No | 0.4.7001 |
+| ✅ pds.herve.tech | No | 0.4.7001 |
 | ❌ pds.hextheory.games | No | tranquil 0.9.1 |
 | ✅ pds.higashi5.bid | No | 0.4.5051 |
 | ✅ pds.highkite.net | No | 0.4.6000 |
 | ✅ pds.hippmann.ch | No | 0.4.5069 |
-| ✅ pds.hitorigoto.com | No | 0.4.6000 |
+| ✅ pds.hitorigoto.com | No | 0.4.7001 |
 | ✅ pds.hivemind-network.com | No | 0.6.4 |
 | ✅ pds.hivemindos.app | No | 0.4.6000 |
-| ✅ pds.hiwasa.fr | No | 0.4.6000 |
+| ✅ pds.hiwasa.fr | No | 0.4.7001 |
 | ✅ pds.hns.one | No | 0.4.5027 |
 | ✅ pds.hogwarts.dev | No | 0.4.6000 |
-| ✅ pds.hollingworth.nl | No | 0.4.6000 |
-| ✅ pds.holological.com | No | 0.4.6000 |
+| ✅ pds.hollingworth.nl | No | 0.4.7001 |
+| ✅ pds.holological.com | No | 0.4.7001 |
 | ❌ pds.holotype.com.sg | No | 0.4.5051 |
 | ✅ pds.home.nora.codes | No | 0.4.5034 |
 | ✅ pds.home.spyr.dev | No | 0.4.7001 |
-| ✅ pds.honks.social | No | 0.4.6000 |
+| ✅ pds.honks.social | No | 0.4.7001 |
 | ✅ pds.hoshi-to-umi.bid | No | 0.4.5051 |
 | ✅ pds.hotarubi.bid | No | 0.4.5051 |
 | ✅ pds.houseplants.cloud | No | tranquil 0.9.1 |
 | ✅ pds.howittsprent.uk | No | 0.4.6000 |
-| ✅ pds.huhta.sh | No | 0.4.6000 |
+| ✅ pds.huhta.sh | No | 0.4.7001 |
 | ✅ pds.hum.social | No | 0.4.6000 |
 | ✅ pds.hylift.org | No | 0.4.6000 |
 | ✅ pds.hypergolic.org | No | 0.4.208 |
@@ -3172,27 +3081,27 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.idun.org | No | 0.4.6000 |
 | ✅ pds.iftodo.ai | No | 0.4.6000 |
 | ✅ pds.igav.ink | No | tranquil 0.9.1 |
-| ✅ pds.igorpalija.com | No | 0.4.6000 |
+| ✅ pds.igorpalija.com | No | 0.4.7001 |
 | ✅ pds.iiridayn.info | No | 0.4.5001 |
 | ✅ pds.ilia.fi | No | 0.4.7001 |
-| ✅ pds.imobox.io | No | 0.4.6000 |
+| ✅ pds.imobox.io | No | 0.4.7001 |
 | ✅ pds.imowl.net | No | 0.4.5009 |
-| ✅ pds.implied.win | No | 0.4.6000 |
+| ✅ pds.implied.win | No | 0.4.7001 |
 | ✅ pds.imvs.me | No | 0.4.5009 |
 | ✅ pds.indexx.dev | No | 0.4.6000 |
-| ✅ pds.infernalerror.com | No | 0.4.6000 |
-| ✅ pds.information.superhighway.online | No | 0.4.6000 |
+| ✅ pds.infernalerror.com | No | 0.4.7001 |
+| ✅ pds.information.superhighway.online | No | 0.4.7001 |
 | ✅ pds.infratainment.zip | No | 0.4.5034 |
 | ✅ pds.innumerable-wounds.com | No | 0.4.188 |
 | ✅ pds.inpas.tel | No | 0.4.5037 |
 | ✅ pds.insalubrio.us | No | 0.4.158 |
 | ✅ pds.insertapp.net | No | 0.4.6000 |
-| ✅ pds.invoxiplaygames.com | No | 0.4.6000 |
+| ✅ pds.invoxiplaygames.com | No | 0.4.7001 |
 | ✅ pds.inx.moe | No | 0.4.5051 |
 | ✅ pds.ip-logger.com | No | 0.4.5034 |
 | ✅ pds.ippi.me | No | 0.4.6000 |
 | ✅ pds.iriai.app | No | 0.5.32 |
-| ✅ pds.is.extraordinarily.cool | No | 0.4.6000 |
+| ✅ pds.is.extraordinarily.cool | No | 0.4.7001 |
 | ✅ pds.isaa.cl | No | 0.4.6000 |
 | ✅ pds.isabelroses.com | No | tranquil 0.10.0 |
 | ✅ pds.itslike.social | No | 0.4.208 |
@@ -3201,77 +3110,77 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.iwani.dev | No | 0.4.5027 |
 | ✅ pds.izala.gg | No | 0.4.208 |
 | ❌ pds.izznat.com | No | ??? |
-| ✅ pds.jacaro.dev | No | 0.4.6000 |
+| ✅ pds.jacaro.dev | No | 0.4.7001 |
 | ✅ pds.jackson.dev | No | 0.4.6000 |
 | ✅ pds.jacob.rip | No | 0.4.5051 |
 | ✅ pds.jakehash.com | Yes | 0.4.5027 |
 | ✅ pds.jammin.chat | No | 0.4.5065 |
 | ✅ pds.janbles.com | No | 0.4.5051 |
 | ✅ pds.jarexibackblaze.org | No | 0.4.6000 |
-| ✅ pds.jaronoff.com | No | 0.4.6000 |
+| ✅ pds.jaronoff.com | No | 0.4.7001 |
 | ✅ pds.jaryk.xyz | No | 0.4.7001 |
-| ✅ pds.jason13.my.id | No | 0.4.6000 |
-| ✅ pds.jasontenpenny.com | No | 0.4.6000 |
-| ✅ pds.jay.xyz | No | 0.4.6000 |
+| ✅ pds.jason13.my.id | No | 0.4.7001 |
+| ✅ pds.jasontenpenny.com | No | 0.4.7001 |
+| ✅ pds.jay.xyz | No | 0.4.7001 |
 | ✅ pds.jayjay.li | No | 0.4.5051 |
 | ✅ pds.jbcastle.de | No | 0.4.6000 |
 | ✅ pds.jchackett.me | No | ??? |
 | ✅ pds.jcollie.dev | No | tranquil 0.9.1 |
 | ✅ pds.jdh.au | No | 0.4.6000 |
 | ✅ pds.jdkserver.nl | No | 0.4.208 |
-| ✅ pds.jeanmachine.dev | No | 0.4.6000 |
+| ✅ pds.jeanmachine.dev | No | 0.4.7001 |
 | ✅ pds.jeeves.reo101.xyz | No | tranquil 0.10.0 |
 | ✅ pds.jel.gay | No | 0.4.5051 |
 | ✅ pds.jera.ink | No | 0.4.6000 |
 | ✅ pds.jerlander.se | No | 0.4.5037 |
 | ❌ pds.jersh.tech | No | 0.4.6000 |
 | ✅ pds.jessyos.com | Yes | 0.5.55 |
-| ✅ pds.jftiv.org | No | 0.4.6000 |
+| ✅ pds.jftiv.org | No | 0.4.7001 |
 | ✅ pds.jgundermann.com | No | 0.4.6000 |
-| ✅ pds.jgv.bio | No | 0.4.6000 |
+| ✅ pds.jgv.bio | No | 0.4.7001 |
 | ✅ pds.jibbe.rs | No | 0.4.6000 |
 | ✅ pds.jkp.sh | No | tranquil 0.9.1 |
-| ✅ pds.jlauser.net | No | 0.4.6000 |
+| ✅ pds.jlauser.net | No | 0.4.7001 |
 | ✅ pds.jmackie.social | No | 0.4.182 |
 | ✅ pds.jmrp.eu | No | 0.4.6000 |
 | ✅ pds.jogga.fit | No | N/A |
-| ✅ pds.johnharrison.cc | No | 0.4.6000 |
+| ✅ pds.johnharrison.cc | No | 0.4.7001 |
 | ✅ pds.jolheiser.com | No | 0.4.5051 |
 | ✅ pds.jonah.id | No | tranquil 0.9.1 |
 | ✅ pds.jonojr.dev | No | 0.4.6000 |
-| ✅ pds.jordanwhistler.info | No | 0.4.6000 |
+| ✅ pds.jordanwhistler.info | No | 0.4.7001 |
 | ✅ pds.josephclenet.fr | No | cocoon 505ae7e |
 | ✅ pds.joshing.online | No | 0.5.62 |
 | ✅ pds.joshthompson.me | No | 0.4.5037 |
-| ✅ pds.jp.world | No | 0.4.6000 |
-| ✅ pds.jrash.net | No | 0.4.6000 |
+| ✅ pds.jp.world | No | 0.4.7001 |
+| ✅ pds.jrash.net | No | 0.4.7001 |
 | ✅ pds.jstefanelli.com | No | 0.4.193 |
 | ✅ pds.julia.cool | No | cocoon dev |
 | ✅ pds.julianwachholz.dev | No | 0.4.219 |
 | ✅ pds.jung.town | No | 0.4.6000 |
 | ✅ pds.justdavi.dev | No | 0.4.5009 |
 | ✅ pds.justin-stanley.com | No | 0.4.6000 |
-| ✅ pds.justingarrison.com | No | 0.4.6000 |
+| ✅ pds.justingarrison.com | No | 0.4.7001 |
 | ✅ pds.justinm.one | No | bluepds |
 | ✅ pds.justzvan.xyz | No | cocoon 0.15.1 |
 | ❌ pds.juu.kr | No | 0.4.6000 |
-| ✅ pds.jws.social | No | 0.4.6000 |
+| ✅ pds.jws.social | No | 0.4.7001 |
 | ✅ pds.ka.ag | No | 0.4.5046 |
 | ✅ pds.kaeck.name | No | 0.4.7001 |
 | ✅ pds.kaeden.codes | No | tranquil 0.8.0 |
-| ✅ pds.kafunda.space | No | 0.4.6000 |
+| ✅ pds.kafunda.space | No | 0.4.7001 |
 | ✅ pds.kakuna.garden | Yes | kakuna v0.2.0 |
 | ✅ pds.kalebpace.me | No | 0.4.5051 |
-| ✅ pds.kallestruik.nl | No | 0.4.5069 |
-| ✅ pds.kandayuri.net | No | 0.4.6000 |
+| ✅ pds.kallestruik.nl | No | 0.4.7001 |
+| ✅ pds.kandayuri.net | No | 0.4.7001 |
 | ✅ pds.kanonenterprises.com | No | 0.4.5027 |
 | ✅ pds.karanshukla.ca | No | 0.4.6000 |
 | ✅ pds.kart.sh | No | tranquil 0.10.0 |
 | ✅ pds.kartar.ai | Yes | 0.4.5027 |
-| ✅ pds.kasama.social | No | 0.4.6000 |
-| ✅ pds.kat.mom | No | 0.4.6000 |
+| ✅ pds.kasama.social | No | 0.4.7001 |
+| ✅ pds.kat.mom | No | 0.4.7001 |
 | ❌ pds.katiquette.net | No | ??? |
-| ✅ pds.kayla.is | No | 0.4.6000 |
+| ✅ pds.kayla.is | No | 0.4.7001 |
 | ❌ pds.kbravh.dev | No | tranquil 0.6.4 |
 | ✅ pds.keithlewiskeithlewis.com | No | 0.4.5027 |
 | ✅ pds.kelosocial.eu | Yes | 0.4.219 |
@@ -3281,10 +3190,10 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ pds.keysyntax.com | No | 0.4.6000 |
 | ✅ pds.khanwinter.com | No | 0.6.1 |
 | ✅ pds.khora.me | No | tranquil 0.9.1 |
-| ✅ pds.kianjon.es | No | 0.4.6000 |
+| ✅ pds.kianjon.es | No | 0.4.7001 |
 | ✅ pds.kiarc.win | No | 0.4.98 |
 | ✅ pds.kieransweetman.com | Yes | 0.4.208 |
-| ✅ pds.kiliantyler.com | No | 0.4.6000 |
+| ✅ pds.kiliantyler.com | No | 0.4.7001 |
 | ✅ pds.killevery.one | No | tranquil 0.7.1 |
 | ✅ pds.kinari-craft.com | No | 0.4.5051 |
 | ✅ pds.kinmokusei-florist.bid | No | 0.4.5051 |
@@ -3297,69 +3206,70 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.klegul.de | No | 0.4.204 |
 | ✅ pds.kodopa.com | No | 0.4.5065 |
 | ✅ pds.kofron.io | No | tranquil 0.6.6 |
-| ✅ pds.kohweijie.com | No | 0.4.6000 |
+| ✅ pds.kohweijie.com | No | 0.4.7001 |
 | ❌ pds.konmai.games | No | tranquil 0.9.1 |
 | ✅ pds.konpeito.bid | No | 0.4.5051 |
-| ✅ pds.koontz.dev | No | 0.4.6000 |
+| ✅ pds.koontz.dev | No | 0.4.7001 |
 | ✅ pds.kosmon.org | No | 0.4.5069 |
 | ✅ pds.kowop.net | No | 0.4.6000 |
 | ✅ pds.krasovs.ky | No | tranquil 0.10.0 |
 | ✅ pds.kryphocron.tools | No | 0.4.5051 |
-| ✅ pds.ksnet.io | No | 0.4.6000 |
+| ✅ pds.ksnet.io | No | 0.4.7001 |
 | ✅ pds.ktech.studio | No | 0.4.6000 |
 | ✅ pds.kty.cat | No | 0.4.168 |
 | ✅ pds.kulupu.party | No | 0.4.6000 |
 | ✅ pds.kun.is | No | tranquil 0.9.1 |
 | ✅ pds.kunet.dev | No | 0.4.5027 |
-| ✅ pds.kvndvn.social | No | 0.4.6000 |
+| ✅ pds.kvndvn.social | No | 0.4.7001 |
 | ✅ pds.l3mon4.de | No | 0.4.5051 |
-| ✅ pds.l7y.media | No | 0.4.6000 |
+| ✅ pds.l7y.media | No | 0.4.7001 |
 | ✅ pds.lab.dvjn.dev | No | 0.4.5027 |
 | ✅ pds.labrats.cc | No | tranquil 0.10.0 |
-| ✅ pds.labrecheho.me | No | 0.4.6000 |
+| ✅ pds.labrecheho.me | No | 0.4.7001 |
 | ✅ pds.lamp.wtf | No | N/A |
 | ✅ pds.lance.dev | No | 0.4.5069 |
 | ✅ pds.languageofmachines.ca | No | tranquil 0.9.0 |
 | ✅ pds.languid.ai | No | 0.4.6000 |
 | ✅ pds.larakin.systems | No | 0.4.6000 |
 | ✅ pds.lassul.us | Yes | tranquil 0.7.0 |
-| ✅ pds.lathrys.at | No | 0.4.6000 |
+| ✅ pds.lathrys.at | No | 0.4.7001 |
 | ❌ pds.laughingethereum.com | No | tranquil 0.9.1 |
 | ✅ pds.laurenshof.online | No | 0.4.5043 |
 | ✅ pds.lavate.ch | No | N/A |
 | ✅ pds.lavendev.com | No | 0.4.182 |
-| ✅ pds.layers.pub | No | 0.4.6000 |
+| ✅ pds.layers.pub | No | 0.4.7001 |
 | ✅ pds.lbrunner.net | No | 0.4.5009 |
-| ✅ pds.leaep.me | No | 0.4.6000 |
+| ✅ pds.leaep.me | No | 0.4.7001 |
 | ✅ pds.leafole.dev | No | 0.4.7001 |
+| ✅ pds.leansoftware.ai | No | 0.7.1 |
 | ✅ pds.leejuyuu.xyz | No | 0.4.193 |
-| ✅ pds.leetaeryeo.com | No | 0.4.6000 |
+| ✅ pds.leetaeryeo.com | No | 0.4.7001 |
 | ✅ pds.lefht.cc | No | 0.4.5049 |
 | ✅ pds.leksis.eu | Yes | N/A |
-| ✅ pds.lenooby09.tech | No | 0.4.6000 |
+| ✅ pds.lenooby09.tech | No | 0.4.7001 |
 | ✅ pds.leo.camp | No | 0.5.29 |
 | ✅ pds.leoqi.ca | Yes | 0.4.5051 |
-| ✅ pds.lesbloomstulsa.com | No | 0.4.6000 |
-| ✅ pds.lesueurb.fr | No | 0.4.6000 |
-| ✅ pds.lewis-od.co.uk | No | 0.4.6000 |
-| ✅ pds.lexicon.store | No | 0.4.6000 |
-| ✅ pds.lilacparty.us | No | 0.4.6000 |
+| ✅ pds.lesbloomstulsa.com | No | 0.4.7001 |
+| ✅ pds.lesueurb.fr | No | 0.4.7001 |
+| ✅ pds.lewis-od.co.uk | No | 0.4.7001 |
+| ✅ pds.lexicon.store | No | 0.4.7001 |
+| ✅ pds.lilacparty.us | No | 0.4.7001 |
 | ✅ pds.linker.cool | No | 0.4.5069 |
 | ✅ pds.linkjar.social | No | N/A |
 | ✅ pds.literarycommons.com | No | 0.4.219 |
-| ✅ pds.lizthegrey.com | No | 0.4.6000 |
-| ✅ pds.lksz.name | No | 0.4.6000 |
-| ✅ pds.llun.social | No | 1.250.43 |
+| ✅ pds.lizthegrey.com | No | 0.4.7001 |
+| ✅ pds.lksz.name | No | 0.4.7001 |
+| ✅ pds.llun.social | No | 1.250.44 |
 | ✅ pds.lmblsk.cloud | No | 0.4.204 |
 | ✅ pds.locket.computer | No | cocoon dev-locket |
-| ✅ pds.loeffler.wien | No | 0.4.6000 |
+| ✅ pds.loeffler.wien | No | 0.4.7001 |
 | ✅ pds.lordcheeto.com | No | 0.4.5069 |
-| ❌ pds.lostcause.house | No | 0.4.219 |
+| ✅ pds.lostcause.house | No | 0.4.219 |
 | ✅ pds.lotad-tech.com | No | 0.4.6000 |
 | ❌ pds.louisvillebsky.app | Yes | 0.4.6000 |
-| ✅ pds.lovethelielietolove.com | No | 0.4.6000 |
+| ✅ pds.lovethelielietolove.com | No | 0.4.7001 |
 | ✅ pds.ludos.city | No | 0.4.5027 |
-| ✅ pds.lugiaberry.art | No | 0.4.6000 |
+| ✅ pds.lugiaberry.art | No | 0.4.7001 |
 | ✅ pds.lugshar.pl | No | 0.4.6000 |
 | ❌ pds.lukapg.dev | No | ??? |
 | ✅ pds.lukasl.dev | No | tranquil 0.8.0 |
@@ -3376,46 +3286,46 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.macknz.com | No | 0.4.6000 |
 | ✅ pds.mado105.bid | No | 0.4.5051 |
 | ✅ pds.madoka.systems | No | 0.4.6000 |
-| ✅ pds.maelstrom.dev | No | 0.4.6000 |
+| ✅ pds.maelstrom.dev | No | 0.4.7001 |
 | ✅ pds.magicalsamurai.com | No | 0.4.5037 |
 | ✅ pds.mahany.io | No | 1.14.9 |
 | ✅ pds.mahood.dev | No | N/A |
-| ✅ pds.makeworld.space | No | 0.4.6000 |
+| ✅ pds.makeworld.space | No | 0.4.7001 |
 | ✅ pds.malldao.xyz | No | ??? |
 | ✅ pds.malpercio.dev | No | 0.4.208 |
 | ✅ pds.mandark.it | No | 0.4.5051 |
-| ✅ pds.manipulat.org | No | 0.4.6000 |
+| ✅ pds.manipulat.org | No | 0.4.7001 |
 | ✅ pds.mapdok.com | No | 0.4.5051 |
-| ✅ pds.marenthyu.de | No | 0.4.6000 |
+| ✅ pds.marenthyu.de | No | 0.4.7001 |
 | ✅ pds.marin.fyi | No | tranquil 0.10.0 |
-| ✅ pds.mark-xipil.com | No | 0.4.6000 |
+| ✅ pds.mark-xipil.com | No | 0.4.7001 |
 | ✅ pds.markmarine.dev | No | 0.4.5027 |
-| ✅ pds.markstenglein.com | No | 0.4.6000 |
+| ✅ pds.markstenglein.com | No | 0.4.7001 |
 | ✅ pds.marshift.ing | No | tranquil 0.7.1 |
 | ✅ pds.masoudmim.com | No | 0.4.5009 |
 | ✅ pds.massivebox.net | No | 0.4.6000 |
-| ✅ pds.mastonon.net | No | 0.4.6000 |
+| ✅ pds.mastonon.net | No | 0.4.7001 |
 | ✅ pds.matsuuratomoya.com | No | 0.4.5069 |
 | ✅ pds.mattducharme.dev | No | 0.4.5034 |
-| ✅ pds.mattforster.social | No | 0.4.6000 |
-| ✅ pds.mattobs.com | No | 0.4.6000 |
+| ✅ pds.mattforster.social | No | 0.4.7001 |
+| ✅ pds.mattobs.com | No | 0.4.7001 |
 | ✅ pds.mattriley.work | No | tranquil 0.6.5 |
 | ✅ pds.mattstein.com | No | 0.4.5037 |
 | ✅ pds.mau.fi | No | 0.4.6000 |
-| ❌ pds.mauvehed.com | No | 0.4.6000 |
+| ✅ pds.mauvehed.com | No | 0.4.7001 |
 | ✅ pds.maxisom.me | No | 0.4.5051 |
 | ✅ pds.mbeaver.ca | No | 0.4.6000 |
 | ✅ pds.mbl.social | No | 0.4.7001 |
-| ✅ pds.mcanvar.dev | No | 0.4.6000 |
+| ✅ pds.mcanvar.dev | No | 0.4.7001 |
 | ✅ pds.mcardle.xyz | No | tranquil 0.10.0 |
-| ✅ pds.mccoy.dev | No | 0.4.6000 |
-| ✅ pds.mcmanus.tech | No | 0.4.6000 |
+| ✅ pds.mccoy.dev | No | 0.4.7001 |
+| ✅ pds.mcmanus.tech | No | 0.4.7001 |
 | ✅ pds.mdog.dev | No | 0.4.5027 |
 | ✅ pds.mecham.xyz | No | 0.4.5037 |
 | ❌ pds.meetwork.at | Yes | 0.4.5051 |
 | ✅ pds.megantoots.com | No | 0.4.5069 |
 | ✅ pds.meisterlala.dev | No | 0.4.7001 |
-| ✅ pds.melkat.dev | No | 0.4.6000 |
+| ✅ pds.melkat.dev | No | 0.4.7001 |
 | ❌ pds.mendoheritage.com | No | 0.4.5051 |
 | ✅ pds.mensmachina.com | No | 0.4.6000 |
 | ✅ pds.meowing.de | No | 0.4.5051 |
@@ -3425,18 +3335,18 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.mercie.dev | No | 0.4.7001 |
 | ✅ pds.mercurio.moe | No | 0.4.5051 |
 | ✅ pds.merely.ca | No | 0.4.5027 |
-| ✅ pds.merklehost.xyz | No | 0.4.6000 |
+| ✅ pds.merklehost.xyz | No | 0.4.7001 |
 | ❌ pds.merrimanindhq.com | No | ??? |
 | ✅ pds.mfrisch.com | No | 0.4.5037 |
-| ❌ pds.mgajdo.ch | No | 0.4.6000 |
+| ✅ pds.mgajdo.ch | No | 0.4.7001 |
 | ✅ pds.mh.run | No | tranquil 0.6.7 |
 | ✅ pds.mice.tel | No | 0.4.7000 |
 | ✅ pds.midka.dev | No | 0.4.193 |
 | ✅ pds.miekeroth.org | Yes | 0.4.5037 |
 | ✅ pds.mihaizaurus.at | No | tranquil 0.10.0 |
-| ✅ pds.milosz.top | No | 0.4.6000 |
-| ✅ pds.minito.dev | No | 0.4.6000 |
-| ✅ pds.miramar-bot.cc | No | 0.4.6000 |
+| ❌ pds.milosz.top | No | 0.4.6000 |
+| ✅ pds.minito.dev | No | 0.4.7001 |
+| ✅ pds.miramar-bot.cc | No | 0.4.7001 |
 | ✅ pds.misha.zip | No | tranquil 0.8.0 |
 | ✅ pds.mitchellh.com | No | 0.4.5034 |
 | ✅ pds.mitchelltribe.com | No | 0.4.6000 |
@@ -3445,10 +3355,10 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.mldkyt.com | No | tranquil 0.10.0 |
 | ✅ pds.mlf.one | No | 0.4.6000 |
 | ❌ pds.mocha.thoughtless.eu | No | tranquil 0.6.6 |
-| ✅ pds.moe | No | 0.4.6000 |
+| ✅ pds.moe | No | 0.4.7001 |
 | ✅ pds.moffat.io | No | 0.4.5034 |
-| ✅ pds.mokkenstorm.dev | No | tranquil 0.9.1 |
-| ✅ pds.moll.blue | No | 0.4.6000 |
+| ✅ pds.mokkenstorm.dev | No | tranquil 0.10.0 |
+| ✅ pds.moll.blue | No | 0.4.7001 |
 | ✅ pds.mona.cat | No | tranquil 0.10.0 |
 | ✅ pds.monero.love | No | 0.4.5051 |
 | ✅ pds.monke.moe | No | 0.4.5069 |
@@ -3460,7 +3370,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.morphism.id | No | 0.4.5009 |
 | ✅ pds.mosasa.dog | No | 0.4.5051 |
 | ✅ pds.moutonlab.eu | No | 0.4.219 |
-| ✅ pds.mozzius.dev | No | 0.4.6000 |
+| ✅ pds.mozzius.dev | No | 0.4.7001 |
 | ✅ pds.mrrp.lol | No | tranquil 0.10.0 |
 | ✅ pds.mrtn.name | No | tranquil 0.10.0 |
 | ✅ pds.msx.gay | No | 0.4.6000 |
@@ -3470,36 +3380,36 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ pds.mutualaidspace.org | No | ??? |
 | ✅ pds.mwcampbell.us | No | 0.4.182 |
 | ❌ pds.mweir.dev | No | 0.4.6000 |
-| ✅ pds.mwyeow.dev | No | 0.4.6000 |
+| ❌ pds.mwyeow.dev | No | 0.4.6000 |
 | ✅ pds.mx0.dev | No | 0.4.7001 |
 | ✅ pds.myfedi.com | No | 0.4.5069 |
 | ✅ pds.mylogin.space | No | 0.4.5034 |
-| ✅ pds.myristica.dev | No | 0.4.6000 |
+| ✅ pds.myristica.dev | No | 0.4.7001 |
 | ✅ pds.mythik.co.uk | No | cocoon dev |
 | ✅ pds.n2.pm | No | 0.4.6000 |
 | ✅ pds.n2d.io | No | 0.4.5051 |
-| ✅ pds.naco.li | No | 0.4.6000 |
-| ✅ pds.nagi.nexus | No | tranquil 0.9.1 |
-| ✅ pds.nahfe.dev | No | 0.4.6000 |
+| ✅ pds.naco.li | No | 0.4.7001 |
+| ✅ pds.nagi.nexus | No | tranquil 0.10.0 |
+| ✅ pds.nahfe.dev | No | 0.4.5069 |
 | ✅ pds.naka7.bid | No | 0.4.5051 |
 | ✅ pds.nakaza.me | No | tranquil 0.10.0 |
-| ✅ pds.name | No | 0.4.6000 |
+| ✅ pds.name | No | 0.4.7001 |
 | ✅ pds.nanatay.net | No | 0.4.6000 |
 | ✅ pds.nander.me | No | tranquil 0.6.6 |
 | ✅ pds.nanoyaki.space | No | 0.4.6000 |
-| ✅ pds.naomibogart.com | No | 0.4.6000 |
+| ✅ pds.naomibogart.com | No | 0.4.7001 |
 | ✅ pds.natey.sh | No | 0.4.5051 |
 | ✅ pds.nathanbeddoe.com | No | tranquil 0.9.1 |
 | ✅ pds.nathcat.net | No | tranquil 0.9.0 |
 | ✅ pds.natsu-kioku.bid | No | 0.4.5051 |
-| ✅ pds.nbani.xyz | No | 0.4.6000 |
+| ✅ pds.nbani.xyz | No | 0.4.7001 |
 | ✅ pds.nchagnet.eu | No | 0.4.5065 |
-| ✅ pds.ndfine.com | No | 0.4.6000 |
-| ✅ pds.ndo.dev | No | 0.4.6000 |
+| ✅ pds.ndfine.com | No | 0.4.7001 |
+| ✅ pds.ndo.dev | No | 0.4.7001 |
 | ✅ pds.nebu.land | No | tranquil 0.10.0 |
 | ✅ pds.necauq.ua | No | 0.4.5051 |
 | ✅ pds.necrokote.dedyn.io | No | 0.4.219 |
-| ✅ pds.neek.social | No | v0.15.128 |
+| ✅ pds.neek.social | No | v0.15.133 |
 | ✅ pds.negatethis.com | No | 0.4.5051 |
 | ✅ pds.nel.pet | No | tranquil 0.10.0 |
 | ✅ pds.neonchat.co | No | 0.4.208 |
@@ -3507,23 +3417,23 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.nerdylikeme.com | No | 0.4.219 |
 | ✅ pds.netasgard.com | No | 0.4.6000 |
 | ✅ pds.netinertia.co.uk | No | 0.4.6000 |
-| ✅ pds.nettek.at | No | 0.4.5051 |
+| ✅ pds.nettek.at | No | 0.4.7001 |
 | ✅ pds.neuros.is | No | tranquil 0.8.0 |
 | ✅ pds.nevheavyindustry.com | No | 0.4.219 |
 | ✅ pds.newell.codes | No | tranquil 0.9.1 |
 | ✅ pds.ngp.computer | No | tranquil 0.8.0 |
 | ✅ pds.nh.run | No | 0.4.5027 |
 | ✅ pds.nickmohoric.dev | No | 0.4.219 |
-| ✅ pds.nicoritschel.com | No | 0.4.6000 |
+| ✅ pds.nicoritschel.com | No | 0.4.7001 |
 | ✅ pds.nicweyand.com | No | 0.4.7001 |
 | ✅ pds.nid.sh | No | tranquil 0.9.1 |
 | ❌ pds.niflheim.social | Yes | 0.4.6000 |
 | ✅ pds.night.vn.ua | No | tranquil 0.8.0 |
-| ✅ pds.nikomo.fi | No | 0.4.6000 |
-| ✅ pds.nilaallj.se | No | 0.4.6000 |
-| ✅ pds.nimeses.com | Yes | tranquil 0.9.1 |
+| ✅ pds.nikomo.fi | No | 0.4.7001 |
+| ✅ pds.nilaallj.se | No | 0.4.7001 |
+| ✅ pds.nimeses.com | Yes | tranquil 0.10.0 |
 | ✅ pds.niwasaki-green.com | No | 0.4.5051 |
-| ✅ pds.nixeneko.info | No | 0.4.6000 |
+| ✅ pds.nixeneko.info | No | 0.4.7001 |
 | ✅ pds.no-bull.sh | No | 0.4.5051 |
 | ✅ pds.nokiy.net | No | 0.4.5069 |
 | ✅ pds.nokycswap.me | No | 0.4.5051 |
@@ -3533,74 +3443,75 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.notnow.dev | No | 0.4.5009 |
 | ✅ pds.notorganic.info | Yes | 0.4.5044 |
 | ✅ pds.notsobad.dev | No | 0.4.6000 |
-| ✅ pds.novelo.social.br | No | 0.4.6000 |
+| ✅ pds.novelo.social.br | No | 0.4.7001 |
 | ✅ pds.noyer.app | No | 0.4.6000 |
 | ✅ pds.nthwire.xyz | No | 0.4.6000 |
 | ❌ pds.nueinukf.com | No | 0.4.6000 |
 | ✅ pds.nul.ie | No | 0.4.5051 |
-| ✅ pds.numergent.com | No | 0.4.6000 |
+| ✅ pds.numergent.com | No | 0.4.7001 |
 | ✅ pds.numina.systems | No | cocoon v0.15.3-0-g505ae7e |
 | ✅ pds.nusteling.solutions | No | 0.4.6000 |
 | ✅ pds.nym.sh | No | tranquil 0.7.1 |
-| ✅ pds.o38.me | No | 0.4.6000 |
+| ✅ pds.o38.me | No | 0.4.7001 |
 | ✅ pds.oaia.fun | No | 0.4.5051 |
 | ✅ pds.oathling.world | No | 0.4.5046 |
 | ✅ pds.obsign.org | No | custos v0.21.1 |
 | ✅ pds.offbeatwit.ch | No | tranquil 0.7.1 |
 | ✅ pds.offworld.hot | No | 0.4.6000 |
-| ✅ pds.ofplayers.net | No | 0.4.6000 |
-| ✅ pds.ogerpon.social | No | 0.4.6000 |
+| ✅ pds.ofplayers.net | No | 0.4.7001 |
+| ✅ pds.ogerpon.social | No | 0.4.7001 |
 | ✅ pds.ogre.monster | No | 0.4.5051 |
 | ❌ pds.ohmmmm.com | No | 0.5.34 |
 | ✅ pds.olamaelcu.net | No | 1.16.0+git.1797423950.84ceffb45e18 |
 | ✅ pds.olaren.dev | No | tranquil 0.10.0 |
 | ✅ pds.ole.strohm.no | No | 0.4.193 |
 | ✅ pds.olifog.com | No | pegasus 8ec718a |
-| ✅ pds.oliverj.io | No | 0.4.6000 |
-| ✅ pds.ollie.earth | No | tranquil 0.9.1 |
+| ✅ pds.oliverj.io | No | 0.4.7001 |
+| ✅ pds.ollie.earth | No | tranquil 0.10.0 |
 | ✅ pds.omni.me | No | 0.4.208 |
-| ✅ pds.oncomputing.dev | No | 0.4.6000 |
+| ✅ pds.oncomputing.dev | No | 0.4.7001 |
 | ✅ pds.oniondao.dev | No | 0.4.6000 |
-| ✅ pds.onlocalhost.dev | No | 0.4.6000 |
+| ✅ pds.onlocalhost.dev | No | 0.4.7001 |
 | ✅ pds.onsky.social | No | 0.4.5027 |
 | ✅ pds.onurguzel.com | No | 0.4.5051 |
 | ✅ pds.onymix.eu | No | 0.4.5034 |
 | ✅ pds.opendatingprotocol.com | No | 0.4.6000 |
-| ✅ pds.opiumpost.org | No | 0.4.6000 |
+| ✅ pds.opiumpost.org | No | 0.4.7001 |
 | ✅ pds.opnmt.me | No | 0.4.5065 |
-| ✅ pds.opnmt.net | No | 0.5.32 |
+| ❌ pds.opnmt.net | No | 0.5.32 |
 | ✅ pds.opscraft.com | No | tranquil 0.10.0 |
 | ✅ pds.origmark.com | No | 0.4.5051 |
 | ✅ pds.oriom.dev | No | ??? |
 | ✅ pds.oronar.net | No | 0.4.5009 |
-| ✅ pds.oscarmlage.com | No | 0.4.6000 |
+| ✅ pds.oscarmlage.com | No | 0.4.7001 |
 | ✅ pds.oscillatory.net | No | tranquil 0.9.1 |
 | ✅ pds.oso.social | No | 0.5.63 |
 | ✅ pds.otmns.cc | No | 0.4.6000 |
 | ✅ pds.otterlord.dev | No | 0.4.6000 |
-| ❌ pds.ottr.uk | No | 0.4.5049 |
-| ✅ pds.ourhardy.com | No | 0.4.6000 |
+| ✅ pds.ourhardy.com | No | 0.4.7001 |
 | ✅ pds.outpost10.uk | No | 0.4.5001 |
-| ✅ pds.overlap.ing | No | 0.4.6000 |
+| ✅ pds.overlap.ing | No | 0.4.7001 |
 | ✅ pds.ovy.cloud | No | tranquil 0.9.1 |
+| ❌ pds.owo69.me | No | ??? |
 | ✅ pds.pantuso.com | No | 0.4.5051 |
-| ✅ pds.papers.club | No | 0.4.6000 |
+| ✅ pds.papers.club | No | 0.4.7001 |
 | ✅ pds.parakeet.at | No | tranquil 0.9.1 |
 | ✅ pds.parsed.blue | No | 0.4.5051 |
-| ✅ pds.passcod.nz | No | 0.4.6000 |
+| ✅ pds.passcod.nz | No | 0.4.7001 |
 | ✅ pds.patria.social | No | 0.4.6000 |
-| ✅ pds.patrick.social | No | 0.4.6000 |
+| ✅ pds.patrick.social | No | 0.4.7001 |
 | ✅ pds.pauli.place | No | 0.4.6000 |
-| ✅ pds.paulj.me | No | 0.4.6000 |
+| ✅ pds.paulj.me | No | 0.4.7001 |
 | ✅ pds.pauljako.de | No | tranquil 0.9.1 |
 | ✅ pds.paulmurch.com | No | 0.4.5009 |
 | ✅ pds.pawb.de | No | 0.4.5034 |
 | ✅ pds.pckt.cafe | No | 0.4.6000 |
-| ✅ pds.pdxhackerspace.org | No | 0.4.6000 |
-| ✅ pds.peepo.social | No | 0.4.6000 |
+| ✅ pds.pdxhackerspace.org | No | 0.4.7001 |
+| ✅ pds.peafield.dev | No | 0.4.5051 |
+| ✅ pds.peepo.social | No | 0.4.7001 |
 | ✅ pds.penguinite.dev | No | 0.4.5001 |
 | ✅ pds.peoni.es | No | tranquil 0.10.0 |
-| ✅ pds.perfectfall.com | No | 0.4.6000 |
+| ✅ pds.perfectfall.com | No | 0.4.7001 |
 | ✅ pds.periwinkle.sh | No | 0.4.6000 |
 | ✅ pds.perny.dev | No | 0.4.5051 |
 | ✅ pds.perohub.com | Yes | N/A |
@@ -3610,7 +3521,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.pfs.christmas | No | 0.4.5069 |
 | ❌ pds.phasewalk.xyz | No | 0.4.6000 |
 | ✅ pds.philara.org | No | 0.4.5034 |
-| ✅ pds.phillipcook.us | No | 0.4.6000 |
+| ✅ pds.phillipcook.us | No | 0.4.7001 |
 | ❌ pds.philly.pm | No | 0.4.5065 |
 | ✅ pds.phinarina.xyz | No | 0.4.5027 |
 | ✅ pds.picopi.cc | No | 0.4.5009 |
@@ -3626,7 +3537,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.pollen.place | No | tranquil 0.6.4 |
 | ✅ pds.ponente.app | No | 0.4.6000 |
 | ✅ pds.pool.net.eu.org | No | 0.4.5043 |
-| ✅ pds.popbob.wtf | No | 0.4.6000 |
+| ✅ pds.popbob.wtf | No | 0.4.7001 |
 | ✅ pds.porchsocial.app | No | 0.6.3 |
 | ✅ pds.postgame.at | No | 0.4.6000 |
 | ✅ pds.ppc.social | No | 0.4.5001 |
@@ -3636,8 +3547,8 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.prefect.io | No | zds v0.29.4 |
 | ✅ pds.preloading.dev | No | 0.4.5006 |
 | ✅ pds.probed.chat | No | 0.6.6 |
-| ✅ pds.professorbutts.com | No | 0.4.6000 |
-| ✅ pds.progressiveknife.com | No | 0.4.6000 |
+| ✅ pds.professorbutts.com | No | 0.4.7001 |
+| ✅ pds.progressiveknife.com | No | 0.4.7001 |
 | ✅ pds.project-hierion.org | Yes | ??? |
 | ✅ pds.protogen.at | No | tranquil 0.10.0 |
 | ✅ pds.protoimsg.app | No | 0.4.6006 |
@@ -3645,7 +3556,8 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.prq.nu | No | 0.4.193 |
 | ✅ pds.pub.moe | No | 0.4.5034 |
 | ✅ pds.publicvcons.org | No | 0.4.219 |
-| ❌ pds.pvpxiv.com | No | 0.4.5037 |
+| ✅ pds.puppygoat.online | No | tranquil 0.10.0 |
+| ✅ pds.pvpxiv.com | No | 0.4.5037 |
 | ✅ pds.pyrelight.fr | No | ??? |
 | ✅ pds.pz.lc | No | 0.4.5009 |
 | ✅ pds.qensai.dev | No | 0.4.5027 |
@@ -3655,66 +3567,66 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.quietengineer.fyi | No | 0.4.6000 |
 | ✅ pds.quietharbor.bid | No | 0.4.5051 |
 | ✅ pds.quillmatiq.com | No | 0.4.6000 |
-| ✅ pds.quimian.com | No | 0.4.6000 |
+| ✅ pds.quimian.com | No | 0.4.7001 |
 | ✅ pds.quokka.wiki | No | 0.4.5027 |
 | ✅ pds.r-12.net | No | 0.4.5037 |
 | ✅ pds.r2d2.party | No | ??? |
 | ✅ pds.racc.blue | No | 0.4.5051 |
-| ✅ pds.raccoon.bike | No | 0.4.6000 |
+| ✅ pds.raccoon.bike | No | 0.4.7001 |
 | ✅ pds.rachel.supply | No | tranquil 0.9.1 |
 | ✅ pds.radial.fan | Yes | 0.4.5043 |
-| ✅ pds.rafael.my | No | 0.4.6000 |
-| ✅ pds.ragu.info | No | 0.4.6000 |
+| ✅ pds.rafael.my | No | 0.4.7001 |
+| ✅ pds.ragu.info | No | 0.4.7001 |
 | ✅ pds.ralith.com | No | 0.4.5051 |
 | ✅ pds.randhome.io | No | 0.4.208 |
-| ✅ pds.random-encounter.gay | No | 0.4.6000 |
+| ✅ pds.random-encounter.gay | No | 0.4.7001 |
 | ✅ pds.random.sh | No | 0.4.6000 |
-| ✅ pds.raptorpenguin.net | No | 0.4.6000 |
-| ✅ pds.rapture.party | No | 0.4.6000 |
+| ✅ pds.raptorpenguin.net | No | 0.4.7001 |
+| ✅ pds.rapture.party | No | 0.4.7001 |
 | ✅ pds.rat.beauty | No | tranquil 0.6.6 |
 | ✅ pds.rcape.org | No | 0.4.5046 |
-| ✅ pds.rcia.dev | No | tranquil 0.8.0 |
+| ✅ pds.rcia.dev | No | tranquil 0.10.0 |
 | ✅ pds.readkairon.com | No | 0.4.5037 |
-| ✅ pds.rechegp.com | No | 0.4.6000 |
+| ✅ pds.rechegp.com | No | 0.4.7001 |
 | ✅ pds.reckless.dev | No | 0.4.5052 |
 | ✅ pds.reharc.cc | No | 0.4.5043 |
 | ✅ pds.reinvent-trivia.com | No | 0.4.5069 |
-| ✅ pds.rekmarks.com | No | 0.4.6000 |
+| ✅ pds.rekmarks.com | No | 0.4.7001 |
 | ✅ pds.relwarc17.icu | No | 0.4.5037 |
 | ✅ pds.remanso.space | No | 0.4.5069 |
 | ✅ pds.renkon.dev | No | 0.4.5044 |
 | ✅ pds.resenha.ink | No | 0.4.6000 |
 | ✅ pds.reverb256.ca | No | 0.4.5051 |
 | ✅ pds.rgst.io | No | 0.4.7001 |
-| ✅ pds.rheinbook.com | No | 0.4.6000 |
+| ✅ pds.rheinbook.com | No | 0.4.7001 |
 | ✅ pds.rhinoworks.info | No | 0.4.5051 |
-| ✅ pds.rhizomatic.pub | No | 0.4.6000 |
+| ✅ pds.rhizomatic.pub | No | 0.4.7001 |
 | ✅ pds.rhyspowell.info | No | 0.4.5049 |
-| ✅ pds.rhythmresonance.top | No | 0.4.6000 |
+| ✅ pds.rhythmresonance.top | No | 0.4.7001 |
 | ✅ pds.richardbanks.dev | No | 0.4.5069 |
 | ✅ pds.riddims.app | No | N/A |
-| ✅ pds.riikkako.dev | Yes | 0.4.5009 |
+| ✅ pds.riikkako.dev | No | 0.4.7001 |
 | ✅ pds.rime.grandiras.net | No | 0.15.0-rc.8+unknown |
 | ✅ pds.rip | No | 0.4.6000 |
-| ✅ pds.ripperoni.com | No | 0.4.6000 |
-| ✅ pds.rishab.org | No | tranquil 0.10.0 |
+| ✅ pds.ripperoni.com | No | 0.4.7001 |
+| ❌ pds.rishab.org | No | tranquil 0.10.0 |
 | ✅ pds.rivr.social | No | 0.4.5049 |
 | ✅ pds.rk9.parts | No | 0.4.5027 |
-| ✅ pds.robocracy.org | No | 0.4.6000 |
+| ✅ pds.robocracy.org | No | 0.4.7001 |
 | ✅ pds.robotmotel.science | No | 0.4.6000 |
 | ✅ pds.rocio.blue | No | 0.4.219 |
 | ✅ pds.rocksky.app | No | 0.4.219 |
-| ✅ pds.romkey.com | No | 0.4.6000 |
+| ✅ pds.romkey.com | No | 0.4.7001 |
 | ✅ pds.roo.ke | No | 0.4.5051 |
 | ✅ pds.rootiest.dev | No | 0.4.5069 |
-| ✅ pds.roppongimfg.xyz | No | 0.4.6000 |
+| ✅ pds.roppongimfg.xyz | No | 0.4.7001 |
 | ❌ pds.rosefield.tech | No | tranquil 0.9.1 |
 | ✅ pds.rosepetalkitty.cc | No | 0.4.98 |
 | ❌ pds.rossipedia.com | No | ??? |
 | ✅ pds.rougee.app | No | 0.4.6000 |
 | ✅ pds.rtw.run | No | 1.5.1+0f57955 |
 | ✅ pds.ruby0x1.ca | No | 0.4.5009 |
-| ✅ pds.ruediger123.de | No | 0.4.6000 |
+| ❌ pds.ruediger123.de | No | 0.4.6000 |
 | ✅ pds.rune.town | No | tranquil 0.10.0 |
 | ✅ pds.rylatt.me | No | 0.4.5034 |
 | ✅ pds.ryoikarashi.com | Yes | cirrus 0.18.0 |
@@ -3722,9 +3634,9 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.sabiastudios.tech | No | 0.4.5034 |
 | ❌ pds.sable-yo.ts.net | No | ??? |
 | ✅ pds.sachy.dev | No | 0.4.6000 |
-| ✅ pds.sacpack.org | No | 0.4.6000 |
+| ✅ pds.sacpack.org | No | 0.4.7001 |
 | ✅ pds.saintnet.tech | No | tranquil 0.10.0 |
-| ✅ pds.sajack.xyz | No | 0.4.6000 |
+| ✅ pds.sajack.xyz | No | 0.4.7001 |
 | ❌ pds.samclemente.me | No | 0.4.6000 |
 | ✅ pds.sameoldstory.co | No | 0.4.5027 |
 | ✅ pds.sammy.moe | No | 0.4.5051 |
@@ -3739,19 +3651,19 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ pds.sascha.sh | No | ??? |
 | ✅ pds.sasonica.com | No | 0.4.5051 |
 | ✅ pds.sauyon.com | No | 0.4.5069 |
-| ✅ pds.schokolala.cc | No | 0.4.6000 |
+| ✅ pds.schokolala.cc | No | 0.4.7001 |
 | ✅ pds.scoreflo.at | No | 0.4.5034 |
 | ✅ pds.scorpio.city | No | tranquil 0.6.6 |
 | ✅ pds.scottlanoue.com | No | 0.6.6 |
 | ✅ pds.screwy.dev | No | 0.4.7001 |
 | ✅ pds.scrumplex.net | No | 0.4.5069 |
 | ✅ pds.scsi.dev | No | 0.4.7001 |
-| ✅ pds.scuba323.com | No | 0.4.6000 |
+| ✅ pds.scuba323.com | No | 0.4.7001 |
 | ✅ pds.scug.io | No | 0.4.5051 |
 | ✅ pds.seansith.com | No | 0.4.6000 |
 | ❌ pds.seaspotmediagroup.com | No | ??? |
 | ✅ pds.secco.dev | No | 0.4.6000 |
-| ✅ pds.seceurity.place | No | 0.4.6000 |
+| ✅ pds.seceurity.place | No | 0.4.7001 |
 | ✅ pds.seed.place.garden | No | 0.4.5051 |
 | ✅ pds.seekkey.tech | No | 0.4.5037 |
 | ✅ pds.semble.so | No | 0.4.5061 |
@@ -3768,44 +3680,45 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.sharedcomputer.network | No | 0.15.0+4a8b9a4a94 |
 | ✅ pds.shelfhosted.com | No | 1.5.1+0f57955 |
 | ✅ pds.shendai.fr | No | tranquil 0.6.6 |
-| ✅ pds.shibbi.me | No | 0.4.6000 |
+| ✅ pds.shibbi.me | No | 0.4.7001 |
 | ✅ pds.shigepon.net | No | 0.4.5051 |
 | ✅ pds.shimo21.bid | No | 0.4.5051 |
 | ✅ pds.ship.space | No | gsv-pds |
 | ✅ pds.shitposting.gay | No | 0.4.5051 |
-| ✅ pds.shivan.xyz | No | 0.4.6000 |
+| ✅ pds.shivan.xyz | No | 0.4.7001 |
 | ✅ pds.shlinker.app | No | 0.4.5051 |
 | ❌ pds.shortrail.uk | No | tranquil 0.9.1 |
 | ✅ pds.shortrib.io | No | 0.4.5001 |
 | ✅ pds.shreyanjain.net | No | 0.4.5027 |
-| ✅ pds.shun-shin.com | No | 0.4.6000 |
+| ✅ pds.shun-shin.com | No | 0.4.7001 |
 | ✅ pds.shuuji3.xyz | No | tranquil 0.10.0 |
 | ✅ pds.shyrogan.fr | No | tranquil 0.10.0 |
 | ✅ pds.si46.world | No | 0.5.52 |
-| ✅ pds.sigb.us | No | 0.4.6000 |
-| ✅ pds.sill.social | No | 0.4.6000 |
+| ✅ pds.sigb.us | No | 0.4.7001 |
+| ✅ pds.sill.social | No | 0.4.7001 |
 | ✅ pds.silverdiamond.uk | No | 0.4.5051 |
 | ✅ pds.simmarith.de | No | tranquil 0.9.0 |
-| ✅ pds.simpler-sns.jp | No | 0.4.6000 |
+| ✅ pds.simpler-sns.jp | No | 0.4.7001 |
 | ✅ pds.sims.computer | No | 0.4.6000 |
 | ✅ pds.singingpigs.online | No | 0.4.5069 |
-| ✅ pds.siorc.eu | No | 0.4.6000 |
+| ✅ pds.siorc.eu | No | 0.4.7001 |
 | ✅ pds.sipol.at | No | 0.4.208 |
 | ✅ pds.sirby.dev | No | 0.4.6000 |
 | ✅ pds.siren-vibes.ts.net | No | 0.4.6000 |
 | ✅ pds.sirspudlington.dev | No | 0.4.169 |
 | ✅ pds.sitereliability.best | No | 1.5.1+0f57955 |
-| ✅ pds.skeptic.site | No | 0.4.6000 |
+| ✅ pds.skeptic.site | No | 0.4.7001 |
 | ✅ pds.skopion.de | No | 0.4.5049 |
-| ✅ pds.skyen.live | No | 0.4.6000 |
-| ✅ pds.skyfeed.dev | No | 0.4.6000 |
-| ✅ pds.skyfeed.eu | No | 0.4.6000 |
+| ✅ pds.skyen.live | No | 0.4.7001 |
+| ✅ pds.skyfeed.dev | No | 0.4.7001 |
+| ✅ pds.skyfeed.eu | No | 0.4.7001 |
 | ✅ pds.skypaw.net | No | 0.4.219 |
 | ✅ pds.skyphone.social | No | 0.4.5009 |
-| ✅ pds.slash32.dev | No | 0.4.6000 |
+| ✅ pds.slash32.dev | No | 0.4.7001 |
+| ✅ pds.slocan.cloud | No | 0.4.7001 |
 | ✅ pds.slop.cash | No | 0.4.6000 |
 | ✅ pds.slut.community | No | 0.4.6000 |
-| ✅ pds.smallbury.social | No | 0.4.6000 |
+| ✅ pds.smallbury.social | No | 0.4.7001 |
 | ✅ pds.smallsocial.app | No | 0.4.6000 |
 | ✅ pds.smexomisgod.com | No | 0.4.6000 |
 | ✅ pds.snep.business | No | 0.4.6000 |
@@ -3819,23 +3732,23 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ pds.soments.com | No | 0.4.6000 |
 | ✅ pds.someone.ky | No | tranquil 0.10.0 |
 | ✅ pds.somethingwonderful.eu | No | 0.4.6000 |
-| ✅ pds.sommarnatten.se | No | 0.4.6000 |
+| ✅ pds.sommarnatten.se | No | 0.4.7001 |
 | ✅ pds.sonde.blue | Yes | 0.10.1 |
 | ✅ pds.sophie.engineering | No | 0.4.5051 |
 | ✅ pds.sora-kobo.com | No | 0.4.5051 |
-| ✅ pds.soulcraft.com | No | 0.4.6000 |
+| ✅ pds.soulcraft.com | No | 0.4.7001 |
 | ✅ pds.southcape.org | No | 0.4.219 |
 | ✅ pds.spaces.actor | No | 0.0.0-spaces-alpha-20261117141222 |
 | ✅ pds.spencer.earth | No | 0.4.5009 |
-| ✅ pds.spencergilbert.dev | No | 0.4.6000 |
-| ✅ pds.spermrace.io | No | 0.4.6000 |
-| ✅ pds.spincats.net | No | 0.4.5049 |
+| ✅ pds.spencergilbert.dev | No | 0.4.7001 |
+| ❌ pds.spermrace.io | No | 0.4.6000 |
+| ❌ pds.spincats.net | No | 0.4.5049 |
 | ✅ pds.spirallex.com | Yes | ??? |
-| ✅ pds.sprk.so | Yes | 0.4.6000 |
+| ✅ pds.sprk.so | Yes | 0.4.7001 |
 | ✅ pds.sqrk.dev | No | sqrk\! |
 | ✅ pds.sqrl.systems | No | tranquil 0.10.0 |
 | ✅ pds.squadsync.gg | No | 0.4.5051 |
-| ✅ pds.srv.rbrt.fr | No | 0.4.6000 |
+| ✅ pds.srv.rbrt.fr | No | 0.4.7001 |
 | ✅ pds.srv1479012.hstgr.cloud | No | 0.4.5037 |
 | ✅ pds.stackinbits.com | No | 0.4.5051 |
 | ✅ pds.staging.exitapp.org | No | 0.4.5051 |
@@ -3843,131 +3756,134 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.staging.iriai.app | No | 0.5.32 |
 | ✅ pds.staging.jib.bot | No | 1.5.1+0f57955580-jib-entries-1de78c69 |
 | ✅ pds.staging.linker.cool | No | 0.4.5069 |
-| ✅ pds.staging.neek.social | No | v0.15.130 |
+| ✅ pds.staging.neek.social | No | v0.15.135 |
 | ✅ pds.staging.ship.space | No | gsv-pds |
 | ✅ pds.staging.thegoodweb.ai | No | 0.4.6000 |
 | ❌ pds.staging.vublox.com | No | 0.5.40 |
 | ✅ pds.staging.wrok.in | No | ??? |
 | ✅ pds.standingpad.org | No | 0.4.5034 |
-| ✅ pds.star-dog.net | No | 0.4.6000 |
+| ✅ pds.star-dog.net | No | 0.4.7001 |
 | ✅ pds.stargamb.it | No | 0.4.6000 |
 | ✅ pds.starhaven.dev | No | tranquil 0.7.1 |
 | ✅ pds.starlightnet.work | No | 0.4.6000 |
 | ✅ pds.starostka.io | No | 0.4.5065 |
-| ✅ pds.starseedfrequency.info | No | 0.4.6000 |
-| ✅ pds.statmeet.com | No | 0.4.6000 |
+| ✅ pds.starseedfrequency.info | No | 0.4.7001 |
+| ✅ pds.statmeet.com | No | 0.4.7001 |
 | ✅ pds.stclair.me | No | 0.4.5027 |
 | ✅ pds.stealblitz.com | No | 0.4.5049 |
-| ✅ pds.stellers.gay | No | 0.4.6000 |
+| ✅ pds.stellers.gay | No | 0.4.7001 |
 | ✅ pds.stephanhagemann.com | No | 0.4.6000 |
 | ✅ pds.steve.scot | No | 1.5.1+0f57955 |
-| ✅ pds.stevenfan.dev | No | 0.4.6000 |
+| ✅ pds.stevenfan.dev | No | 0.4.7001 |
 | ✅ pds.stockage.quebec | No | 0.4.5046 |
-| ✅ pds.str-sin.uk | No | 0.4.6000 |
+| ✅ pds.str-sin.uk | No | 0.4.7001 |
 | ✅ pds.straaubs.garden | No | 0.4.5037 |
-| ✅ pds.strange.website | No | 0.4.6000 |
+| ✅ pds.strange.website | No | 0.4.7001 |
 | ❌ pds.strings.io | No | ??? |
-| ❌ pds.stroh.io | No | 0.4.5069 |
+| ✅ pds.stroh.io | No | 0.4.5069 |
 | ✅ pds.studiodraconis.com | No | 0.4.182 |
 | ✅ pds.stupid.fish | No | 0.4.204 |
 | ✅ pds.subcult.tv | No | 0.4.5051 |
 | ✅ pds.sullen.net | No | 0.4.7001 |
 | ✅ pds.sunflower.lgbt | No | tranquil 0.7.1 |
 | ✅ pds.suranyami.com | No | 0.4.5009 |
-| ✅ pds.svc.jmd.id.au | No | 0.4.6000 |
-| ✅ pds.sved.be | No | 0.4.6000 |
+| ✅ pds.svc.jmd.id.au | No | 0.4.7001 |
+| ✅ pds.sved.be | No | 0.4.7001 |
 | ✅ pds.svrt.me | No | 0.4.219 |
-| ✅ pds.swansons.at | No | 0.4.6000 |
-| ✅ pds.swarmhost.dev | No | 0.4.6000 |
-| ✅ pds.syahu.com | No | 0.4.6000 |
+| ✅ pds.swansons.at | No | 0.4.7001 |
+| ✅ pds.swarmhost.dev | No | 0.4.7001 |
+| ✅ pds.syahu.com | No | 0.4.7001 |
 | ✅ pds.sylvievr.dev | No | tranquil 0.9.1 |
-| ✅ pds.synth.download | No | 0.4.6000 |
+| ✅ pds.synth.download | No | 0.4.7001 |
 | ✅ pds.systemrush.net | No | 0.4.5069 |
-| ✅ pds.t3m8ch.ru | No | 0.4.6000 |
+| ✅ pds.t3m8ch.ru | No | 0.4.7001 |
 | ❌ pds.taboo.talk | No | 0.4.5051 |
 | ✅ pds.tabschat.com | Yes | 0.5.36 |
-| ✅ pds.taijee.xyz | No | 0.4.6000 |
+| ✅ pds.taijee.xyz | No | 0.4.7001 |
 | ❌ pds.tailc961.ts.net | No | ??? |
 | ✅ pds.takibi.pub | No | 0.4.5027 |
 | ✅ pds.tale.me | No | 0.4.219 |
-| ✅ pds.tamisoft.com | No | 0.4.6000 |
+| ✅ pds.tamisoft.com | No | 0.4.7001 |
 | ✅ pds.tanuk.us | No | 0.4.5069 |
 | ✅ pds.tardigradecircus.xyz | Yes | 0.5.26 |
 | ✅ pds.tartarus.us | No | tranquil 0.9.1 |
 | ❌ pds.tatrasky.sk | No | 0.6.6 |
 | ✅ pds.taylorlocus.co.uk | No | 0.4.6000 |
-| ✅ pds.techforwhat.xyz | No | 0.4.6000 |
-| ✅ pds.techie.dad | No | 0.4.6000 |
-| ✅ pds.techne.app | No | 0.4.6000 |
+| ✅ pds.techforwhat.xyz | No | 0.4.7001 |
+| ✅ pds.techie.dad | No | 0.4.7001 |
+| ✅ pds.techne.app | No | 0.4.7001 |
 | ❌ pds.techne.computer | No | ??? |
 | ✅ pds.techne.town | Yes | 0.5.38 |
-| ✅ pds.technoethos.com | No | 0.4.6000 |
+| ✅ pds.technoethos.com | No | 0.4.7001 |
 | ✅ pds.telempiel.gay | No | 0.4.5006 |
 | ❌ pds.tellinq.dev | No | 0.4.5051 |
 | ✅ pds.tentacle.expert | No | 0.4.138 |
 | ✅ pds.terhofte.net | No | 0.4.5049 |
 | ✅ pds.terranul.dev | No | 0.4.193 |
-| ✅ pds.terrisbecker.com | No | 0.4.6000 |
+| ✅ pds.terrisbecker.com | No | 0.4.7001 |
 | ✅ pds.tessera.at | No | 0.1.71 |
 | ✅ pds.tesserakt.dev | No | 0.4.5037 |
 | ✅ pds.test.atvoto.ch | No | 0.4.5049 |
-| ✅ pds.tezoscommons.org | No | 0.4.6000 |
-| ✅ pds.tgirl.cloud | No | 0.4.6000 |
-| ✅ pds.thalheim.io | No | 0.4.6000 |
-| ✅ pds.thatonegeekguy.com | No | 0.4.6000 |
+| ✅ pds.tezoscommons.org | No | 0.4.7001 |
+| ✅ pds.tgirl.cloud | No | 0.4.5069 |
+| ✅ pds.thalheim.io | No | 0.4.5069 |
+| ✅ pds.thatonegeekguy.com | No | 0.4.7001 |
 | ✅ pds.theblueai.org | Yes | 0.4.5034 |
 | ✅ pds.thefishing.dev | No | 0.4.193 |
 | ✅ pds.thepurdys.online | No | tranquil 0.9.1 |
-| ✅ pds.therewasrain.com | No | 0.4.6000 |
+| ✅ pds.therewasrain.com | No | 0.4.7001 |
 | ✅ pds.theroguedungeon.org | No | tranquil 0.6.6 |
 | ✅ pds.thesoul.farm | No | 0.4.5027 |
+| ✅ pds.thevoid.cafe | No | tranquil 0.10.0 |
 | ✅ pds.thewestwoods.us | No | tranquil 0.6.5 |
 | ✅ pds.thewordnerd.info | No | tranquil 0.10.0 |
-| ✅ pds.thomas.camp | No | 0.4.6000 |
+| ✅ pds.thomas.camp | No | 0.4.7001 |
 | ✅ pds.thomasprojects.net | No | 0.4.5051 |
 | ❌ pds.thoriumsim.com | No | ??? |
 | ✅ pds.thororen.com | No | 0.4.5034 |
 | ✅ pds.tibor.sh | No | 0.4.5065 |
-| ✅ pds.tidyverse.me | No | 0.4.6000 |
+| ✅ pds.tidyverse.me | No | 0.4.7001 |
 | ✅ pds.tijarist.xyz | No | 0.4.5034 |
 | ✅ pds.tijs.org | No | 0.4.6000 |
 | ✅ pds.timburga.social | No | 0.4.7001 |
 | ✅ pds.timingliu.org | No | 0.4.5034 |
-| ✅ pds.timjefferson.info | No | 0.4.6000 |
+| ✅ pds.timjefferson.info | No | 0.4.7001 |
 | ✅ pds.timju.li | No | 0.4.6000 |
 | ✅ pds.timka.win | No | 0.4.6000 |
 | ✅ pds.timnsky.com | No | 0.4.6000 |
 | ✅ pds.timofey.sh | No | tranquil 0.10.0 |
-| ✅ pds.timtrautmann.com | No | 0.4.6000 |
-| ✅ pds.tinkelenberg.com | No | 0.4.6000 |
-| ✅ pds.tknszk.moi | No | 0.4.6000 |
-| ✅ pds.tldl.pro | No | 0.4.6000 |
-| ✅ pds.tmengis.dev | No | 0.4.6000 |
-| ✅ pds.toasty.zone | No | 0.4.6000 |
+| ✅ pds.timtrautmann.com | No | 0.4.7001 |
+| ✅ pds.tinkelenberg.com | No | 0.4.7001 |
+| ✅ pds.tknszk.moi | No | 0.4.7001 |
+| ✅ pds.tldl.pro | No | 0.4.7001 |
+| ❌ pds.tmbarrett.xyz | No | ??? |
+| ✅ pds.tmengis.dev | No | 0.4.7001 |
+| ✅ pds.toasty.zone | No | 0.4.7001 |
+| ✅ pds.toby.sh | No | cocoon v0.16.1-0.20261215150900-38a47e284866 |
 | ✅ pds.toecial.com | No | 0.4.5046 |
 | ✅ pds.tokyonight.city | No | tranquil 0.9.1 |
 | ✅ pds.tombl.net | No | tranquil 0.10.0 |
 | ✅ pds.tomkahe.com | No | 0.4.6000 |
 | ✅ pds.tomkoreny.com | No | 0.4.5069 |
-| ✅ pds.tomo-x.win | No | 0.4.6000 |
-| ✅ pds.tonyc.org | No | 0.4.6000 |
-| ✅ pds.tophhie.cloud | No | 0.4.6000 |
+| ✅ pds.tomo-x.win | No | 0.4.7001 |
+| ✅ pds.tonyc.org | No | 0.4.7001 |
+| ✅ pds.tophhie.cloud | No | 0.4.7001 |
 | ✅ pds.touchfluffytail.club | No | tranquil 0.7.1 |
 | ✅ pds.touchgrass.network | Yes | 0.5.32 |
-| ✅ pds.tracklist.diy | No | 0.4.6000 |
+| ✅ pds.tracklist.diy | No | 0.4.7001 |
 | ✅ pds.trainers.gg | No | 0.4.219 |
-| ✅ pds.transparencia.tech | No | 0.4.6000 |
-| ✅ pds.tranvender.net | No | 0.4.6000 |
+| ✅ pds.transparencia.tech | No | 0.4.7001 |
+| ✅ pds.tranvender.net | No | 0.4.7001 |
 | ✅ pds.trebaxis.net | No | tranquil 0.8.0 |
 | ✅ pds.trevorblackman.dev | No | 0.4.5069 |
 | ✅ pds.treybastian.com | No | 0.4.6000 |
 | ✅ pds.triarcio.sh | No | 0.4.193 |
 | ✅ pds.tributaries.digital | No | 0.4.5069 |
-| ✅ pds.trickylabyrinth.xyz | No | 0.4.6000 |
-| ✅ pds.triominion.com | No | 0.4.6000 |
-| ✅ pds.troy0820.dev | No | 0.4.6000 |
+| ✅ pds.trickylabyrinth.xyz | No | 0.4.7001 |
+| ✅ pds.triominion.com | No | 0.4.7001 |
+| ✅ pds.troy0820.dev | No | 0.4.7001 |
 | ❌ pds.trump.com | No | ??? |
-| ✅ pds.tsepa.net | No | 0.4.6000 |
+| ✅ pds.tsepa.net | No | 0.4.7001 |
 | ✅ pds.tty.garden | No | 0.4.5051 |
 | ✅ pds.turta.us | No | 0.4.7001 |
 | ✅ pds.tuttipazzi.cyou | No | 0.4.6000 |
@@ -3982,17 +3898,19 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.unravel.fyi | No | 0.7.1 |
 | ✅ pds.untilde.co | No | 0.4.182 |
 | ✅ pds.untone.uk | No | 0.4.158 |
-| ✅ pds.upcloud.world | No | 0.4.6000 |
+| ✅ pds.upcloud.world | No | 0.4.7001 |
 | ✅ pds.uprph.dev | No | 0.4.6000 |
 | ✅ pds.upstate.pub | No | 0.4.6000 |
-| ✅ pds.urls.loan | No | 0.4.6000 |
+| ✅ pds.urls.loan | No | 0.4.7001 |
 | ✅ pds.ursalabs.dev | No | 0.4.5051 |
-| ✅ pds.usaa.ma | Yes | 0.4.6000 |
+| ✅ pds.usaa.ma | Yes | 0.4.7001 |
 | ✅ pds.usaya.de | No | 0.4.5051 |
 | ✅ pds.uselovelace.com | No | 0.7.0 |
 | ✅ pds.usemaia.app | No | 0.4.5009 |
-| ✅ pds.usounds.work | No | 0.4.6000 |
+| ✅ pds.usounds.work | No | 0.4.7001 |
 | ✅ pds.uzaaft.me | Yes | cirrus 0.13.0 |
+| ✅ pds.va3ndf.com | No | 0.4.7001 |
+| ✅ pds.valence.onl | No | 0.4.7001 |
 | ✅ pds.valentine.zip | No | 0.4.6000 |
 | ✅ pds.valuableslide.gmbh | No | 0.4.5027 |
 | ✅ pds.valuelab.app | No | tranquil 0.8.0 |
@@ -4004,52 +3922,52 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.vcsjones.dev | No | 0.4.193 |
 | ❌ pds.vedaru.cn | No | ??? |
 | ✅ pds.vegum.no | No | tranquil 0.6.5 |
-| ✅ pds.velvetshadow.fr | No | 0.4.6000 |
+| ✅ pds.velvetshadow.fr | No | 0.4.7001 |
 | ✅ pds.verifiedletters.com | Yes | 0.4.5065 |
 | ✅ pds.verifikasjon.demokratiloftet.no | No | 0.4.5037 |
 | ✅ pds.verveline.de | No | 0.4.5046 |
-| ✅ pds.vhbelvadi.com | No | 0.4.6000 |
+| ✅ pds.vhbelvadi.com | No | 0.4.7001 |
 | ✅ pds.vidur.dev | No | 0.4.5065 |
 | ✅ pds.vincentfalconi.com | No | 0.4.6000 |
 | ✅ pds.vinflash.com | No | 0.4.5049 |
-| ✅ pds.violetic.gay | No | 0.4.6000 |
+| ✅ pds.violetic.gay | No | 0.4.7001 |
 | ✅ pds.vipde.f5.si | No | 0.4.5037 |
-| ✅ pds.viskoe.com | No | 0.4.6000 |
+| ✅ pds.viskoe.com | No | 0.4.7001 |
 | ✅ pds.vixen.computer | No | 0.4.5027 |
 | ✅ pds.vmohammad.dev | No | tranquil 0.9.1 |
-| ✅ pds.vodkeo.com | No | 0.4.6000 |
+| ✅ pds.vodkeo.com | No | 0.4.7001 |
 | ✅ pds.voidarc.co.uk | No | tranquil 0.10.0 |
 | ✅ pds.votemap.eu | No | 0.4.5034 |
-| ✅ pds.voxcrowd.app | Yes | 0.4.6000 |
+| ✅ pds.voxcrowd.app | Yes | 0.4.7001 |
 | ✅ pds.vriska.dev | No | 0.4.193 |
-| ✅ pds.vrn.im | No | 0.4.6000 |
+| ❌ pds.vrn.im | No | 0.4.6000 |
 | ✅ pds.vrypan.net | Yes | robby/v0.4.0 |
-| ✅ pds.vspomnit.work | No | 0.4.6000 |
+| ✅ pds.vspomnit.work | No | 0.4.7001 |
 | ✅ pds.vublox.com | No | 0.5.40 |
 | ✅ pds.vulpe.systems | No | tranquil 0.10.0 |
 | ✅ pds.vvill.dev | No | tranquil 0.6.6 |
-| ✅ pds.waffle.casa | No | 0.4.6000 |
+| ✅ pds.waffle.casa | No | 0.4.7001 |
 | ✅ pds.wales | No | tranquil 0.10.0 |
-| ✅ pds.walker.cafe | No | 0.4.6000 |
+| ✅ pds.walker.cafe | No | 0.4.7001 |
 | ✅ pds.wamellow.com | No | cocoon b51c513 |
 | ✅ pds.wasson.io | No | 0.4.5009 |
 | ✅ pds.wasthatzero.net | No | 0.4.182 |
-| ✅ pds.watch-tower.net | No | 0.4.6000 |
+| ✅ pds.watch-tower.net | No | 0.4.7001 |
 | ✅ pds.watsonlabs.net | No | 0.4.6000 |
 | ✅ pds.weat.media | No | 0.4.5051 |
 | ✅ pds.weee.ee | No | 0.4.6000 |
 | ✅ pds.weindl.biz | No | 0.4.5051 |
 | ✅ pds.wetheredge.com | No | 0.4.5051 |
 | ✅ pds.wfdoujin.com | No | 0.4.5034 |
-| ✅ pds.wforwumbo.net | No | 0.4.6000 |
+| ✅ pds.wforwumbo.net | No | 0.4.7001 |
 | ✅ pds.whack.dev | No | 0.4.5009 |
 | ✅ pds.whip.rest | No | 0.4.6000 |
 | ✅ pds.whnc.me | No | 0.4.6000 |
 | ✅ pds.wibblywobbly.org | No | tranquil 0.7.1 |
-| ✅ pds.wickd.xyz | No | 0.4.6000 |
+| ✅ pds.wickd.xyz | No | 0.4.7001 |
 | ✅ pds.wilburn.lol | No | 0.4.5046 |
-| ✅ pds.williamhazard.co | No | 0.4.6000 |
-| ✅ pds.williampuckering.com | No | 0.4.6000 |
+| ✅ pds.williamhazard.co | No | 0.4.7001 |
+| ✅ pds.williampuckering.com | No | 0.4.7001 |
 | ✅ pds.wingzord.be | No | 0.4.5051 |
 | ✅ pds.wiro.world | No | 0.4.5051 |
 | ✅ pds.wisp.family | No | 0.4.5027 |
@@ -4068,13 +3986,13 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.wuff.sh | No | 0.4.5051 |
 | ✅ pds.wyvern.rip | No | 0.4.6000 |
 | ✅ pds.wzrdz.cool | No | 0.4.5034 |
-| ✅ pds.x0f.nl | No | 0.4.6000 |
+| ✅ pds.x0f.nl | No | 0.4.7001 |
 | ✅ pds.xaiya.dev | No | tranquil 0.10.0 |
 | ✅ pds.xan.zone | No | tranquil 0.10.0 |
-| ✅ pds.xayah.net | No | 0.4.6000 |
-| ✅ pds.xcvr.org | No | 0.4.6000 |
+| ✅ pds.xayah.net | No | 0.4.7001 |
+| ✅ pds.xcvr.org | No | 0.4.7001 |
 | ✅ pds.xenolandscapes.com | Yes | tranquil 0.7.1 |
-| ✅ pds.xn--k9j.net | No | 0.4.6000 |
+| ✅ pds.xn--k9j.net | No | 0.4.7001 |
 | ✅ pds.xo.social | No | 0.4.5051 |
 | ✅ pds.xophoros.com | No | 0.4.7001 |
 | ✅ pds.xorwyrm.sh | No | 0.4.5051 |
@@ -4085,20 +4003,20 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.yfrit.social | No | 0.4.5069 |
 | ✅ pds.yiik.ing | No | 0.4.5044 |
 | ✅ pds.yote.sh | No | tranquil 0.9.1 |
-| ✅ pds.ypak.co | No | 0.4.6000 |
+| ✅ pds.ypak.co | No | 0.4.7001 |
 | ✅ pds.ysaito.win | No | 0.4.6000 |
 | ✅ pds.yuki46.net | No | 0.4.6000 |
 | ✅ pds.yuni.city | No | 0.4.5051 |
 | ✅ pds.zat.dev | No | zds 0.29.4 |
-| ✅ pds.zat4.com | No | 0.4.6000 |
-| ✅ pds.zccx.net | No | 0.4.6000 |
+| ✅ pds.zat4.com | No | 0.4.7001 |
+| ✅ pds.zccx.net | No | 0.4.7001 |
 | ✅ pds.zelk.space | No | 0.4.6000 |
 | ✅ pds.zem.fi | No | 0.4.5034 |
-| ✅ pds.zenchant.live | No | 0.4.6000 |
+| ✅ pds.zenchant.live | No | 0.4.7001 |
 | ✅ pds.zenmaya.xyz | No | 0.4.6000 |
 | ✅ pds.zerocanary.com | No | 0.4.5049 |
 | ✅ pds.zetaphor.com | No | 0.4.6000 |
-| ❌ pds.zezura.xyz | No | tranquil 0.10.0 |
+| ✅ pds.zezura.xyz | No | tranquil 0.10.0 |
 | ❌ pds.zhaochunqi.com | No | 0.4.6000 |
 | ✅ pds.zidhuss.tech | No | 0.4.5051 |
 | ✅ pds.zimbatm.com | No | 0.4.5037 |
@@ -4108,21 +4026,21 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds.zkbom.com | No | 0.4.5049 |
 | ✅ pds.znsk.ca | No | 0.4.6000 |
 | ✅ pds.zoeys.cloud | No | 0.4.6000 |
-| ✅ pds.zoned.be | No | 0.4.6000 |
+| ✅ pds.zoned.be | No | 0.4.7001 |
 | ✅ pds.ztg.sh | No | ztg-cirrus 0.1.0 |
 | ✅ pds02.dnproto.com | No | dnproto 71a263f |
 | ✅ pds06.rustproto.com | No | rustproto ac14ec7 |
 | ✅ pds07.rustproto.com | No | rustproto ac14ec7 |
 | ✅ pds1-us-west-host.solidar.network | No | 0.4.218 |
 | ✅ pds1.angelo.systems | No | tranquil 0.10.0 |
-| ✅ pds1.bsky.owu.one | No | 0.4.6000 |
+| ✅ pds1.bsky.owu.one | No | 0.4.7001 |
 | ✅ pds1.host.atmo.social | No | 0.4.6000 |
 | ❌ pds1.host.snowglobe.blue | No | 0.4.6000 |
 | ✅ pds1.lab.raakode.dk | No | 0.6.1 |
 | ✅ pds1.lilingyi-awa.top | No | 0.4.5051 |
-| ✅ pds1.mikemerritt.xyz | No | 0.4.6000 |
-| ✅ pds1.north-aster.dev | No | 0.4.6000 |
-| ✅ pds1.podping.at | No | 0.4.6000 |
+| ✅ pds1.mikemerritt.xyz | No | 0.4.7001 |
+| ✅ pds1.north-aster.dev | No | 0.4.7001 |
+| ✅ pds1.podping.at | No | 0.4.7001 |
 | ✅ pds1.rx-sns-dev.uk | No | 0.1.0 |
 | ✅ pds1.rx-sns.net | No | 0.1.0 |
 | ✅ pds1.rx-social.net | No | 0.1.0 |
@@ -4151,26 +4069,25 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pds2.accio.blue | No | ??? |
 | ✅ pds2.bun.how | No | 0.4.5034 |
 | ✅ pds2.december.rsky.dev | No | 1.16.0 |
-| ✅ pds2.dolciss.net | No | 0.4.6000 |
+| ✅ pds2.dolciss.net | No | 0.4.7001 |
 | ❌ pds2.jaystevens.me | No | 0.4.5051 |
 | ✅ pds2.kocharin.art | Yes | ??? |
 | ✅ pds2.lab.raakode.dk | No | 0.6.1 |
 | ✅ pds2.lilingyi-awa.top | No | 0.4.5051 |
 | ✅ pds2.mkizka.dev | No | 0.5.29 |
-| ✅ pds2.pds-spike.wayid.ai | Yes | 0.4.6000 |
-| ✅ pds2.podping.at | No | 0.4.6000 |
-| ✅ pds2.rougebordeaux.xyz | No | 0.4.6000 |
+| ✅ pds2.pds-spike.wayid.ai | Yes | 0.4.7001 |
+| ✅ pds2.podping.at | No | 0.4.7001 |
+| ✅ pds2.rougebordeaux.xyz | No | 0.4.7001 |
 | ✅ pds2.rx-sns-dev.uk | No | 0.1.0 |
 | ✅ pds2.rx-sns.net | No | 0.1.0 |
 | ✅ pds2.rx-social.net | No | 0.1.0 |
-| ✅ pds2.smallbury.social | No | 0.4.6000 |
+| ✅ pds2.smallbury.social | No | 0.4.7001 |
 | ✅ pds2.social.clipsymphony.com | No | ??? |
 | ✅ pds2.soverth.blue | No | 0.4.6000 |
 | ✅ pds2.toecial.com | No | 0.4.5046 |
 | ✅ pds20.rx-sns.net | No | 0.1.0 |
 | ✅ pds20.rx-social.net | No | 0.1.0 |
 | ❌ pds3.520212.xyz | No | ??? |
-| ❌ pds3.accio.blue | No | ??? |
 | ✅ pds3.bun.how | No | tranquil 0.10.0 |
 | ✅ pds3.jaystevens.me | No | 0.4.6000 |
 | ✅ pds3.rx-sns-dev.uk | No | 0.1.0 |
@@ -4193,91 +4110,87 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ pdsingletary.protobase.at | No | 0.4.6000 |
 | ❌ pdsr10.wtlq0w.dnslog.cn | No | ??? |
 | ❌ pdsuniq7.wtlq0w.dnslog.cn | No | ??? |
-| ✅ peaceypea.net | No | 0.4.6000 |
+| ✅ peaceypea.net | No | 0.4.7001 |
 | ✅ peers.social | Yes | ??? |
-| ❌ pegasus.bas.sh | No | pegasus 95bb2c2 |
-| ✅ penguinowl.dev | No | 0.4.6000 |
-| ✅ peopleandplanet.id | Yes | 0.4.6000 |
+| ✅ pegasus.bas.sh | No | pegasus 95bb2c2 |
+| ✅ penguinowl.dev | No | 0.4.7001 |
+| ✅ peopleandplanet.id | Yes | 0.4.7001 |
 | ✅ persona.spirallex.com | Yes | ??? |
 | ❌ personal-computer.catsnacks.hosted.agave.technology | No | ??? |
 | ✅ petitl.fr | No | 0.4.5027 |
 | ✅ petrichor.wtf | No | cocoon v0.11.4-p1101-fc75a94 |
 | ✅ philtz.co | No | 0.4.6000 |
-| ✅ phl.sh | No | 0.4.6000 |
+| ✅ phl.sh | No | 0.4.7001 |
 | ✅ phlogiston.social | No | 0.4.5037 |
-| ✅ phobosnet.uk | No | 0.4.6000 |
-| ✅ phoozle.com | No | 0.4.6000 |
+| ✅ phobosnet.uk | No | 0.4.7001 |
+| ✅ phoozle.com | No | 0.4.7001 |
 | ✅ pi.equals.3.141592653589793.ru | No | 0.4.6000 |
 | ✅ pierre.slowte.ch | No | 0.4.5049 |
 | ✅ pimaker.at | No | 0.4.67 |
 | ✅ pisces.merklehost.xyz | No | 0.4.5007 |
-| ✅ pizzasox.com | No | 0.4.6000 |
+| ✅ pizzasox.com | No | 0.4.7001 |
 | ❌ placed-caring-administered-postage.trycloudflare.com | No | ??? |
 | ✅ planetary.defense.system.functional.technology | No | 0.4.5049 |
 | ✅ plantroon.com | No | 0.4.219 |
-| ❌ platform.techne.computer | No | ??? |
-| ❌ plc.directory | No | ??? |
-| ✅ pleasant.rest | No | 0.4.6000 |
+| ✅ pleasant.rest | No | 0.4.7001 |
 | ✅ pleiadian.xsns.jp | No | 0.4.5069 |
-| ✅ plumbob.social | No | 0.4.6000 |
-| ✅ plutus.tylerwhitney.com | No | 0.4.6000 |
-| ✅ pmallen.xyz | No | 0.4.6000 |
-| ✅ poasters.top | No | 0.4.6000 |
+| ✅ plumbob.social | No | 0.4.7001 |
+| ✅ plutus.tylerwhitney.com | No | 0.4.7001 |
+| ✅ pmallen.xyz | No | 0.4.7001 |
+| ✅ poasters.top | No | 0.4.7001 |
 | ❌ pod-backend-staging-ab77a5f7.up.railway.app | No | ??? |
-| ✅ pod.exppad.com | No | 0.4.6000 |
+| ✅ pod.exppad.com | No | 0.4.7001 |
 | ✅ pods.farmpod.eu | No | custorium v0.9.1 |
-| ✅ poecoh.com | No | 0.4.6000 |
+| ❌ poecoh.com | No | 0.4.6000 |
 | ❌ poker-newton-seek-inherited.trycloudflare.com | No | ??? |
 | ✅ polarfox.app | No | 0.4.5009 |
 | ✅ polycule.social | No | ??? |
 | ✅ poosky.social | No | N/A |
-| ✅ porpoise-technologies.moe | No | 0.4.6000 |
+| ✅ porpoise-technologies.moe | No | 0.4.7001 |
 | ✅ post.asteria.technology | No | 0.4.5051 |
-| ✅ postcrypt-pds.net | No | 0.4.6000 |
+| ✅ postcrypt-pds.net | No | 0.4.7001 |
 | ✅ postgame-pbhk.protobase.at | No | 0.4.6000 |
-| ✅ postx.social | No | 0.4.6000 |
+| ✅ postx.social | No | 0.4.7001 |
 | ✅ prevter.me | No | 0.4.59 |
 | ✅ primula.my.id | No | 0.4.6000 |
 | ✅ prismalau.org | No | 0.4.6000 |
 | ❌ private-knot.starhaven.dev | No | ??? |
 | ❌ private.gainforest.id | No | 0.5.7-permissioned-data-c5962d7 |
-| ✅ privatepds.com | No | 0.4.6000 |
-| ✅ progressia1.app | No | 0.4.6000 |
-| ✅ proot.uk | No | 0.4.6000 |
+| ✅ privatepds.com | No | 0.4.7001 |
+| ✅ progressia1.app | No | 0.4.7001 |
+| ✅ proot.uk | No | 0.4.7001 |
 | ✅ prosa.bluetrix.com.br | No | 0.4.5065 |
 | ✅ proteinspill.com | No | 0.4.5069 |
-| ✅ proxblue.littlejeem.com | No | 0.4.6000 |
+| ✅ proxblue.littlejeem.com | No | 0.4.7001 |
 | ✅ psky.social | No | 0.4.6000 |
-| ✅ psrd.club | No | 0.4.6000 |
-| ✅ pubby.social | No | 0.4.6000 |
+| ✅ psrd.club | No | 0.4.7001 |
+| ✅ pubby.social | No | 0.4.7001 |
 | ✅ punk-cafe-pds.com | No | 0.5.49 |
 | ✅ puppydataserver.com | No | pegasus dev |
-| ✅ puppygirl.app | No | 0.4.6000 |
-| ✅ pups.lgbt | No | 0.4.6000 |
+| ✅ puppygirl.app | No | 0.4.7001 |
+| ✅ pups.lgbt | No | 0.4.7001 |
 | ✅ purpleskye.net | No | 0.4.193 |
 | ✅ purr.systems | No | boobies |
 | ✅ pushingbuddies.kralsei.stream | No | tranquil 0.9.1 |
 | ✅ pussy.fortnitehacks.download | No | 0.4.66 |
 | ✅ puter.group | No | tranquil 0.6.7 |
-| ✅ quarterbacks.day | No | 0.4.6000 |
+| ✅ quarterbacks.day | No | 0.4.7001 |
 | ✅ quietism.art | No | 0.4.5027 |
-| ✅ quilt.com.tw | No | 0.4.6000 |
-| ❌ qzqhx-45-197-4-6.free.pinggy.net | No | ??? |
-| ❌ r7x2k9.requestcatcher.com | No | ??? |
-| ✅ radiospork.com | No | 0.4.6000 |
+| ✅ quilt.com.tw | No | 0.4.7001 |
+| ✅ radiospork.com | No | 0.4.7001 |
 | ❌ radxa.rocksky.social | No | ??? |
-| ✅ rafu.social | No | 0.4.6000 |
-| ✅ rainbowgirl.moe | No | 0.4.6000 |
-| ✅ ramon-west.com | No | 0.4.6000 |
-| ✅ randoneering.dev | No | 0.4.6000 |
+| ✅ rafu.social | No | 0.4.7001 |
+| ✅ rainbowgirl.moe | No | 0.4.7001 |
+| ✅ ramon-west.com | No | 0.4.7001 |
+| ✅ randoneering.dev | No | 0.4.7001 |
 | ✅ rant.cafe | No | 0.4.138 |
 | ❌ raspberrypi3.rocksky.social | Yes | clojure-pds v0.1.0-dev |
 | ✅ raspberrypi4.rocksky.social | Yes | scala-pds 0.1.0-SNAPSHOT |
-| ✅ rat.mom | No | 0.4.6000 |
+| ✅ rat.mom | No | 0.4.7001 |
 | ✅ rbnhmr.me | No | 0.4.6000 |
-| ✅ rdbmax.xyz | No | 0.4.6000 |
+| ✅ rdbmax.xyz | No | 0.4.7001 |
 | ✅ redecapivara.social | No | 0.4.5009 |
-| ✅ redocean.one | No | 0.4.6000 |
+| ✅ redocean.one | No | 0.4.7001 |
 | ✅ ref.pds.blackstar.quest | Yes | 0.15.0-rc.4+ts1786736829 |
 | ✅ refpds.oyster.cafe | No | tranquil 0.10.0 |
 | ✅ relay.chrispardy.dev | No | 0.1.0 |
@@ -4288,14 +4201,14 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ retrodev.com | No | 0.4.74 |
 | ✅ reverie.house | No | 0.4.5046 |
 | ✅ rhein.social | No | 0.4.7001 |
-| ✅ ricardocosme.eu | No | 0.4.6000 |
+| ✅ ricardocosme.eu | No | 0.4.7001 |
 | ✅ rivnak-pds.net | No | 0.4.6000 |
 | ✅ rjm.ie | No | 0.4.6000 |
-| ✅ roadl.ing | No | 0.4.6000 |
-| ✅ rob365.social | No | 0.4.6000 |
+| ✅ roadl.ing | No | 0.4.7001 |
+| ✅ rob365.social | No | 0.4.7001 |
 | ✅ robkeys.info | No | 0.4.158 |
 | ✅ robmonline.net | No | N/A |
-| ✅ robottank.one | No | 0.5.65 |
+| ❌ robottank.one | No | 0.5.65 |
 | ✅ rocksky.social | Yes | 0.1.0 |
 | ✅ rook.host | No | ??? |
 | ✅ rookery-pds-py.nandithebull.workers.dev | Yes | ??? |
@@ -4305,47 +4218,47 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ rpg.actor | No | 0.4.6000 |
 | ✅ rsky.pds.nouveauprintemps.org | No | 1.15.3 |
 | ✅ ru.fuck.insure | No | tranquil 0.6.6 |
-| ✅ rubberskunk.de | No | 0.4.6000 |
+| ✅ rubberskunk.de | No | 0.4.7001 |
 | ✅ ruimoreira.uk | No | 0.4.193 |
 | ✅ rustle-pds.chat | No | 0.4.219 |
-| ✅ rvagc.social | No | 0.4.6000 |
+| ✅ rvagc.social | No | 0.4.7001 |
 | ✅ sad.ovh | No | millipds v0.0.6.dev24+gfaf0c36ba |
 | ✅ sakurasora.social | No | tranquil 0.6.7 |
-| ✅ salty.house | No | 0.4.6000 |
+| ✅ salty.house | No | 0.4.7001 |
 | ✅ salu51-pds.hf.space | Yes | 0.4.12 |
 | ✅ salu51-qqq.hf.space | Yes | 0.4.208 |
 | ✅ salu51-w.hf.space | Yes | N/A |
 | ✅ samb.al | No | tranquil 0.8.0 |
-| ✅ sameed.net | No | 0.4.6000 |
+| ✅ sameed.net | No | 0.4.7001 |
 | ✅ sanabria.social | No | 0.4.6000 |
 | ✅ sanae6.ca | No | 0.4.6000 |
 | ✅ sans-self.org | No | tranquil 0.6.7 |
 | ✅ santana.nyc | No | 0.4.5037 |
 | ✅ santisbon.me | No | 0.4.5049 |
 | ✅ sarcasticwolf.net | No | 0.5.59 |
-| ✅ sarchasm.social | No | 0.4.6000 |
+| ✅ sarchasm.social | No | 0.4.7001 |
 | ❌ sashimipi1.tail1ad0c.ts.net | No | ??? |
 | ✅ saturn.pds.bekanntefreunde.de | No | tranquil 0.6.7 |
-| ✅ scalehelix.net | No | 0.4.6000 |
-| ✅ scalytooth.metaflame.dev | No | 0.4.6000 |
+| ✅ scalehelix.net | No | 0.4.7001 |
+| ✅ scalytooth.metaflame.dev | No | 0.4.7001 |
 | ✅ scaryhairy.monster | No | 0.4.223 |
-| ✅ schabel.online | No | 0.4.6000 |
-| ✅ scios.network | No | 0.4.6000 |
+| ✅ schabel.online | No | 0.4.7001 |
+| ✅ scios.network | No | 0.4.7001 |
 | ✅ scketchzone.com | No | 0.4.7001 |
 | ✅ scodran.nl | No | 0.4.6000 |
 | ✅ sea.whims.io | No | 0.4.219 |
-| ✅ seaknot.studio | No | 0.4.6000 |
-| ✅ seblor.dev | No | 0.4.6000 |
+| ✅ seaknot.studio | No | 0.4.7001 |
+| ✅ seblor.dev | No | 0.4.7001 |
 | ❌ seeing-located-legitimate-listings.trycloudflare.com | No | ??? |
 | ✅ sefirah.dev | No | tranquil 0.7.1 |
 | ✅ seiran-beta.org | Yes | ??? |
 | ❌ seiran.lab.okin-jp.net | No | ??? |
 | ✅ seiran.org | Yes | ??? |
-| ✅ selfhosted.social | Yes | 0.4.6000 |
+| ✅ selfhosted.social | Yes | 0.4.7001 |
 | ✅ seniordriver.au | Yes | ??? |
 | ✅ sequeste.red | No | tranquil 0.7.1 |
-| ✅ seranok.cyou | No | 0.4.6000 |
-| ✅ sergej.social | No | 0.4.6000 |
+| ✅ seranok.cyou | No | 0.4.7001 |
+| ✅ sergej.social | No | 0.4.7001 |
 | ✅ serverless.social | Yes | ??? |
 | ✅ seshat.iscah.dev | Yes | cirrus 0.19.0 |
 | ❌ seventhly-untasted-kitty.ngrok-free.dev | No | ??? |
@@ -4354,104 +4267,104 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ sf-m9-c586a88a44a4-a.mergesort.social | No | ??? |
 | ❌ sf-m9-c586a88a44a4-b.mergesort.social | No | ??? |
 | ✅ sfe.blue | No | 0.4.7001 |
-| ✅ shadowmos.es | No | 0.4.6000 |
-| ✅ shapalo.com | No | 0.4.6000 |
+| ✅ shadowmos.es | No | 0.4.7001 |
+| ✅ shapalo.com | No | 0.4.7001 |
 | ✅ sharkgirl.pet | No | 0.6.1 |
-| ✅ shimaenaga.veryroundbird.house | No | 0.4.6000 |
-| ✅ shortform.me | No | 0.4.6000 |
+| ✅ shimaenaga.veryroundbird.house | No | 0.4.7001 |
+| ✅ shortform.me | No | 0.4.7001 |
 | ✅ shutup.jp | No | ??? |
 | ✅ si46.homes | No | 0.5.52 |
 | ✅ si46.shop | No | 0.5.52 |
 | ✅ sidaravicius.com | No | 0.4.158 |
-| ✅ sif.io | No | 0.4.6000 |
+| ✅ sif.io | No | 0.4.7001 |
 | ✅ silfversward.se | No | 0.4.6000 |
-| ✅ sillysally.lol | Yes | 0.4.6000 |
-| ✅ silverhand.cc | No | 0.4.6000 |
+| ✅ sillysally.lol | Yes | 0.4.7001 |
+| ✅ silverhand.cc | No | 0.4.7001 |
 | ✅ silvexen.org | No | 0.4.5026 |
 | ✅ simonian.social | No | 0.4.5065 |
-| ✅ simulationdevs.com | No | 0.4.6000 |
+| ✅ simulationdevs.com | No | 0.4.7001 |
 | ✅ skeetcentral.com | No | 0.4.6000 |
-| ✅ skeleton.rodeo | No | 0.4.6000 |
+| ✅ skeleton.rodeo | No | 0.4.7001 |
 | ✅ skep.es | No | 0.4.5009 |
 | ✅ skies.fromouter.space | No | 0.4.6000 |
-| ✅ skril.la | No | 0.4.6000 |
-| ✅ sky.11.surf | No | 0.4.6000 |
+| ✅ skril.la | No | 0.4.7001 |
+| ✅ sky.11.surf | No | 0.4.7001 |
 | ✅ sky.agentmarts.com | No | ??? |
-| ✅ sky.clonne.site | No | 0.4.6000 |
+| ✅ sky.clonne.site | No | 0.4.7001 |
 | ✅ sky.ewnetworks.eu | No | 0.4.7001 |
-| ✅ sky.f20cd2.sh | No | 0.4.6000 |
-| ✅ sky.faithcollapsing.com | No | 0.4.6000 |
+| ✅ sky.f20cd2.sh | No | 0.4.7001 |
+| ✅ sky.faithcollapsing.com | No | 0.4.7001 |
 | ✅ sky.funk.net | No | 0.4.5051 |
 | ✅ sky.interfree.ca | No | N/A |
 | ✅ sky.kaban.sh | No | 0.4.5069 |
-| ✅ sky.lain.is | No | 0.4.6000 |
-| ✅ sky.lalafell.org | No | 0.4.6000 |
+| ✅ sky.lain.is | No | 0.4.7001 |
+| ✅ sky.lalafell.org | No | 0.4.7001 |
 | ✅ sky.mattstrapp.net | No | 0.4.7001 |
 | ✅ sky.meeovicms.com | No | 0.4.5027 |
-| ✅ sky.nevrosvn.com | No | 0.4.6000 |
+| ✅ sky.nevrosvn.com | No | 0.4.7001 |
 | ✅ sky.orz.uno | No | 0.4.5069 |
-| ✅ sky.oxo.hk | No | 0.4.6000 |
+| ✅ sky.oxo.hk | No | 0.4.7001 |
 | ✅ sky.publishdigital.com | No | 0.4.5043 |
-| ✅ sky.ronyn.cx | No | 0.4.6000 |
-| ✅ sky.see.micenest.xyz | No | 0.4.6000 |
+| ✅ sky.ronyn.cx | No | 0.4.7001 |
+| ✅ sky.see.micenest.xyz | No | 0.4.7001 |
 | ✅ sky.skulldogged.dev | No | 0.4.5051 |
-| ✅ sky.sneaka.lol | No | 0.5.60 |
+| ❌ sky.sneaka.lol | No | 0.5.60 |
 | ✅ sky2.agentmarts.com | No | ??? |
-| ✅ skyblue.cc | No | 0.4.6000 |
-| ✅ skyfurs.social | No | 0.4.6000 |
-| ✅ skymate.social | No | 0.4.6000 |
+| ✅ skyblue.cc | No | 0.4.7001 |
+| ✅ skyfurs.social | No | 0.4.7001 |
+| ✅ skymate.social | No | 0.4.7001 |
 | ✅ slama.dev | No | 0.4.169 |
 | ✅ slashd0t.com | No | 0.4.5069 |
 | ✅ slothbucks.social | No | N/A |
 | ✅ smial.at | No | v0.1.16-71422f70 |
-| ✅ snag.eu-central.yakka.network | No | 0.4.6000 |
+| ✅ snag.eu-central.yakka.network | No | 0.4.7001 |
 | ✅ snrd.social | Yes | 0.4.5034 |
 | ✅ sns.kampidh.com | No | 0.4.5051 |
-| ✅ sns.limelee.xyz | No | 0.4.6000 |
-| ✅ soaringfox.social | No | 0.4.6000 |
-| ✅ soc.exquant.com | No | 0.4.6000 |
-| ✅ social-hell.uk | No | 0.4.6000 |
-| ✅ social-list.com | No | 0.4.6000 |
+| ✅ sns.limelee.xyz | No | 0.4.7001 |
+| ✅ soaringfox.social | No | 0.4.7001 |
+| ✅ soc.exquant.com | No | 0.4.7001 |
+| ✅ social-hell.uk | No | 0.4.7001 |
+| ✅ social-list.com | No | 0.4.7001 |
 | ✅ social.adadoai.com | No | 0.4.5027 |
 | ✅ social.adkins.coffee | No | 0.4.6000 |
-| ✅ social.benedetta.com.br | No | 0.4.6000 |
+| ✅ social.benedetta.com.br | No | 0.4.7001 |
 | ❌ social.commonwires.com | No | ??? |
 | ✅ social.computercodeblue.com | No | 0.4.193 |
 | ✅ social.corviform.gay | No | tranquil 0.10.0 |
 | ✅ social.costbit.lol | No | 0.4.5065 |
 | ✅ social.dcron.in | No | 0.4.7001 |
-| ✅ social.dnix.de | No | 0.4.6000 |
-| ✅ social.egair.eu | No | 0.4.6000 |
-| ✅ social.eginfracloud.uk | No | 0.4.6000 |
+| ✅ social.dnix.de | No | 0.4.7001 |
+| ✅ social.egair.eu | No | 0.4.7001 |
+| ✅ social.eginfracloud.uk | No | 0.4.7001 |
 | ✅ social.eusv.net | No | 0.4.5001 |
 | ✅ social.eyevinn.technology | No | 0.4.67 |
 | ✅ social.farrant.me | No | 0.4.6000 |
 | ✅ social.gabelschnabel.de | No | 0.4.7001 |
 | ✅ social.german-noob.win | No | 0.4.5027 |
-| ✅ social.gmg.io | No | 0.4.6000 |
-| ✅ social.graver.app | No | 0.4.6000 |
+| ✅ social.gmg.io | No | 0.4.7001 |
+| ✅ social.graver.app | No | 0.4.7001 |
 | ✅ social.groovyverse.com | Yes | 0.4.5051 |
 | ✅ social.hannes-software.com | No | 0.5.66 |
 | ✅ social.hcpt.fr | No | 0.4.5069 |
 | ✅ social.ilkka.dev | No | 0.4.5009 |
-| ✅ social.jkei.club | No | 0.4.6000 |
+| ✅ social.jkei.club | No | 0.4.7001 |
 | ✅ social.kemonos.net | No | 0.4.6000 |
 | ✅ social.kolivri.fr | No | 0.4.5051 |
 | ✅ social.l3x.in | No | 0.4.7001 |
 | ✅ social.ladas552.me | No | tranquil 0.7.1 |
-| ✅ social.lalaluna.me | No | 0.4.6000 |
+| ✅ social.lalaluna.me | No | 0.4.7001 |
 | ❌ social.mztski-zhk.cc | No | 0.4.6000 |
-| ✅ social.pcpulse.us | No | 0.4.6000 |
+| ✅ social.pcpulse.us | No | 0.4.7001 |
 | ✅ social.remotesec.io | No | 0.4.208 |
 | ❌ social.rtp.pt | No | 0.4.6000 |
 | ✅ social.scolasti.co | No | 0.4.5009 |
 | ✅ social.shypan.st | No | 1.5.1+0f57955 |
-| ✅ social.sillytune.space | No | 0.4.6000 |
-| ✅ social.sunkcost.dev | No | 0.4.6000 |
+| ✅ social.sillytune.space | No | 0.4.7001 |
+| ✅ social.sunkcost.dev | No | 0.4.7001 |
 | ✅ social.tairum.com | No | 0.4.6000 |
-| ✅ social.venari.cloud | No | 0.4.5069 |
+| ✅ social.venari.cloud | No | 0.4.7001 |
 | ✅ social.w3bs.org | No | 0.4.5037 |
-| ✅ social.wiredcloud.xyz | No | 0.4.6000 |
+| ✅ social.wiredcloud.xyz | No | 0.4.7001 |
 | ✅ social.wtfos.me | Yes | 0.4.5046 |
 | ❌ social.xn--schchner-2za.de | No | ??? |
 | ✅ social.yeti-factory.org | No | 0.4.7001 |
@@ -4461,8 +4374,8 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ socl.is | No | 0.4.39 |
 | ❌ sophiah.gay | No | ??? |
 | ✅ sora.minkalia.city | No | 0.4.6000 |
-| ✅ southsiderva.social | No | 0.4.6000 |
-| ✅ sowedu.net | No | 0.4.6000 |
+| ✅ southsiderva.social | No | 0.4.7001 |
+| ✅ sowedu.net | No | 0.4.7001 |
 | ✅ spaces-alpha.atproto.ooo | No | 0.5.62 |
 | ✅ spaces-alpha.fellas.club | No | 0.5.62 |
 | ✅ spaces-lab.tessera.at | No | 0.4.6000 |
@@ -4473,9 +4386,9 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ spaces.umbrae.tools | No | ??? |
 | ✅ spap.cloud | No | 0.4.74 |
 | ✅ sparknexus.tech | Yes | 0.4.5009 |
-| ✅ spazure.codes | No | 0.4.6000 |
+| ✅ spazure.codes | No | 0.4.7001 |
 | ✅ spd.smokepowered.com | No | 0.4.193 |
-| ✅ sphereconnective.info | No | 0.4.6000 |
+| ✅ sphereconnective.info | No | 0.4.7001 |
 | ✅ sqpds.com | No | 0.4.5034 |
 | ✅ squi.dev | No | tranquil 0.9.1 |
 | ✅ squirrel.engineering | No | 0.4.6000 |
@@ -4485,21 +4398,22 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ staging-pds.familiar.at | No | 0.4.5046 |
 | ❌ staging-pds.ohmmmm.com | No | 0.5.34 |
 | ✅ staging.caaqil.so | No | 0.4.5051 |
+| ❌ staging.pdsaas.xyz | No | ??? |
 | ❌ staging.seniordriver.au | No | ??? |
 | ✅ staging.unset.ac | No | 0.4.6000 |
 | ✅ staging.vst.gg | No | 0.4.5055 |
-| ✅ starburst.social | No | 0.4.6000 |
-| ✅ stargazer.protobase.at | No | 0.4.6000 |
-| ✅ starpalace.us | No | 0.4.6000 |
-| ✅ stasisb.org | No | 0.4.6000 |
-| ✅ steamboat.social | No | 0.4.6000 |
+| ✅ starburst.social | No | 0.4.7001 |
+| ✅ stargazer.protobase.at | No | 0.4.7001 |
+| ✅ starpalace.us | No | 0.4.7001 |
+| ✅ stasisb.org | No | 0.4.7001 |
+| ✅ steamboat.social | No | 0.4.7001 |
 | ✅ steelgrim.com | No | 0.4.74 |
-| ✅ steffl.social | No | 0.4.6000 |
-| ✅ stevebate.social | No | 0.4.6000 |
-| ✅ straypixel.ca | No | 0.4.6000 |
+| ✅ steffl.social | No | 0.4.7001 |
+| ✅ stevebate.social | No | 0.4.7001 |
+| ✅ straypixel.ca | No | 0.4.7001 |
 | ✅ streamplace.com | No | 1.5.1+530b3c8 |
-| ✅ studiocms.social | No | 0.4.6000 |
-| ✅ sturd.co.uk | No | 0.4.6000 |
+| ✅ studiocms.social | No | 0.4.7001 |
+| ✅ sturd.co.uk | No | 0.4.7001 |
 | ✅ stux.network | No | 0.4.6000 |
 | ✅ styx.mrijke.nl | No | tranquil 0.6.5 |
 | ✅ subtle.codes | No | madhatter 1.0.0+f9f2a054 |
@@ -4508,37 +4422,37 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ sup39.dev | No | 0.4.5051 |
 | ✅ super.fish | No | 0.4.6000 |
 | ❌ superunknown.org | No | 0.4.6000 |
-| ✅ suprgrvty.com | No | 0.4.6000 |
+| ✅ suprgrvty.com | No | 0.4.7001 |
 | ✅ surf.social | No | 0.4.219 |
 | ❌ svc-pds.atmoresphere.eu | No | 0.4.6000 |
 | ✅ swan.place | Yes | ??? |
 | ✅ sylveon.syndix.io | No | 0.4.5037 |
 | ✅ symmetricforests.online | No | 0.4.208 |
-| ✅ syntaxterror.dev | No | 0.4.6000 |
+| ✅ syntaxterror.dev | No | 0.4.7001 |
 | ✅ sys-tem.xyz | No | 0.4.7001 |
-| ✅ sys.rainier.jp | No | 0.4.6000 |
+| ✅ sys.rainier.jp | No | 0.4.7001 |
 | ✅ syu.is | No | 0.6.6 |
 | ✅ t.starshard.space | No | tranquil 0.10.0 |
 | ✅ t4tkiss.ing | No | tranquil 0.10.0 |
 | ❌ taipei.hsuanyuchou.net | No | 0.4.6000 |
 | ✅ taiwansky.social | Yes | ??? |
-| ✅ talking.aardvark.sh | No | 0.4.6000 |
+| ✅ talking.aardvark.sh | No | 0.4.7001 |
 | ✅ tangled-knot.jcg.re | No | knot 1.2.0 |
 | ✅ tangled.ap2.io | No | knot 1.20.2 |
 | ✅ tangled.bionade24.eu | No | knot 1.20.0 |
 | ✅ tangled.doggirl.love | No | knot 1.20.1 |
 | ✅ tangled.erican.dev | No | knot 1.20.1 |
+| ✅ tangled.hermes.iliay.ar | No | knot 1.20.2 |
 | ✅ tangled.karthihegde.dev | No | knot 2.0.0 |
-| ✅ tarczon.cloud | No | 0.4.6000 |
-| ✅ tastefuldinosaurerotica.com | No | 0.4.6000 |
-| ✅ tate.social | No | 0.4.6000 |
+| ✅ tarczon.cloud | No | 0.4.7001 |
+| ✅ tastefuldinosaurerotica.com | No | 0.4.7001 |
+| ✅ tate.social | No | 0.4.7001 |
 | ✅ tdpl.io | No | tidepool 0.1 |
-| ✅ teal.town | Yes | 0.4.6000 |
+| ✅ teal.town | Yes | 0.4.7001 |
 | ✅ team.yakimapride.org | No | 0.4.7001 |
-| ✅ tech-sky.ca | No | 0.4.6000 |
+| ✅ tech-sky.ca | No | 0.4.7001 |
 | ✅ tech1ndex.dev | No | 0.4.74 |
-| ❌ techne.town | No | ??? |
-| ✅ technofuckingfeudalism.com | No | 0.4.6000 |
+| ✅ technofuckingfeudalism.com | No | 0.4.7001 |
 | ✅ tempomusic.art | No | 0.4.5027 |
 | ✅ tempomusic.fan | No | 0.4.5027 |
 | ✅ test-4.mk.gg | Yes | cirrus 0.12.0 |
@@ -4550,45 +4464,45 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ test.bytescape.social | Yes | ??? |
 | ✅ test.dholms.xyz | No | 0.4.0-beta |
 | ✅ test2.mk.gg | Yes | cirrus 0.12.0 |
-| ✅ testing.protobase.at | No | 0.4.6000 |
-| ✅ testingitwith.protobase.at | No | 0.4.6000 |
+| ✅ testing.protobase.at | No | 0.4.7001 |
+| ✅ testingitwith.protobase.at | No | 0.4.7001 |
 | ✅ testpds.computingwith.love | No | tranquil 0.7.1 |
-| ✅ tethys.observer | No | 0.4.6000 |
-| ✅ teto.mom | No | 0.4.6000 |
+| ✅ tethys.observer | No | 0.4.7001 |
+| ✅ teto.mom | No | 0.4.7001 |
 | ✅ tetraonid.com | No | 0.4.74 |
-| ✅ th.rycbar.me | No | 0.4.6000 |
-| ✅ thats.art | No | 0.4.6000 |
-| ✅ the-destro.com | No | 0.4.6000 |
-| ✅ the.bleak.black | No | 0.4.6000 |
-| ✅ the.skoof.ca | No | 0.4.6000 |
+| ✅ th.rycbar.me | No | 0.4.7001 |
+| ✅ thats.art | No | 0.4.7001 |
+| ✅ the-destro.com | No | 0.4.7001 |
+| ✅ the.bleak.black | No | 0.4.7001 |
+| ✅ the.skoof.ca | No | 0.4.7001 |
 | ❌ theargo.social | No | ??? |
 | ✅ theatl.social | No | 0.4.5051 |
-| ✅ thegooseandthebear.com | No | 0.4.6000 |
-| ✅ theinvite.us | No | 0.4.6000 |
+| ✅ thegooseandthebear.com | No | 0.4.7001 |
+| ✅ theinvite.us | No | 1.16.0 |
 | ❌ themeparkinnovations.com | No | ??? |
-| ✅ theparlor.org | No | 0.4.6000 |
-| ✅ theshi.re | No | 0.4.6000 |
+| ✅ theparlor.org | No | 0.4.7001 |
+| ✅ theshi.re | No | 0.4.7001 |
 | ✅ this-is-epic.space | No | 0.4.7001 |
-| ✅ thoth.22wlp.org | No | 0.4.6000 |
-| ✅ thoughtify.space | No | 0.4.6000 |
-| ✅ threesongsandgone.com | No | 0.4.6000 |
-| ✅ thufir.link | No | 0.4.6000 |
+| ✅ thoth.22wlp.org | No | 0.4.7001 |
+| ✅ thoughtify.space | No | 0.4.7001 |
+| ✅ threesongsandgone.com | No | 0.4.7001 |
+| ✅ thufir.link | No | 0.4.7001 |
 | ✅ tiksky.social | No | 0.4.5051 |
 | ✅ timeto.resist.is | No | 0.4.5034 |
-| ✅ tms7331.xyz | No | 0.4.6000 |
+| ✅ tms7331.xyz | No | 0.4.7001 |
 | ✅ tngl.jellypo.pe.kr | No | knot 1.20.1 |
 | ✅ tngl.poacher.dev | No | knot 1.20.1 |
 | ✅ tngl.sh | No | 0.4.5037 |
-| ✅ tnn1t1s.me | No | 0.4.6000 |
+| ✅ tnn1t1s.me | No | 0.4.7001 |
 | ✅ tokedgamers.com | No | 0.4.7001 |
 | ✅ tokimeki.social | No | 0.4.5027 |
 | ✅ tokyotrax.online | No | 0.4.5069 |
 | ✅ tolerance.group | Yes | 0.4.5046 |
-| ✅ tollan.dev | No | 0.4.6000 |
+| ✅ tollan.dev | No | 0.4.7001 |
 | ✅ tomkrizan.com | No | 0.4.7001 |
 | ✅ toolwars-pds.195.201.161.187.sslip.io | No | 0.4.5027 |
 | ❌ torrens.systems | Yes | ??? |
-| ✅ totallynotseth.dev | No | 0.4.6000 |
+| ✅ totallynotseth.dev | No | 0.4.7001 |
 | ✅ tps.social | No | 0.4.6000 |
 | ❌ tq.smj.im | No | tranquil 0.9.1 |
 | ✅ tran.quilling.dev | No | tranquil 0.10.0 |
@@ -4601,7 +4515,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ tranquil.anna.lgbt | No | tranquil 0.10.0 |
 | ✅ tranquil.at.vt3e.cat | No | tranquil 0.10.0 |
 | ✅ tranquil.aylac.top | No | tranquil 0.10.0 |
-| ❌ tranquil.bas.sh | No | tranquil 0.10.0 |
+| ✅ tranquil.bas.sh | No | tranquil 0.10.0 |
 | ✅ tranquil.bwc9876.dev | No | tranquil 0.10.0 |
 | ✅ tranquil.cerulea.blue | No | N/A |
 | ✅ tranquil.cursesandblessin.gs | No | tranquil 0.8.0 |
@@ -4617,43 +4531,43 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ tranquil.samantha.wiki | No | tranquil 0.9.1 |
 | ✅ tranquil.viapix.net | No | tranquil 0.7.1 |
 | ✅ tranquil.whispers.systems | No | tranquil 0.10.0 |
-| ✅ trekologer.social | No | 0.4.6000 |
+| ✅ trekologer.social | No | 0.4.7001 |
 | ❌ tri-attractions-article-addition.trycloudflare.com | No | ??? |
-| ✅ trif.games | No | 0.4.6000 |
+| ✅ trif.games | No | 0.4.7001 |
 | ✅ trisectorsoftware.com | No | 0.4.5037 |
-| ✅ tristanbrewer.com | No | 0.4.6000 |
+| ✅ tristanbrewer.com | No | 0.4.7001 |
 | ✅ tros.org | No | 0.4.5069 |
 | ✅ truereach.cc | No | 0.4.5001 |
 | ✅ trunked.at | No | v0.1.16-ded443d7 |
-| ✅ try.gpsms.eu | No | 0.4.6000 |
+| ✅ try.gpsms.eu | No | 0.4.7001 |
 | ❌ tsky.lol | No | ??? |
 | ❌ tsky.store | No | 0.4.6000 |
 | ✅ tsumine.co | No | 0.4.6000 |
 | ✅ ttai.dev | No | 0.4.204 |
 | ✅ tweet.pitlor.dev | No | 0.4.5037 |
-| ✅ tweethive.net | No | 0.4.5051 |
-| ✅ twentymonkeys.com | No | Shiftwind v4.1.0 |
-| ✅ twoeggs.team | No | 0.4.6000 |
+| ✅ tweethive.net | No | 0.4.7001 |
+| ✅ twentymonkeys.com | No | Shiftwind v4.2.0 |
+| ✅ twoeggs.team | No | 0.4.7001 |
 | ✅ tzv0.com | No | 0.4.7001 |
-| ✅ u.jalsa.world | No | 0.4.6000 |
+| ✅ u.jalsa.world | No | 0.4.7001 |
 | ✅ u.pds1.jannisk.dev | No | cocoon 821936a |
 | ✅ u.pds2.jannisk.dev | No | cocoon 821936a |
-| ✅ ugns.link | No | 0.4.6000 |
-| ✅ uhh.how | No | 0.4.6000 |
+| ✅ ugns.link | No | 0.4.7001 |
+| ✅ uhh.how | No | 0.4.7001 |
 | ✅ ulfilion.ca | No | 0.4.5069 |
 | ✅ umbrae-spaces.nearhorizon.app | No | 0.5.62 |
-| ✅ unifist.social | No | 0.4.6000 |
+| ✅ unifist.social | No | 0.4.7001 |
 | ✅ uniu.love | Yes | 0.4.5065 |
 | ✅ unsupervised.online | No | 0.4.107 |
 | ❌ upscrolled.buzz | Yes | 0.4.5027 |
 | ✅ us1.pwkl.social | No | 0.4.214 |
-| ✅ users.unusuals.worldofchampionsnetwork.com.ng | Yes | 0.4.6000 |
+| ✅ users.unusuals.worldofchampionsnetwork.com.ng | Yes | 0.4.7001 |
 | ✅ users.wtfos.me | Yes | 0.4.5046 |
-| ✅ v-laboratory.com | No | 0.4.6000 |
+| ✅ v-laboratory.com | No | 0.4.7001 |
 | ✅ vareniye.dev | No | 0.4.5027 |
-| ✅ vault.nexus.sc | No | 0.4.6000 |
+| ✅ vault.nexus.sc | No | 0.4.7001 |
 | ✅ veles.7778777.online | No | 1.5.1+0f57955 |
-| ✅ vengeful.eu | No | 0.4.6000 |
+| ✅ vengeful.eu | No | 0.4.7001 |
 | ✅ venus.ftpaccess.cc | No | knot 1.20.1 |
 | ✅ verify.speakwrite.io | No | 0.4.208 |
 | ✅ vesuvius.pyroclastic.cloud | No | 0.16.0-rc.1+547eb7bf20 |
@@ -4666,80 +4580,79 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ vlpds.jazco.dev | No | 1.5.1+8ba1d55ac93d |
 | ✅ vouchindex.dev | No | 0.4.6000 |
 | ✅ vst.gg | No | 0.4.5055 |
-| ✅ vtb.yt | No | 0.4.6000 |
-| ✅ vtubers.place | No | 0.4.6000 |
+| ✅ vtb.yt | No | 0.4.7001 |
+| ✅ vtubers.place | No | 0.4.7001 |
 | ✅ waffffffffffffffffffffffffffffffffffff.bunnynabbit.com | No | 0.4.6000 |
 | ❌ walkowicz.dev | No | ??? |
 | ✅ wallera.computer | No | 0.4.6000 |
 | ✅ warhaggis.com | No | 0.4.5027 |
-| ✅ weather-watch.group | No | 0.4.6000 |
+| ✅ weather-watch.group | No | 0.4.7001 |
 | ❌ webhook.site | No | ??? |
-| ✅ wedembois.biz | No | 0.4.6000 |
-| ✅ weeb.jp | No | 0.4.6000 |
+| ✅ wedembois.biz | No | 0.4.7001 |
+| ✅ weeb.jp | No | 0.4.7001 |
 | ✅ wegif.com | No | 1 |
 | ✅ weiliangchang.com | No | 0.4.6000 |
 | ✅ wenzdaysparty.com | No | 0.4.6000 |
 | ✅ weslandia.ca | No | 0.4.6000 |
-| ✅ wetsuitfur.com | No | 0.4.6000 |
+| ✅ wetsuitfur.com | No | 0.4.7001 |
 | ✅ wh.at.logik.al | No | tranquil 0.6.7 |
 | ✅ whatno.fyi | No | 0.4.219 |
 | ✅ whatno.io | No | 0.4.107 |
 | ❌ wickwork.cafe | No | git-02f717d |
-| ✅ wildwolf.dev | No | 0.4.6000 |
-| ✅ willdot.xyz | No | 0.4.6000 |
+| ✅ wildwolf.dev | No | 0.4.7001 |
+| ✅ willdot.xyz | No | 0.4.7001 |
 | ✅ williamlsnyder.net | No | 0.4.193 |
 | ✅ witchof.space | No | 0.4.5034 |
 | ✅ wizble.dev | No | 0.4.7001 |
-| ✅ wldmstr.de | No | 0.4.6000 |
-| ✅ wndr.chat | No | 0.4.6000 |
-| ✅ wones.co.uk | No | 0.4.6000 |
-| ✅ woodweb.social | No | 0.4.6000 |
-| ✅ workinggirl.xyz | No | 0.4.6000 |
+| ✅ wldmstr.de | No | 0.4.7001 |
+| ✅ wndr.chat | No | 0.4.7001 |
+| ✅ wones.co.uk | No | 0.4.7001 |
+| ✅ woodweb.social | No | 0.4.7001 |
+| ❌ workinggirl.xyz | No | 0.4.6000 |
 | ✅ ww.dog | No | 0.4.5037 |
-| ❌ www.cloudflare.com | No | ??? |
 | ❌ www.feralfeedback.com | No | ??? |
-| ❌ www.google.com | No | ??? |
-| ✅ x.district-zero.com | No | 0.4.6000 |
+| ✅ x.district-zero.com | No | 0.4.7001 |
 | ✅ x.mt.social | No | 0.4.185 |
 | ✅ x.one.gb.net | No | 0.4.6000 |
 | ✅ xlz.ca | No | 0.4.219 |
-| ✅ xmirror.bot | No | 0.4.6000 |
+| ✅ xmirror.bot | No | 0.4.7001 |
 | ✅ xoddiel.me | No | 0.4.5027 |
 | ❌ xop.dev | No | 0.4.6000 |
 | ✅ xpds.infodox.net | No | 0.4.5027 |
-| ✅ xsbluesky.xsns.jp | No | 0.4.6000 |
-| ✅ xylophilist.zapto.org | No | 0.4.6000 |
+| ✅ xsbluesky.xsns.jp | No | 0.4.7001 |
+| ✅ xylophilist.zapto.org | No | 0.4.7001 |
 | ✅ y.mt.social | No | 0.4.185 |
-| ✅ y0.bot | No | 0.4.6000 |
+| ✅ y0.bot | No | 0.4.7001 |
+| ✅ yannickmueller.dev | No | 0.4.7001 |
 | ✅ yap.brizzle.dev | No | 0.4.6000 |
-| ✅ yapfest.club | No | 0.4.6000 |
+| ✅ yapfest.club | No | 0.4.7001 |
 | ✅ yeongaori.com | No | 0.6.6 |
-| ✅ yiff.exchange | No | 0.4.6000 |
+| ✅ yiff.exchange | No | 0.4.7001 |
 | ✅ yno.news | No | 0.4.193 |
-| ✅ yoshiki.burnworks.com | No | 0.4.6000 |
-| ✅ your-mommy.org | No | 0.4.5069 |
+| ✅ yoshiki.burnworks.com | No | 0.4.7001 |
+| ✅ your-mommy.org | No | 0.4.7001 |
 | ✅ yourcanopy.net | No | 0.4.5009 |
-| ✅ yourjelly.dev | No | 0.4.5069 |
+| ✅ yourjelly.dev | No | 0.4.7001 |
 | ✅ yunya.pet | No | 0.4.5051 |
-| ✅ yuri.mom | No | 0.4.6000 |
-| ✅ yurisnight.app | No | 0.4.6000 |
+| ✅ yuri.mom | No | 0.4.7001 |
+| ✅ yurisnight.app | No | 0.4.7001 |
 | ✅ yuzu.josm.me | No | tranquil 0.6.6 |
 | ✅ yvr.whims.io | No | 0.4.219 |
 | ✅ yyj.whims.io | No | 0.4.219 |
-| ✅ zachs.gay | No | 0.4.6000 |
+| ✅ zachs.gay | No | 0.4.7001 |
 | ✅ zahorecz.eu | No | 0.4.5069 |
 | ✅ zaluka.xyz | No | 0.4.193 |
 | ❌ zay-zay.net | No | 0.4.6000 |
-| ✅ zazen.social | No | 0.4.6000 |
-| ❌ zds.gillao.net | No | zds v0.29.2 |
+| ✅ zazen.social | No | 0.4.7001 |
+| ✅ zds.gillao.net | No | zds v0.29.4 |
 | ✅ zds.vylion.com | No | v0.15.3 |
 | ✅ zds.zzstoatzz.io | No | zds 0.29.4 |
-| ✅ zedsocial.ca | Yes | 0.4.6000 |
+| ✅ zedsocial.ca | Yes | 0.4.7001 |
 | ❌ zerojay.com | No | 0.4.6000 |
 | ❌ zid-pds.opsydyn.xyz | No | ??? |
 | ✅ zig.build | No | knot 1.20.2 |
 | ✅ zio.blue | No | 0.4.5051 |
-| ✅ zq.ie | No | 0.4.6000 |
+| ✅ zq.ie | No | 0.4.7001 |
 | ✅ zulaica.social | No | 0.4.193 |
 | ✅ zverev.xyz | No | 0.4.5034 |
 | ✅ zwsp.xyz | No | 0.5.2 |
@@ -4747,9 +4660,9 @@ Instances that have not been active for more than 14 days gets dropped off from 
 
 ## Labelers
 
-**509** instances active  
-**167** online  
-**342** offline
+**497** instances active  
+**170** online  
+**327** offline
 
 ### Bluesky labelers
 
@@ -4791,33 +4704,29 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ artcouncil.tartgames.com | ??? |
 | ❌ arttheft.akiba.party | ??? |
 | ❌ asagoiagnaosieieiessss.com | ??? |
-| ❌ atap.acc-athumi.eu | ??? |
-| ❌ atap.test-athumi.eu | ??? |
 | ❌ atbuddy.app | ??? |
 | ✅ atpcraft.at | ??? |
 | ❌ atproto.bsky.watch | ??? |
 | ❌ automo-ozone.bunnys.ky | ??? |
 | ❌ awacs.prtgn.org | ??? |
+| ❌ b67c-99-236-119-184.ngrok-free.app | ??? |
 | ✅ bangers.pmsky.social | 0.2.0 |
 | ❌ battlemaster.netwatch.dev | ??? |
 | ✅ bb.bsky.natalie.ee | ??? |
-| ❌ bidetbeler.chrisfried.com | ??? |
 | ❌ bladerunner.club | ??? |
 | ❌ blonde-anteater.io | ??? |
+| ❌ blue-cosmos.social | ??? |
 | ❌ blue.lukeacl.com | ??? |
 | ✅ bluesky-labeler-production-0e5a.up.railway.app | 0.2.0 |
 | ✅ bluesky-labeler.aspiration.church | N/A |
 | ✅ bluesky-labeler.fly.dev | 1.0.0 |
 | ❌ bluesky-moderation.romaindurand.fr | ??? |
-| ❌ bluesky-uk-university-labeller.jamienemeth.co.uk | 0.2.0 |
+| ✅ bluesky-uk-university-labeller.jamienemeth.co.uk | 0.2.0 |
 | ✅ bluesky.bot | ??? |
-| ❌ bluesky.page | ??? |
 | ❌ blueskylabeler.org | ??? |
 | ❌ bonker.stealthbadger.net | ??? |
-| ❌ bookmarks.indexx.dev | ??? |
 | ✅ bot-tag-labeler.gracekind.net | 0.2.0 |
 | ❌ bsky-labeler-money.fly.dev | ??? |
-| ❌ bsky-labeler-p02p.onrender.com | ??? |
 | ❌ bsky-labeler.cons.fyi | ??? |
 | ❌ bsky-labeler.platnerposlabeler.workers.dev | ??? |
 | ❌ bsky-labeler.thenexus.today | ??? |
@@ -4841,7 +4750,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ colorspaces.org | ??? |
 | ✅ community-labeler.dmensionalinfinity.workers.dev | ??? |
 | ✅ constituencies.mplabeller.uk | 0.2.0 |
-| ❌ contraria.schmidt.monster | 0.4.2 |
 | ✅ coves.social | ??? |
 | ❌ creatorsky.audioelk.com | ??? |
 | ❌ crossnote-labeler.fly.dev | ??? |
@@ -4853,12 +4761,10 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ demo-labeler.bsky.sh | ??? |
 | ❌ dev.dymo.blue | ??? |
 | ❌ dev.labeler.hypercerts.dev | ??? |
-| ❌ dev.pins-violet.floby.blue | ??? |
 | ❌ dicorcia.tail8ac55.ts.net | ??? |
 | ✅ discourse.manos.tech | 0.4.2 |
 | ❌ discover-feedback.mozzius.dev | ??? |
 | ❌ dotnet.blue | ??? |
-| ❌ e4ogw08wos08oowsc4gock8w.apps93.whitwell.dev | ??? |
 | ❌ ec2-13-61-190-180.eu-north-1.compute.amazonaws.com | ??? |
 | ❌ ec2-18-117-177-213.us-east-2.compute.amazonaws.com | ??? |
 | ❌ ed-labeler.identivine.dev | ??? |
@@ -4895,7 +4801,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ group17.blueskylabeler.org | ??? |
 | ❌ group5.blueskylabeler.org | ??? |
 | ❌ h.rnbw.ca | ??? |
-| ❌ hailey.ngrok.app | ??? |
 | ❌ helluvalabeler.masterof.dev | ??? |
 | ✅ herald.hum.social | 0.2.0 |
 | ❌ hiresky.birdwrongs.sh | ??? |
@@ -4927,7 +4832,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ label.nataziel.nexus | ??? |
 | ✅ label.onlyhumanhub.com | ??? |
 | ❌ label.vaatigames.ovh | ??? |
-| ❌ labeler-dev.zwinkizwonki.app | ??? |
 | ✅ labeler-production-2f01.up.railway.app | ??? |
 | ❌ labeler.152-53-100-18.sslip.io | 0.2.0 |
 | ✅ labeler.antisubstack.fyi | 0.2.0 |
@@ -4937,16 +4841,17 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ labeler.bot-tan.com | 0.2.0 |
 | ✅ labeler.bsky.build | N/A |
 | ✅ labeler.bsky.verylittlegravitas.com | ??? |
-| ❌ labeler.certaindragon3.work | ??? |
 | ✅ labeler.coah80.com | 0.2.0 |
 | ❌ labeler.coded.mom | ??? |
 | ✅ labeler.colibri.social | 0.2.0 |
 | ✅ labeler.contestdashboard.live | 0.2.0 |
 | ✅ labeler.cozysky.quest | ??? |
+| ✅ labeler.dgottlieb.com | 0.2.0 |
+| ❌ labeler.divy.zone | ??? |
 | ❌ labeler.filiberre.ke | ??? |
 | ❌ labeler.flicknow.xyz | ??? |
+| ❌ labeler.girlbye.social | ??? |
 | ❌ labeler.hackingdecentralized.com | ??? |
-| ❌ labeler.indexx.dev | ??? |
 | ✅ labeler.iraqwarmongers.com | ??? |
 | ✅ labeler.meowing.zip | N/A |
 | ❌ labeler.nicashow.fun | ??? |
@@ -4959,7 +4864,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ labeler.plural.host | N/A |
 | ✅ labeler.pmsky.social | 0.2.0 |
 | ✅ labeler.pronouns.northsky.app | 0.1.0 |
-| ❌ labeler.protopro.blue | ??? |
 | ❌ labeler.pub-search.waow.tech | ??? |
 | ✅ labeler.rc01.footsie.ai | ??? |
 | ✅ labeler.rogama25.es | N/A |
@@ -4985,6 +4889,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ labelertest.usounds.work | ??? |
 | ❌ labelertesting-backend.bsky.sh | ??? |
 | ❌ labeller.aarondodd.com | ??? |
+| ❌ labeller.abbyintheattic.online | ??? |
 | ❌ labels.bsky.starset.fans | ??? |
 | ❌ labels.danielreis.me | ??? |
 | ✅ labels.divine.video | ??? |
@@ -5004,7 +4909,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ marshmallowpies.co.uk | ??? |
 | ✅ mbfc-test-labeler2.gishstop.com | 0.2.1-final5-final-patched.2-please-work |
 | ✅ mbfc.gishstop.com | 0.1.0 |
-| ❌ mediardaire.floby.blue | ??? |
 | ❌ mepslabeler.space | ??? |
 | ✅ middleearth.quest | N/A |
 | ❌ mlal.fubaiundo.org | ??? |
@@ -5012,7 +4916,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ mls-labeler.exe.xyz | ??? |
 | ❌ mod.armifi.com | ??? |
 | ✅ mod.at.socl.is | 0.1.11 |
-| ❌ mod.blackskyweb.xyz | ??? |
 | ✅ mod.delve.town | ??? |
 | ❌ mod.grainsocial.network | ??? |
 | ❌ mod.host.atmo.social | ??? |
@@ -5028,9 +4931,9 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ moderation.refrakt.app | ??? |
 | ✅ moderation.sprk.so | ??? |
 | ✅ moderation.wisp.place | wisp-labeler |
+| ✅ mods.ver.ooo | ??? |
 | ❌ modservice.bondsdogs.com | ??? |
 | ✅ monetary-linet-03sys-797140c5.koyeb.app | ??? |
-| ❌ mushroom-labeler.deno.dev | ??? |
 | ❌ n.rnbw.ca | ??? |
 | ❌ nagare.bsky.ln4.net | ??? |
 | ❌ nagi-labeler.suibari.com | ??? |
@@ -5038,7 +4941,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ neuro-methods-bsky.fly.dev | N/A |
 | ❌ neurolabels.com | ??? |
 | ❌ newark-cabinets-ser-foam.trycloudflare.com | ??? |
-| ❌ news-aggregator.eurosky.dev | ??? |
 | ❌ news-quality-labeler.onrender.com | ??? |
 | ✅ nfl-labeler.sickos.club | N/A |
 | ❌ nflair.foysal.it | ??? |
@@ -5071,8 +4973,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ ozone.ahdev.io | ??? |
 | ❌ ozone.ally.cat | ??? |
 | ✅ ozone.arimelody.space | 0.1.167 |
-| ❌ ozone.ashie.lol | ??? |
-| ❌ ozone.asukafield.xyz | ??? |
 | ❌ ozone.atproto.cz | ??? |
 | ❌ ozone.avivr.dev | ??? |
 | ❌ ozone.axioltiyus.com | ??? |
@@ -5081,6 +4981,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ ozone.blampow.com | 0.4.2 |
 | ✅ ozone.blinky.social | 0.1.167 |
 | ✅ ozone.bossett.social | 0.1.167 |
+| ❌ ozone.bsky.imax.in.ua | ??? |
 | ✅ ozone.bunnynabbit.com | 0.1.159 |
 | ❌ ozone.chwpg.chromatin.ca | ??? |
 | ❌ ozone.coldchainz.com | ??? |
@@ -5089,7 +4990,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ ozone.department7.org | ??? |
 | ❌ ozone.dingdongdata.com | ??? |
 | ❌ ozone.elt.lat | ??? |
-| ❌ ozone.eurosky.dev | ??? |
 | ✅ ozone.eurosky.network | 0.1.167 |
 | ❌ ozone.eurosky.social | ??? |
 | ❌ ozone.example.com | ??? |
@@ -5104,6 +5004,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ ozone.harpersletter.fyi | 0.1.159 |
 | ❌ ozone.heartade.dev | ??? |
 | ❌ ozone.heidenstedt.org | ??? |
+| ❌ ozone.hummingbird.blue | ??? |
 | ✅ ozone.indiemusi.ch | 0.1.167 |
 | ❌ ozone.jancie.me | ??? |
 | ❌ ozone.juanlu.space | ??? |
@@ -5120,6 +5021,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ ozone.nmatsui.work | ??? |
 | ❌ ozone.noirot.nyc | ??? |
 | ❌ ozone.notlar.im | ??? |
+| ❌ ozone.openwheel.racing | ??? |
 | ❌ ozone.origmark.com | ??? |
 | ✅ ozone.oshi.support | 0.1.38 |
 | ❌ ozone.pbblr.com | ??? |
@@ -5127,6 +5029,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ ozone.perfect-bra.in | ??? |
 | ❌ ozone.pikaparty.social | ??? |
 | ❌ ozone.pinefruit.dev | ??? |
+| ❌ ozone.polyfaustia.com | ??? |
 | ❌ ozone.popfeed.social | ??? |
 | ✅ ozone.postgame.at | 0.10.9 |
 | ❌ ozone.primula.my.id | ??? |
@@ -5142,9 +5045,11 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ ozone.skywatch.blue | ??? |
 | ❌ ozone.streamplace.team | ??? |
 | ❌ ozone.t4tlabs.com | ??? |
+| ❌ ozone.tabularelf.com | ??? |
 | ✅ ozone.tangled.org | 0.1.167 |
 | ❌ ozone.tatrasky.sk | ??? |
 | ✅ ozone.tempomusic.app | 0.4.2 |
+| ❌ ozone.therobbie.com | ??? |
 | ❌ ozone.timrombouts.be | ??? |
 | ❌ ozone.toyshelf.club | ??? |
 | ❌ ozone.triis.lol | ??? |
@@ -5154,16 +5059,16 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ ozone.verification.blue | ??? |
 | ✅ ozone.wsocial.cloud | ??? |
 | ❌ ozone.wyvern.blue | ??? |
+| ❌ ozone.y-force.info | ??? |
 | ✅ ozone.yardcrow.com | 0.1.167 |
 | ❌ ozone.yugoslavia.best | 0.1.159 |
-| ❌ ozone.yuu.im | ??? |
 | ❌ ozone3.lnkfun.fyi | ??? |
 | ❌ ozoneskymap.fema.monster | ??? |
 | ❌ p.rnbw.ca | ??? |
 | ✅ panoptiblog.substandard.blog | ??? |
-| ❌ papercut.rodeo | ??? |
 | ❌ parents.blue | ??? |
 | ✅ parties.mplabeller.uk | 0.2.0 |
+| ❌ paywallradar.com | ??? |
 | ✅ pds-counter.sharkgirl.pet | 0.1.0 |
 | ❌ pds-label.madebydanny.uk | ??? |
 | ✅ pds-labeler.cirrus.earth | pds-labeler 0.1.0 |
@@ -5180,7 +5085,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ precise-bass-actively.ngrok-free.app | ??? |
 | ❌ primal-bloomers-railway.ngrok-free.dev | ??? |
 | ❌ primsky.mpi-sws.org | ??? |
-| ❌ priv.merkletr.ee | ??? |
+| ❌ priv.goeo.lol | ??? |
 | ❌ pronounpickerozone.ripperoni.com | ??? |
 | ✅ pronounsinb.io | 0.2.0 |
 | ✅ prsk-bsky-labeler.idsmile.xyz | N/A |
@@ -5188,7 +5093,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ pv.at.logik.al | ??? |
 | ❌ q.rnbw.ca | ??? |
 | ❌ queeriocheerio.onrender.com | ??? |
-| ❌ r.rnbw.ca | ??? |
 | ✅ random-labeler.bsky.girigiribauer.com | 0.0.0 |
 | ❌ raspi2.ghoul-agama.ts.net | ??? |
 | ✅ rc.ozone.merklehost.xyz | 0.1.167 |
@@ -5197,11 +5101,11 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ roles.mplabeller.uk | 0.2.0 |
 | ❌ rubyevents.atp.shkm.dev | ??? |
 | ✅ rules.techne.computer | ??? |
+| ❌ rungliot.com | ??? |
 | ✅ salu51-la.hf.space | 0.1.159 |
 | ❌ satoripathway.org | ??? |
 | ✅ scribe.hum.social | 0.2.0 |
 | ❌ seinfeldlabeler.duckdns.org | ??? |
-| ❌ self-labeler.snarfed.org | ??? |
 | ❌ shadowrealm.gracekind.net | ??? |
 | ✅ shinies.atawoo.com | ??? |
 | ✅ shinyposts.apps.awoo.blue | N/A |
@@ -5216,9 +5120,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ sports.labelers.hooray.social | ??? |
 | ❌ stopthegifs.haileyok.com | ??? |
 | ❌ stream.chronotope.org | ??? |
-| ❌ sunglasses.avra.dev | ??? |
 | ❌ svelte-bsky-feed.ricciuti.app | ??? |
-| ❌ synth.witchcraft.systems | ??? |
 | ❌ team.gogogris.com | ??? |
 | ❌ team5-spoiler-ozone.westus2.cloudapp.azure.com | ??? |
 | ❌ teamwhatever.crabdance.com | ??? |
@@ -5249,7 +5151,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ vmanlabelertest.bsky.social | ??? |
 | ❌ vocalabeller.onrender.com | ??? |
 | ✅ void.lordfuckpuppy.social | 0.2.0 |
-| ❌ vps-03526d9b.vps.ovh.us | ??? |
+| ❌ vps-c8cd6022.vps.ovh.us | ??? |
 | ❌ vps.eclipse.associates | ??? |
 | ❌ waffles-backend.bsky.sh | ??? |
 | ✅ wanted-worker.exe.xyz | 0.2.0 |
@@ -5262,7 +5164,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ worm.lewis-od.co.uk | 0.2.0 |
 | ❌ xblock.aendra.dev | ??? |
 | ❌ xmasblock.aendra.dev | ??? |
-| ❌ xyz.mplabeller.uk | ??? |
 | ❌ yoxclan.fr | ??? |
 | ❌ yumesky-labeler.me | ??? |
 | ❌ zklabeler-v0.hackingdecentralized.com | ??? |

@@ -1,0 +1,9 @@
+{
+	"did": "did:web:idempotent-hamidashi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797569460762,
+	"errorAt": null,
+	"hash": "CZNOVDRdE2ZG6-44Oo-7-dkSQKZH0L4lse0oFwD1R68",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

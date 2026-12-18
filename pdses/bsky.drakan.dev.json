@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.drakan.dev/",
 	"status": "online",
-	"version": "cocoon v0.15.3-0-g505ae7e",
+	"version": "cocoon v0.16.0-0-gad90008",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794635489961,
 	"errorAt": null

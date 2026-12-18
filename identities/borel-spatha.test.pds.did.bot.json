@@ -1,0 +1,9 @@
+{
+	"did": "did:web:borel-spatha.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797569460762,
+	"errorAt": null,
+	"hash": "GGyePDzkN2oWbZGgQyej1vZsoMnqspK9d0rayE0FQEc",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

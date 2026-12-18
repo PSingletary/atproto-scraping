@@ -1,9 +1,9 @@
 {
 	"did": "did:web:corollary-kukri.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797485125662,
-	"errorAt": null,
 	"hash": "EXJJ6ODhTmfr9lbkV_ABJ-AHN1vYfoL_ycipx4u-_ug",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797485125662,
+	"errorAt": null
 }

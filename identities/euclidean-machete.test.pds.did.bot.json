@@ -1,0 +1,9 @@
+{
+	"did": "did:web:euclidean-machete.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797569460762,
+	"errorAt": null,
+	"hash": "VZX6qUy2vgqVFsbsanGUmiPOorAHPOOsN3xqh4tGodU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

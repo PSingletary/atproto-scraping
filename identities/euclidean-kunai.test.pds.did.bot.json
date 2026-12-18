@@ -1,9 +1,9 @@
 {
 	"did": "did:web:euclidean-kunai.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797485125662,
-	"errorAt": null,
 	"hash": "ogG_vsr8TL-_xWTqqPiHb314tuPZ2VYpz0-fgXaah2U",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797485125662,
+	"errorAt": null
 }

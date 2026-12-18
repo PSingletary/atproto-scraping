@@ -1,9 +1,9 @@
 {
 	"did": "did:web:codomain-seax.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797485125662,
-	"errorAt": null,
 	"hash": "_Ka6TpZDoCboTb1XLR_6aIrNKV0peHACe2bI1jwnmVo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797485125662,
+	"errorAt": null
 }

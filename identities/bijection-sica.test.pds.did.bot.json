@@ -1,9 +1,9 @@
 {
 	"did": "did:web:bijection-sica.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797485125662,
-	"errorAt": null,
 	"hash": "FVrUjcn1bQGnpu8Oa_Lv4x3XcG3fJh59c6ncQoMG_yM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797485125662,
+	"errorAt": null
 }

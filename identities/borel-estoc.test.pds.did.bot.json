@@ -1,0 +1,9 @@
+{
+	"did": "did:web:borel-estoc.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797569460762,
+	"errorAt": null,
+	"hash": "HGIFFpzqchoJAFfAHc-tzWSHuiCN4Hii9aRTmKsTDR8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

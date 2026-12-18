@@ -1,0 +1,9 @@
+{
+	"did": "did:web:idempotent-baghnakh.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797569460762,
+	"errorAt": null,
+	"hash": "-A5g0QdicbNmz9gE81T85vXOvfwCOr7N2tzo4Gpq7RA",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

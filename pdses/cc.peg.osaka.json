@@ -1,7 +1,7 @@
 {
 	"url": "https://cc.peg.osaka/",
 	"status": "online",
-	"version": "concrnt-atproto-bridge v0.0.4-dev.3+g81c66e3",
+	"version": "concrnt-atproto-bridge v0.0.5-dev.4+g50e7c67",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796024030716,
 	"errorAt": null

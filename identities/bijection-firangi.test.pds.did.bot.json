@@ -1,9 +1,9 @@
 {
 	"did": "did:web:bijection-firangi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797485125662,
-	"errorAt": null,
 	"hash": "sXR8urpezm7-9i_fBIkTjJkUPS5Phw3RBPMpLwiLD7o",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797485125662,
+	"errorAt": null
 }
