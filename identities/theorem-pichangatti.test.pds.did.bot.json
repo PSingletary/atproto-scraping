@@ -1,9 +1,9 @@
 {
 	"did": "did:web:theorem-pichangatti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "ffpY7yi2BYLS8LCoaE73a0eFfEf6drsopUz7HAtcGlc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

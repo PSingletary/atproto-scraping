@@ -1,6 +1,9 @@
 {
 	"did": "did:web:fractal-barong.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "kYKlVQ189R8E50FFquyoT6cKUaadr44CUKsQ7WqvB6U",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

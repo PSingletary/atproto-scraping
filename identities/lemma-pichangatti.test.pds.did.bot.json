@@ -1,9 +1,9 @@
 {
 	"did": "did:web:lemma-pichangatti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "zl2StkppKcLhPvsdinPTlThx5s9mgcxaev-pM5GuzxM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-pichangatti.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "ImWZ8LamNGKP9Hf5FEZu9Xu5UfqN0MciXkuQH6A0kGs",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793686105029,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

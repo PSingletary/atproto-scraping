@@ -1,9 +1,9 @@
 {
 	"did": "did:web:abelian-pata.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "4WdPibw3AJawiBqKwOJ9JYs0wNGWbrJ2tS_IO70vSfc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

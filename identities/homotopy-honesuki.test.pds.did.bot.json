@@ -1,6 +1,9 @@
 {
 	"did": "did:web:homotopy-honesuki.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "NEPuKVbWxtLD20utgl71QCpGFP0zkJSbgxX7mukzAXY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

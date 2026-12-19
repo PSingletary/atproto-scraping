@@ -1,6 +1,9 @@
 {
 	"did": "did:web:parabola-rondel-2.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "xK2kUW9tXSgnTwoOzgz6Zs6BGOehgFl72fAia4CedBY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

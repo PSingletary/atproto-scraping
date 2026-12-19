@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ergodic-khanda.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "a6vGQ7a0iGA4M6eQw7j8eOT8FpenuHfKF84AQw495UM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

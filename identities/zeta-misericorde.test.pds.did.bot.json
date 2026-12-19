@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-misericorde.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "6fAGHtmFhcETn8I1w1BeicAwelRqy-7_KM0es_sjmNs",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796813183393,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

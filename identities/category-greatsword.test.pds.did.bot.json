@@ -1,6 +1,9 @@
 {
 	"did": "did:web:category-greatsword.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "DDqUmFFvLkBcqhD1zu-lUiamSRmAmt10Y4JW6gPcUew",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

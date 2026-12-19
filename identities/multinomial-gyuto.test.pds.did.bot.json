@@ -1,6 +1,9 @@
 {
 	"did": "did:web:multinomial-gyuto.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "fZovOzK5MnRrXgxicMSzdh8LxYTar6cz7Po2B6gJru8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

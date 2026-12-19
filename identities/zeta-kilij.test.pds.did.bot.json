@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-kilij.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "GAVUQ1X5a_kzvHFIFBJUP3T9_QP4ry6CsnzPMzNdxeE",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797255017303,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:dense-falchion.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "U8-7b8_KW2v9OL4m7GJ9TeTbx8dOJaes7-uTxk4rvkc",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

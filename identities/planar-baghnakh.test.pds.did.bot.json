@@ -1,6 +1,9 @@
 {
 	"did": "did:web:planar-baghnakh.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "wDC2pQUCzr4Uroc6WyYjO8rqqz_tee7b99Cqr-fHgNA",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

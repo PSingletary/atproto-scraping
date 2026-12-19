@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-18T05:19:46.601Z",
+	"generatedAt": "2026-12-19T05:07:53.316Z",
 	"pdses": {
 		"https://01.pds.objkt.network/": {
 			"status": "online",
@@ -106,17 +106,7 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://45-197-4-31.sslip.io/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://45-197-4-6.sslip.io/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://45.197.4.31.nip.io/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -282,7 +272,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://aggl.moe/": {
-			"status": "online",
+			"status": "offline",
 			"version": null,
 			"inviteCodeRequired": true
 		},
@@ -318,7 +308,7 @@
 		},
 		"https://ailove.at.peedee.es/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://ainur-home.de/": {
@@ -496,11 +486,6 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://api.bluesky.2hhpikz3ilqrkylgc2qyeydxk4yxtsnp2gjv5dqblryqsl3qtvcjqfad.onion/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://api.bluesky.3ae7dxmdslzefssqyss5eis35eig4ycmgrjljtjqbyo6q4et3hdz6fid.onion/": {
 			"status": "unreachable",
 			"version": null,
@@ -531,17 +516,7 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://api.bluesky.4yskxm66aqwr7acfhvl24c434izl4keigmgzt5tyg4yuxx76czgqktqd.onion/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://api.bluesky.5epfmhbcb3tbagzkqjavkphldmotxfhqvurfnsn72jpnjne3xfkqghad.onion/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://api.bluesky.5odz3cttbmxbrcyp3dlm44boz5irtk6lsai4jc26dnx53u6eiiip2dad.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -557,6 +532,11 @@
 			"inviteCodeRequired": null
 		},
 		"https://api.bluesky.6thvou7pvkvkko5fi3yxnkqlxmyurezulz3fhuezyid5ag35asicy6yd.onion/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
+		"https://api.bluesky.6xk2br22v3a7az3qdvavpnd4l7knoj3de27pj3j2wvmflv5xvoiblhid.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -602,6 +582,11 @@
 			"inviteCodeRequired": null
 		},
 		"https://api.bluesky.caugrxlppcqttdipwmqxf5iukb52elngcheignxmsntos5cvtfr4hxyd.onion/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
+		"https://api.bluesky.dnsjst7irtlcxe4selmttouuuzyzinqsetcmupakcnumwmuc5rmobqad.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -652,6 +637,16 @@
 			"inviteCodeRequired": null
 		},
 		"https://api.bluesky.iv7wlmx5ps4x7nsk5qrnbojfv27lnfysiuuddxb7w4q5vdh5eiyfvgid.onion/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
+		"https://api.bluesky.iylfmuq5ms5wo7ueo2lolroz672ehy4a7noj7ofxn7h4uxluivqbxfad.onion/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
+		"https://api.bluesky.j243ng7gkqa57pxpvwkbes5ygj667jcrmo72y2zdjclvymhhvzzudhqd.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -711,22 +706,12 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://api.bluesky.mtlqnzbpm2swqoomramhruxbfavrcugo5d26gckj3betjhwh52tclvid.onion/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://api.bluesky.n5qdgxgmvtsv7e2ectebtwtbffycqzu42svfaxluyshh6hdqbbpqifad.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
 		},
 		"https://api.bluesky.ngertb3z63noeqhk6at3mbbeytyg3cnnncohsh7j2db4osqpwyxyjzad.onion/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://api.bluesky.njqovcbozej627g5deuxvjrrgn77zjdlvucaizytepu3pnlyxxg3b3ad.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -806,6 +791,11 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
+		"https://api.bluesky.rrrg34kleuc62owc5sstzc5df3qnx2hj2q2go54ctgraiosypzuei5id.onion/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://api.bluesky.rvzv2tfd3yf4fhgk3dulw2hh326titlqttvz2hdb3a2ygmfiyztzaeyd.onion/": {
 			"status": "unreachable",
 			"version": null,
@@ -822,6 +812,11 @@
 			"inviteCodeRequired": null
 		},
 		"https://api.bluesky.sxbv5f72dewaqhutof47mubsjbkatbeca4hvhfy263wplumuwiuazdid.onion/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
+		"https://api.bluesky.tjnubodso43iiid36egeocdij7z5ayxf34sse5aj7ydyspl7hf2442yd.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -846,12 +841,22 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
+		"https://api.bluesky.v5ebr2hws54vavtipg7fdzpma6ar3icr6mviars2fmbm7vniaw27esid.onion/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://api.bluesky.v6gzk7wsrvp7f7whfrwffewwb4dfhtq2fngxnpxzcb32hvepprg4nlid.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
 		},
 		"https://api.bluesky.vx2k3skq2wjepp44kbdsjetk6gb5cgv2qsz4633l65swwon6l675ujad.onion/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
+		"https://api.bluesky.wcesasr3j3ah6inq7nz3iohooe5qhk7aa7d22u5gdujyro45e3ytwpad.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -872,11 +877,6 @@
 			"inviteCodeRequired": null
 		},
 		"https://api.bluesky.xo7v2cwtwv2ozdb2utuxxw234zl5ra4jdhvms4nvp2yzl72doetf7ead.onion/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://api.bluesky.xth45o2z2or455zucdawuo3z45mhcaca2bq27q2i2pubmptl6hs6ekyd.onion/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -998,7 +998,7 @@
 		},
 		"https://ariake.concrnt.net/": {
 			"status": "online",
-			"version": "concrnt-atproto-bridge v0.0.4",
+			"version": "concrnt-atproto-bridge v0.0.5",
 			"inviteCodeRequired": true
 		},
 		"https://arion.social/": {
@@ -1363,7 +1363,7 @@
 		},
 		"https://at.laslie.de/": {
 			"status": "online",
-			"version": "0.4.5065",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://at.leash.me/": {
@@ -1538,11 +1538,11 @@
 		},
 		"https://at.social.cybernetica.cc/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://at.social.twistappel.com/": {
-			"status": "online",
+			"status": "offline",
 			"version": null,
 			"inviteCodeRequired": true
 		},
@@ -1613,7 +1613,7 @@
 		},
 		"https://at.waf.c00lest-kats-on.ovh/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://at.waf.gaycatgirl.sex/": {
@@ -1731,11 +1731,6 @@
 			"version": "blue-nile-pds v1.0.0",
 			"inviteCodeRequired": true
 		},
-		"https://atp.mobula.moe/": {
-			"status": "offline",
-			"version": "tranquil 0.9.1",
-			"inviteCodeRequired": true
-		},
 		"https://atp.momandpop.network/": {
 			"status": "offline",
 			"version": "0.4.6000",
@@ -1773,7 +1768,7 @@
 		},
 		"https://atpds.solar1st.xyz/": {
 			"status": "online",
-			"version": "tranquil 0.9.1",
+			"version": "tranquil 0.10.0",
 			"inviteCodeRequired": true
 		},
 		"https://atprotify.me/": {
@@ -1798,7 +1793,7 @@
 		},
 		"https://atproto.averay.com/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://atproto.bayo.social/": {
@@ -1883,7 +1878,7 @@
 		},
 		"https://atproto.kyriog.fr/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://atproto.namandixit.net/": {
@@ -2163,7 +2158,7 @@
 		},
 		"https://blep.cat/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://blewit.us-west.host.bsky.network/": {
@@ -2367,7 +2362,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.aporter.xyz/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.5037",
 			"inviteCodeRequired": true
 		},
@@ -2431,6 +2426,11 @@
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
+		"https://bluesky.bottle.themcrew.online/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://bluesky.boucey.fr/": {
 			"status": "online",
 			"version": "0.4.5065",
@@ -2493,7 +2493,7 @@
 		},
 		"https://bluesky.crazycoder.dev/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.cromulus.com/": {
@@ -2576,11 +2576,6 @@
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
-		"https://bluesky.gare.au/": {
-			"status": "offline",
-			"version": "0.4.74",
-			"inviteCodeRequired": true
-		},
 		"https://bluesky.gilltrick.com/": {
 			"status": "online",
 			"version": "0.4.7001",
@@ -2598,7 +2593,7 @@
 		},
 		"https://bluesky.gyozaguy.com/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.haojia-wu.com/": {
@@ -2723,7 +2718,7 @@
 		},
 		"https://bluesky.loopt.ca/": {
 			"status": "online",
-			"version": "0.4.193",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.mancity.com/": {
@@ -2772,8 +2767,8 @@
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.metalbanana.net/": {
-			"status": "offline",
-			"version": "0.4.6000",
+			"status": "online",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.mingkai.me/": {
@@ -2903,7 +2898,7 @@
 		},
 		"https://bluesky.rocketfilms.tv/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.romaindupuy.tech/": {
@@ -2983,7 +2978,7 @@
 		},
 		"https://bluesky.siacone.art/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.skylord.io/": {
@@ -3143,7 +3138,7 @@
 		},
 		"https://bluesky.xsns.jp/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.xuereb.family/": {
@@ -3162,7 +3157,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://bluesky.zergy.net/": {
-			"status": "offline",
+			"status": "online",
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
@@ -3326,11 +3321,6 @@
 			"version": "0.4.5051",
 			"inviteCodeRequired": true
 		},
-		"https://bs.ellbur.com/": {
-			"status": "offline",
-			"version": "0.4.5027",
-			"inviteCodeRequired": true
-		},
 		"https://bs.fribbynetwork.net/": {
 			"status": "online",
 			"version": "0.4.7001",
@@ -3349,11 +3339,6 @@
 		"https://bs.ilyamikcoder.com/": {
 			"status": "online",
 			"version": "0.4.219",
-			"inviteCodeRequired": true
-		},
-		"https://bs.janus.ovh/": {
-			"status": "offline",
-			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
 		"https://bs.jtophermedia.com/": {
@@ -3397,7 +3382,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://bs.nzcow.com/": {
-			"status": "offline",
+			"status": "online",
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
@@ -3782,7 +3767,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://bsky.briantajuddin.com/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
@@ -3793,7 +3778,7 @@
 		},
 		"https://bsky.brumm.family/": {
 			"status": "online",
-			"version": "0.4.5051",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.buldy.eu/": {
@@ -4047,7 +4032,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://bsky.eagerpebble.com/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
@@ -4161,11 +4146,6 @@
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
-		"https://bsky.gigaslert.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://bsky.gingertug.com/": {
 			"status": "online",
 			"version": "0.4.5037",
@@ -4198,7 +4178,7 @@
 		},
 		"https://bsky.gsheps.net/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.gsuscs.xyz/": {
@@ -4293,7 +4273,7 @@
 		},
 		"https://bsky.hydroakri.cc/": {
 			"status": "online",
-			"version": "0.4.5051",
+			"version": null,
 			"inviteCodeRequired": true
 		},
 		"https://bsky.hyena.network/": {
@@ -4307,8 +4287,8 @@
 			"inviteCodeRequired": true
 		},
 		"https://bsky.hysh.jp/": {
-			"status": "offline",
-			"version": "0.4.6000",
+			"status": "online",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.i.taylorh.dev/": {
@@ -4427,8 +4407,8 @@
 			"inviteCodeRequired": true
 		},
 		"https://bsky.joeth.uk/": {
-			"status": "offline",
-			"version": "0.4.6000",
+			"status": "online",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.jordo.zone/": {
@@ -4506,11 +4486,6 @@
 			"version": "0.4.219",
 			"inviteCodeRequired": true
 		},
-		"https://bsky.kristofszalay.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://bsky.krrd.ing/": {
 			"status": "online",
 			"version": "0.4.7001",
@@ -4562,8 +4537,8 @@
 			"inviteCodeRequired": true
 		},
 		"https://bsky.localecho.net/": {
-			"status": "offline",
-			"version": "0.4.6000",
+			"status": "online",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.lochetfamily.com/": {
@@ -4683,7 +4658,7 @@
 		},
 		"https://bsky.mikehacks.io/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.mikewells.name/": {
@@ -4718,7 +4693,7 @@
 		},
 		"https://bsky.mkkey.net/": {
 			"status": "online",
-			"version": "2026.12.15+f75ad8",
+			"version": "2026.12.19+350c8c",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.mkultra.monster/": {
@@ -4746,13 +4721,18 @@
 			"version": "0.4.208",
 			"inviteCodeRequired": true
 		},
+		"https://bsky.mrsn.tech/": {
+			"status": "online",
+			"version": "0.4.7001",
+			"inviteCodeRequired": true
+		},
 		"https://bsky.mrzablah.co/": {
 			"status": "online",
 			"version": "0.4.136",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.mstar.dev/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.208",
 			"inviteCodeRequired": true
 		},
@@ -5133,7 +5113,7 @@
 		},
 		"https://bsky.rpm.cc/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.5069",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.ruby2sday.net/": {
@@ -5188,7 +5168,7 @@
 		},
 		"https://bsky.samuliy.fi/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.scalix.social/": {
@@ -5302,7 +5282,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://bsky.stg.sztupy.hu/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.5034",
 			"inviteCodeRequired": true
 		},
@@ -5341,11 +5321,6 @@
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
-		"https://bsky.takeserver.web.id/": {
-			"status": "offline",
-			"version": "0.5.69",
-			"inviteCodeRequired": true
-		},
 		"https://bsky.talkunafraid.co.uk/": {
 			"status": "online",
 			"version": "0.4.193",
@@ -5378,7 +5353,7 @@
 		},
 		"https://bsky.techhangout.social/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://bsky.telosdrive.com/": {
@@ -5611,6 +5586,11 @@
 			"version": "0.4.182",
 			"inviteCodeRequired": true
 		},
+		"https://bskytest.marginal.net/": {
+			"status": "online",
+			"version": "0.4.7001",
+			"inviteCodeRequired": true
+		},
 		"https://btucker.net/": {
 			"status": "online",
 			"version": "0.4.7001",
@@ -5752,6 +5732,11 @@
 			"inviteCodeRequired": true
 		},
 		"https://canopy.k1.prod.bsky.dev/": {
+			"status": "offline",
+			"version": "0.15.0",
+			"inviteCodeRequired": true
+		},
+		"https://canopy.site/": {
 			"status": "online",
 			"version": "0.15.0",
 			"inviteCodeRequired": true
@@ -5923,7 +5908,7 @@
 		},
 		"https://chilled.chat/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://chime.auralglow.me/": {
@@ -6013,7 +5998,7 @@
 		},
 		"https://clay.rip/": {
 			"status": "online",
-			"version": "0.4.5027",
+			"version": "0.4.5069",
 			"inviteCodeRequired": true
 		},
 		"https://climateai.org/": {
@@ -6038,7 +6023,7 @@
 		},
 		"https://cocas-js.xsns.jp/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://cocoon-pds.atserver.farm/": {
@@ -6212,12 +6197,12 @@
 			"inviteCodeRequired": null
 		},
 		"https://cpfiffer--thought-stream-host.us-east.modal.run/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.15.0",
 			"inviteCodeRequired": true
 		},
 		"https://cpfiffer-pds--pds-gateway.us-east.modal.direct/": {
-			"status": "online",
+			"status": "offline",
 			"version": "modal-pds",
 			"inviteCodeRequired": true
 		},
@@ -6358,7 +6343,7 @@
 		},
 		"https://dbush.net/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://dcdev4.ticketh.xyz/": {
@@ -6493,7 +6478,7 @@
 		},
 		"https://dev2026111102.xsns.jp/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://devict.social/": {
@@ -6536,11 +6521,6 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shb3cdobhqyugagcbmz8aklf9whpgfswuj4zbpmzdqixo3.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shbisqjnvayrhlsjn6oedpk2wrhjr9xbpkcpzv28er6d3c.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
@@ -6566,6 +6546,11 @@
 			"version": "socialweb-pds",
 			"inviteCodeRequired": true
 		},
+		"https://did-key-zq3shcapnqvnu2yhxivhi8wnpwzslq5g7hjaczh2rmtjukroe.xrpc.fedproxy.com/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://did-key-zq3shcbnwlmcrdgeftgsr5uxkdj24152qfapyqxxmqa8nyy7b.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
@@ -6576,7 +6561,17 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
+		"https://did-key-zq3shcrgkvcxn3zpt8onqi3zrznlxn31tx2fxbxovmsg6gcuy.xrpc.fedproxy.com/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://did-key-zq3shcrws5ntpynrekfrpmbswiy49wqj7zppjkb1vtdmd3d8x.xrpc.fedproxy.com/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
+		"https://did-key-zq3shdguxmd9bfyyocccgbbjqrueqnusveskrthot82opmeht.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -6596,21 +6591,6 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3she1gkabkw8j2shcm3zmbc3cm9ruhth74utyfni5jcljx1.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shebqxhq9smefpct7aupi7ydenzddypdsxkpfzkzcjrsgf.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shemrbugmj3yd79qnvmmhsy3sthnpsdqwqsxd9nibn8qgu.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shesk1a5aadekszua7mwbqvtkxqnyix3kczijjv1wyepsf.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
@@ -6626,17 +6606,7 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shexfftvjdtpbucia42tpuus4pff13mf4aztpgfbd6qtuz.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shez2fl9yf6uiprfc4qtmud5wu7kzgj7puaeugmqyfz7vl.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shfsjqfzejjiwqdkvhgdk8cx6jpmjqoulwjf64s8eekmxj.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -6652,11 +6622,6 @@
 			"inviteCodeRequired": null
 		},
 		"https://did-key-zq3shgivc7sxk8bqs7xfhuxg4j9dclfcd3eehtt69t8fy7vrb.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shgtfogpqb6tgectfronohc31sf5wrjfppfrmmwuymqnar.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -6701,11 +6666,6 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shihumffv5oetwgshwva8j6a3rejehjecwhyaxhnmy3c1j.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shijrghukd4gtvt2wuyua1erw7sd3sjydkcoxcwka9naib.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
@@ -6721,22 +6681,17 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
+		"https://did-key-zq3shivw8ivdoyjokjrvav8k577stptptmuwcuc5d2kjp8e8w.xrpc.fedproxy.com/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://did-key-zq3shiwrdpdry6w6af2sele2tl1fa5cn7wskugudjuzxdsd2r.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
 		},
 		"https://did-key-zq3shjcxwa64gtqcaiu2gmh9yb6dnve74xjy6abp24vctfnmu.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shjegunxjemwp5bpvqih3zcyqgf5vxgg5uutyoy15hglpm.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shjnyqqjwhnag1ajzofjbfndc87bixy5ke8yfnyrvw4bwr.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -6771,17 +6726,7 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shmm7bezqcj6rknvx3tamvjtbtmewaudhmy8mdx5w1dhjt.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shmthfbhsdmasaiynndbfzchd1pyrsaqwg2pv1zdcr4par.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shmux24dp9k4gtccnbsfcbrxhue8h224cdwklgcdne7tpr.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -6806,11 +6751,6 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shndcthpt4gjeawqesvrq2vqcnmqzyzmkysdtyjwac3k2t.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shndg3myt9gekrsmrdcmu8eiilva9x1khecj3of9nql8yh.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
@@ -6827,21 +6767,16 @@
 			"inviteCodeRequired": null
 		},
 		"https://did-key-zq3shntdfe7u6ztcocmwvatfxuucl1tymed8zvvztcejhifyv.xrpc.fedproxy.com/": {
-			"status": "online",
+			"status": "offline",
 			"version": "socialweb-pds",
 			"inviteCodeRequired": true
-		},
-		"https://did-key-zq3shntnypwh6quxrs1uuqwttkorjw4m6ff1s7dy2ehv8cttm.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
 		},
 		"https://did-key-zq3shnyoar4zch2hmsckmepbudqijtlqpyzvwyv4923pmgqo3.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3sho3ygkqyt4kjl6bevrxwrnzry4fq1bf3jm1htcmmmubpb.xrpc.fedproxy.com/": {
+		"https://did-key-zq3sho1ruqrtfmha6vey4mfxz3hbkt9rcqls7uvkf6vn5cjft.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -6866,6 +6801,11 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
+		"https://did-key-zq3shovxejabjffgwyhewixl3bms6xm7aglshptwxft9f9ypc.xrpc.fedproxy.com/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://did-key-zq3shp3rnpwhei9rr1igqui2kpd6zgqpdbjjpmv3ppykg65bj.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
@@ -6881,12 +6821,12 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shpgepqqfaamda4lhyebjfjwlbxpeowulb5irwyd2mmzcd.xrpc.fedproxy.com/": {
+		"https://did-key-zq3shpenqbqtc4zpmzjwkdopkxkm4hrrvgmwlffeqjzbwmyxc.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shpysaazvvwanse9ysigcgbncdnvpsrkurwszcq12ckmte.xrpc.fedproxy.com/": {
+		"https://did-key-zq3shpgepqqfaamda4lhyebjfjwlbxpeowulb5irwyd2mmzcd.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -6897,11 +6837,6 @@
 			"inviteCodeRequired": null
 		},
 		"https://did-key-zq3shqbk9va7fgsaqsjfw9pt1sfqhnxwobbmabgjkatjczyai.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shqfckulcdcjifvjmcfqgz1zxz16ngftceuqtxglugtt36.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -6921,17 +6856,7 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shqmyjzpaqyt1wdukdrc1rjaixqeaqbdemtpx4xvcsqdm6.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shqxssajyepljdt1mzdpe8mndbxpqiepdgwnnu4wh8zfvh.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shr4iukgaplltzecswv9fr469fjtxde2hhufy5xvdx1eug.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -6986,11 +6911,6 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shsjqhrpngrpfshjbngqehmejjjmmtmambtwkp6uyfiruf.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shsp89txuxrpavjar1nq1rhnzgwqbyvv8k7yvh1chfg4jp.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
@@ -7031,6 +6951,11 @@
 			"version": "socialweb-pds",
 			"inviteCodeRequired": true
 		},
+		"https://did-key-zq3shtrrhdru2vbtdaoqojzu5ynm4gq1ef18us5oyaro32m7h.xrpc.fedproxy.com/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://did-key-zq3shtw3fksxbgfe8ow8kzsrruwqnmqgfcpr4uudz6hqckgf2.xrpc.fedproxy.com/": {
 			"status": "online",
 			"version": "socialweb-pds",
@@ -7066,11 +6991,6 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shuvfdzti1ixa1j12z4zof5twoc6jqaupk8kfwpjpb8ggt.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shuvom7yhwrqizgpzhv5gvaha1volfvis4n88rntack5ms.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
@@ -7081,12 +7001,12 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shv9rxxszm4nyhprmc5khpbsmpvm2nes9fi6fz7axc8mzo.xrpc.fedproxy.com/": {
-			"status": "offline",
-			"version": "socialweb-pds",
-			"inviteCodeRequired": true
-		},
 		"https://did-key-zq3shvfpttjvijvremtwgwjbqnf6r87enui4qkwnxfump2whr.xrpc.fedproxy.com/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
+		"https://did-key-zq3shvg6acysqkfpfmup8sqbehhzryknewglvjkscufuwbk3b.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -7131,27 +7051,7 @@
 			"version": null,
 			"inviteCodeRequired": null
 		},
-		"https://did-key-zq3shwpzf4t8d3ubfxmyq1wke257rdhnxevuoswnaaquxwfxy.xrpc.fedproxy.com/": {
-			"status": "offline",
-			"version": "socialweb-pds",
-			"inviteCodeRequired": true
-		},
-		"https://did-key-zq3shwzjdnc1lxtrdgfshsu4unfft85nm23yen6nmcl7fqmwu.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://did-key-zq3shx3w65usfc1tewkktcxnqw2yeh3x3jugwzmsxmjub8y4e.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shxdx8btfrtnd1ekzejsf3ft9jqwsvzyxpbmq7hj1pmxpe.xrpc.fedproxy.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
-		"https://did-key-zq3shxtomgjtnnsepebwv2faxvlgfba1uquxxnzul4hyagncd.xrpc.fedproxy.com/": {
 			"status": "unreachable",
 			"version": null,
 			"inviteCodeRequired": null
@@ -7616,11 +7516,6 @@
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
-		"https://fluffylaika.fyi/": {
-			"status": "offline",
-			"version": "0.4.6000",
-			"inviteCodeRequired": true
-		},
 		"https://fmpds.cacheblasters.com/": {
 			"status": "online",
 			"version": "0.4.7001",
@@ -7674,6 +7569,11 @@
 		"https://french.dog/": {
 			"status": "online",
 			"version": "0.4.7001",
+			"inviteCodeRequired": true
+		},
+		"https://frequency.social/": {
+			"status": "online",
+			"version": "0.5.62",
 			"inviteCodeRequired": true
 		},
 		"https://friedrichsen.online/": {
@@ -7738,7 +7638,7 @@
 		},
 		"https://garbler.net/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://gary.moe/": {
@@ -7788,7 +7688,7 @@
 		},
 		"https://geoffrey.cc/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://gf3sgsbv3t6.freeslab.net/": {
@@ -7845,6 +7745,11 @@
 			"status": "online",
 			"version": "0.4.5009",
 			"inviteCodeRequired": true
+		},
+		"https://git.amableconti.com/": {
+			"status": "online",
+			"version": "knot 1.20.2",
+			"inviteCodeRequired": null
 		},
 		"https://git.atvari.eu/": {
 			"status": "online",
@@ -7908,7 +7813,7 @@
 		},
 		"https://git.wrok.in/": {
 			"status": "online",
-			"version": "knot 1.20.1",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://gitfed.mauve.haus/": {
@@ -7985,6 +7890,11 @@
 			"status": "online",
 			"version": "git-545fb4d",
 			"inviteCodeRequired": true
+		},
+		"https://gonz.unit520.wtf/": {
+			"status": "online",
+			"version": "0.68.2",
+			"inviteCodeRequired": false
 		},
 		"https://goodmkt.id/": {
 			"status": "online",
@@ -8072,7 +7982,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://grouphost.tog.social/": {
-			"status": "offline",
+			"status": "online",
 			"version": "0.15.0",
 			"inviteCodeRequired": true
 		},
@@ -8145,6 +8055,11 @@
 			"status": "online",
 			"version": "0.15.0",
 			"inviteCodeRequired": false
+		},
+		"https://groups.monolith.garden/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
 		},
 		"https://groups.mycopunk.it/": {
 			"status": "online",
@@ -8453,7 +8368,7 @@
 		},
 		"https://host.knight.cool/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": false
 		},
 		"https://host.xiepsilonalumni.org/": {
@@ -8931,11 +8846,6 @@
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
-		"https://keyte.me/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://kill9.net/": {
 			"status": "online",
 			"version": "0.4.5069",
@@ -8978,7 +8888,7 @@
 		},
 		"https://knitting.pdsaas-staging.xyz/": {
 			"status": "online",
-			"version": "git-8035084",
+			"version": "git-ec632ec",
 			"inviteCodeRequired": true
 		},
 		"https://knoop.nimmerfort.eu/": {
@@ -9013,7 +8923,7 @@
 		},
 		"https://knot.abnormal.zip/": {
 			"status": "online",
-			"version": "knot 1.20.0",
+			"version": "knot 1.20.1",
 			"inviteCodeRequired": null
 		},
 		"https://knot.aesthetic.computer/": {
@@ -9143,7 +9053,7 @@
 		},
 		"https://knot.biscuits.at/": {
 			"status": "online",
-			"version": "knot 1.20.1",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.blacksky.community/": {
@@ -9218,7 +9128,7 @@
 		},
 		"https://knot.chickadeelookout.one/": {
 			"status": "online",
-			"version": "knot 1.20.1",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.cl.cam.ac.uk/": {
@@ -9278,7 +9188,7 @@
 		},
 		"https://knot.daroche.me/": {
 			"status": "online",
-			"version": "knot 1.20.1",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.deertopia.net/": {
@@ -9297,7 +9207,7 @@
 			"inviteCodeRequired": null
 		},
 		"https://knot.delphimoon.com/": {
-			"status": "online",
+			"status": "offline",
 			"version": "knot 1.20.1",
 			"inviteCodeRequired": null
 		},
@@ -9412,7 +9322,7 @@
 			"inviteCodeRequired": null
 		},
 		"https://knot.fogtype.com/": {
-			"status": "online",
+			"status": "offline",
 			"version": "knot 1.20.0",
 			"inviteCodeRequired": null
 		},
@@ -9468,7 +9378,7 @@
 		},
 		"https://knot.grandiras.net/": {
 			"status": "online",
-			"version": "knot 1.2.0",
+			"version": "knot 1.20.1",
 			"inviteCodeRequired": null
 		},
 		"https://knot.grustle.app/": {
@@ -9487,13 +9397,13 @@
 			"inviteCodeRequired": null
 		},
 		"https://knot.gxbs.dev/": {
-			"status": "offline",
+			"status": "online",
 			"version": "knot 1.20.1",
 			"inviteCodeRequired": null
 		},
 		"https://knot.hanna.lol/": {
 			"status": "online",
-			"version": "knot 1.20.1",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.hartforge.dev/": {
@@ -9731,6 +9641,11 @@
 			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
+		"https://knot.maximilian.pw/": {
+			"status": "online",
+			"version": "knot 1.20.2",
+			"inviteCodeRequired": null
+		},
 		"https://knot.meisterlala.dev/": {
 			"status": "online",
 			"version": "knot 1.20.1",
@@ -9754,11 +9669,6 @@
 		"https://knot.mitchellh.com/": {
 			"status": "online",
 			"version": "knot 1.20.1",
-			"inviteCodeRequired": null
-		},
-		"https://knot.mobula.moe/": {
-			"status": "offline",
-			"version": "knot 1.20.0",
 			"inviteCodeRequired": null
 		},
 		"https://knot.monad-lang.org/": {
@@ -9794,6 +9704,11 @@
 		"https://knot.mrsnowy.dev/": {
 			"status": "online",
 			"version": "knot 1.20.1",
+			"inviteCodeRequired": null
+		},
+		"https://knot.nahfe.dev/": {
+			"status": "online",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.naivefoxy.top/": {
@@ -9859,6 +9774,11 @@
 		"https://knot.no-bull.sh/": {
 			"status": "online",
 			"version": "knot 1.20.0",
+			"inviteCodeRequired": null
+		},
+		"https://knot.noe-t.dev/": {
+			"status": "online",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.nomath.org/": {
@@ -9943,7 +9863,7 @@
 		},
 		"https://knot.pds.dad/": {
 			"status": "online",
-			"version": "knot 1.20.1",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.pdsls.dev/": {
@@ -9978,7 +9898,7 @@
 		},
 		"https://knot.pnm.tf/": {
 			"status": "online",
-			"version": "knot 1.20.1",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.poecoh.com/": {
@@ -10066,6 +9986,11 @@
 			"version": "knot 1.20.1",
 			"inviteCodeRequired": null
 		},
+		"https://knot.rivnak.net/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://knot.rockorager.dev/": {
 			"status": "online",
 			"version": "knot 1.20.1",
@@ -10123,7 +10048,7 @@
 		},
 		"https://knot.secluded.site/": {
 			"status": "online",
-			"version": "knot 1.20.0",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.sera-tek.com/": {
@@ -10146,14 +10071,19 @@
 			"version": "knot 1.20.0",
 			"inviteCodeRequired": null
 		},
+		"https://knot.simenandre.no/": {
+			"status": "online",
+			"version": "knot 1.20.2",
+			"inviteCodeRequired": null
+		},
 		"https://knot.singingpigs.online/": {
 			"status": "online",
-			"version": "knot 1.20.0",
+			"version": "knot 1.20.1",
 			"inviteCodeRequired": null
 		},
 		"https://knot.sitr.us/": {
 			"status": "online",
-			"version": "knot 1.20.1",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot.slop.cash/": {
@@ -10181,6 +10111,11 @@
 			"version": "knot 1.20.1",
 			"inviteCodeRequired": null
 		},
+		"https://knot.sorlie.io/": {
+			"status": "online",
+			"version": "knot 1.20.1",
+			"inviteCodeRequired": null
+		},
 		"https://knot.spaghett.ie/": {
 			"status": "offline",
 			"version": "knot 1.20.1",
@@ -10202,7 +10137,7 @@
 			"inviteCodeRequired": null
 		},
 		"https://knot.stayand.party/": {
-			"status": "online",
+			"status": "offline",
 			"version": "knot 1.20.0",
 			"inviteCodeRequired": null
 		},
@@ -10277,7 +10212,7 @@
 			"inviteCodeRequired": null
 		},
 		"https://knot.thirtyseventh.xyz/": {
-			"status": "offline",
+			"status": "online",
 			"version": "knot 1.20.0",
 			"inviteCodeRequired": null
 		},
@@ -10344,6 +10279,11 @@
 		"https://knot.vengeful.eu/": {
 			"status": "online",
 			"version": "knot 1.2.0",
+			"inviteCodeRequired": null
+		},
+		"https://knot.vieitesss.eu/": {
+			"status": "online",
+			"version": "knot 1.20.1",
 			"inviteCodeRequired": null
 		},
 		"https://knot.vinnymac.dev/": {
@@ -10453,7 +10393,7 @@
 		},
 		"https://knot1.tangled.sh/": {
 			"status": "online",
-			"version": "knot 1.20.1",
+			"version": "knot 1.20.2",
 			"inviteCodeRequired": null
 		},
 		"https://knot1.tijarist.xyz/": {
@@ -10473,7 +10413,7 @@
 		},
 		"https://knot2.thoriumworks.com/": {
 			"status": "online",
-			"version": "knot 1.20.0",
+			"version": "knot 1.20.1",
 			"inviteCodeRequired": null
 		},
 		"https://knotbin.xyz/": {
@@ -10846,6 +10786,11 @@
 			"version": "0.4.17",
 			"inviteCodeRequired": true
 		},
+		"https://maplegrove.social/": {
+			"status": "online",
+			"version": "0.4.7001",
+			"inviteCodeRequired": true
+		},
 		"https://maquis196.io/": {
 			"status": "unreachable",
 			"version": null,
@@ -10886,13 +10831,18 @@
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
+		"https://masonblum.net/": {
+			"status": "online",
+			"version": "0.4.7001",
+			"inviteCodeRequired": true
+		},
 		"https://math-anon.com/": {
 			"status": "offline",
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
 		"https://matrix.ft.uam.es/": {
-			"status": "online",
+			"status": "offline",
 			"version": "knot 1.20.0",
 			"inviteCodeRequired": null
 		},
@@ -10986,11 +10936,6 @@
 			"version": "0.4.219",
 			"inviteCodeRequired": true
 		},
-		"https://memo.dog/": {
-			"status": "offline",
-			"version": "tranquil 0.6.6",
-			"inviteCodeRequired": true
-		},
 		"https://meows.gay/": {
 			"status": "online",
 			"version": "0.4.204",
@@ -11002,7 +10947,7 @@
 			"inviteCodeRequired": null
 		},
 		"https://mew.problemeowtic.net/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
@@ -11278,7 +11223,7 @@
 		},
 		"https://nak.haniwar.com/": {
 			"status": "online",
-			"version": "concrnt-atproto-bridge v0.0.5-dev.4+g50e7c67",
+			"version": "concrnt-atproto-bridge v0.0.5",
 			"inviteCodeRequired": true
 		},
 		"https://napa-node-01.watershed-agent.dev/": {
@@ -11328,7 +11273,7 @@
 		},
 		"https://nest.axtch.eu/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://netdeaf.com/": {
@@ -11477,7 +11422,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://observable.art/": {
-			"status": "offline",
+			"status": "online",
 			"version": "0.4.219",
 			"inviteCodeRequired": true
 		},
@@ -11503,7 +11448,7 @@
 		},
 		"https://offprint.social/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://offsky.de/": {
@@ -11747,7 +11692,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://paws.nya.pub/": {
-			"status": "offline",
+			"status": "online",
 			"version": "0.4.5027",
 			"inviteCodeRequired": true
 		},
@@ -11763,7 +11708,7 @@
 		},
 		"https://pdn1.host.newnal.id/": {
 			"status": "online",
-			"version": "0.9.5032",
+			"version": "0.9.7000",
 			"inviteCodeRequired": false
 		},
 		"https://pdpds.dholms.at/": {
@@ -11823,7 +11768,7 @@
 		},
 		"https://pds-dev.lenooby09.tech/": {
 			"status": "online",
-			"version": "PDS1.1-ACCT.36-ID.18-INV.2-ADM.10-MOD.1-REPO.17-BLOB.7-OPS.28-SYNC.13-OAUTH.38-SP.21-UI.51-MFA.5-PROXY.13-CHAT.4-OBJ.1",
+			"version": "PDS1.1-ACCT.37-ID.18-INV.2-ADM.10-MOD.1-REPO.18-BLOB.7-OPS.29-SYNC.13-OAUTH.39-SP.21-UI.51-MFA.5-PROXY.13-CHAT.4-OBJ.1",
 			"inviteCodeRequired": true
 		},
 		"https://pds-dev.puzzling.us/": {
@@ -12651,11 +12596,6 @@
 			"version": "0.4.5051",
 			"inviteCodeRequired": true
 		},
-		"https://pds.atomicitytech.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://pds.atpota.to/": {
 			"status": "online",
 			"version": "0.4.7001",
@@ -12881,11 +12821,6 @@
 			"version": "0.4.204",
 			"inviteCodeRequired": true
 		},
-		"https://pds.beau.house/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
-		},
 		"https://pds.beckitrue.com/": {
 			"status": "online",
 			"version": "0.4.5009",
@@ -12968,7 +12903,7 @@
 		},
 		"https://pds.blair.gg/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.blam.pw/": {
@@ -13003,12 +12938,12 @@
 		},
 		"https://pds.bluesky.docker.house/": {
 			"status": "online",
-			"version": "0.6.1",
+			"version": "0.7.2",
 			"inviteCodeRequired": true
 		},
 		"https://pds.bluesky.saltyfox.one/": {
 			"status": "online",
-			"version": "0.6.1",
+			"version": "0.7.2",
 			"inviteCodeRequired": true
 		},
 		"https://pds.bluesky.sindt.org/": {
@@ -13018,7 +12953,7 @@
 		},
 		"https://pds.bluesky.thispilot.ru/": {
 			"status": "online",
-			"version": "0.6.1",
+			"version": "0.7.2",
 			"inviteCodeRequired": true
 		},
 		"https://pds.bnuuy.systems/": {
@@ -13123,7 +13058,7 @@
 		},
 		"https://pds.brunob.lv/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.brunoj.com/": {
@@ -13225,6 +13160,11 @@
 			"status": "online",
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
+		},
+		"https://pds.cameron.stream/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
 		},
 		"https://pds.cannadb.net/": {
 			"status": "online",
@@ -13618,7 +13558,7 @@
 		},
 		"https://pds.crate.social/": {
 			"status": "online",
-			"version": "1.3.0+94a665edf69bee35eaeefd28413bbb8fa5e6adc3",
+			"version": "1.5.1+667cea19350d6390ed69b6b4d947ce71f15da72c",
 			"inviteCodeRequired": true
 		},
 		"https://pds.crepererum.net/": {
@@ -13672,8 +13612,8 @@
 			"inviteCodeRequired": true
 		},
 		"https://pds.custorium.eu/": {
-			"status": "offline",
-			"version": "custorium v0.9.1-0.20261215211739-2224295b8ba2+dirty",
+			"status": "online",
+			"version": "custorium v0.9.2-0.20261216205745-b20ff084de8e",
 			"inviteCodeRequired": true
 		},
 		"https://pds.cutie.zone/": {
@@ -13803,7 +13743,7 @@
 		},
 		"https://pds.deep-thought.earth/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.5069",
 			"inviteCodeRequired": true
 		},
 		"https://pds.deertopia.net/": {
@@ -13868,7 +13808,7 @@
 		},
 		"https://pds.dev2.wsocial.dev/": {
 			"status": "online",
-			"version": "0.5.21",
+			"version": "0.6.1",
 			"inviteCodeRequired": true
 		},
 		"https://pds.dev3.wsocial.dev/": {
@@ -14078,7 +14018,7 @@
 		},
 		"https://pds.dreamteam.boo/": {
 			"status": "online",
-			"version": "tranquil 0.7.1",
+			"version": "tranquil 0.10.0",
 			"inviteCodeRequired": true
 		},
 		"https://pds.dreary.dev/": {
@@ -14182,7 +14122,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://pds.eleknet.dk/": {
-			"status": "offline",
+			"status": "online",
 			"version": "0.4.67",
 			"inviteCodeRequired": true
 		},
@@ -14638,7 +14578,7 @@
 		},
 		"https://pds.galifrey.dev/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.gamesgamesgamesgames.games/": {
@@ -14787,8 +14727,8 @@
 			"inviteCodeRequired": true
 		},
 		"https://pds.googleballs.com/": {
-			"status": "offline",
-			"version": "0.4.6000",
+			"status": "online",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.gore.pet/": {
@@ -15458,7 +15398,7 @@
 		},
 		"https://pds.joshing.online/": {
 			"status": "online",
-			"version": "0.5.62",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.joshthompson.me/": {
@@ -15543,7 +15483,7 @@
 		},
 		"https://pds.kaeden.codes/": {
 			"status": "online",
-			"version": "tranquil 0.8.0",
+			"version": "tranquil 0.10.0",
 			"inviteCodeRequired": true
 		},
 		"https://pds.kafunda.space/": {
@@ -15578,7 +15518,7 @@
 		},
 		"https://pds.karanshukla.ca/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.kart.sh/": {
@@ -15609,11 +15549,6 @@
 		"https://pds.kayla.is/": {
 			"status": "online",
 			"version": "0.4.7001",
-			"inviteCodeRequired": true
-		},
-		"https://pds.kbravh.dev/": {
-			"status": "offline",
-			"version": "tranquil 0.6.4",
 			"inviteCodeRequired": true
 		},
 		"https://pds.keithlewiskeithlewis.com/": {
@@ -16003,7 +15938,7 @@
 		},
 		"https://pds.llun.social/": {
 			"status": "online",
-			"version": "1.250.44",
+			"version": "1.258.0",
 			"inviteCodeRequired": true
 		},
 		"https://pds.lmblsk.cloud/": {
@@ -16040,6 +15975,11 @@
 			"status": "offline",
 			"version": "0.4.6000",
 			"inviteCodeRequired": false
+		},
+		"https://pds.lounge.fyi/": {
+			"status": "online",
+			"version": "0.7.2",
+			"inviteCodeRequired": true
 		},
 		"https://pds.lovethelielietolove.com/": {
 			"status": "online",
@@ -16109,6 +16049,11 @@
 		"https://pds.lyyrn.com/": {
 			"status": "online",
 			"version": "0.4.5001",
+			"inviteCodeRequired": true
+		},
+		"https://pds.m4ddy.sh/": {
+			"status": "online",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.macalinao.org/": {
@@ -16426,6 +16371,11 @@
 			"version": "tranquil 0.10.0",
 			"inviteCodeRequired": true
 		},
+		"https://pds.milled.ge/": {
+			"status": "unreachable",
+			"version": null,
+			"inviteCodeRequired": null
+		},
 		"https://pds.milosz.top/": {
 			"status": "offline",
 			"version": "0.4.6000",
@@ -16463,7 +16413,7 @@
 		},
 		"https://pds.mkizka.dev/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.mldkyt.com/": {
@@ -16496,6 +16446,11 @@
 			"version": "tranquil 0.10.0",
 			"inviteCodeRequired": true
 		},
+		"https://pds.moldyholdings.com/": {
+			"status": "online",
+			"version": "0.68.2",
+			"inviteCodeRequired": false
+		},
 		"https://pds.moll.blue/": {
 			"status": "online",
 			"version": "0.4.7001",
@@ -16514,6 +16469,11 @@
 		"https://pds.monke.moe/": {
 			"status": "online",
 			"version": "0.4.5069",
+			"inviteCodeRequired": true
+		},
+		"https://pds.monolith.garden/": {
+			"status": "online",
+			"version": "0.7.2",
 			"inviteCodeRequired": true
 		},
 		"https://pds.mononom.se/": {
@@ -16623,7 +16583,7 @@
 		},
 		"https://pds.mylogin.space/": {
 			"status": "online",
-			"version": "0.4.5034",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.myristica.dev/": {
@@ -16654,7 +16614,7 @@
 		"https://pds.nagi.nexus/": {
 			"status": "online",
 			"version": "tranquil 0.10.0",
-			"inviteCodeRequired": true
+			"inviteCodeRequired": false
 		},
 		"https://pds.nahfe.dev/": {
 			"status": "online",
@@ -16881,6 +16841,11 @@
 			"version": "0.4.5051",
 			"inviteCodeRequired": true
 		},
+		"https://pds.noe-t.dev/": {
+			"status": "online",
+			"version": "0.4.6000",
+			"inviteCodeRequired": true
+		},
 		"https://pds.nokiy.net/": {
 			"status": "online",
 			"version": "0.4.5069",
@@ -16899,6 +16864,11 @@
 		"https://pds.nonetype.io/": {
 			"status": "online",
 			"version": "0.4.6000",
+			"inviteCodeRequired": true
+		},
+		"https://pds.nortek.wtf/": {
+			"status": "online",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.notfire.cc/": {
@@ -17138,7 +17108,7 @@
 		},
 		"https://pds.otmns.cc/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.otterlord.dev/": {
@@ -17292,7 +17262,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://pds.petalcat.dev/": {
-			"status": "online",
+			"status": "offline",
 			"version": "tranquil 0.6.7",
 			"inviteCodeRequired": true
 		},
@@ -17383,7 +17353,7 @@
 		},
 		"https://pds.ponente.app/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.pool.net.eu.org/": {
@@ -17658,7 +17628,7 @@
 		},
 		"https://pds.reinvent-trivia.com/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.rekmarks.com/": {
@@ -17683,7 +17653,7 @@
 		},
 		"https://pds.resenha.ink/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.reverb256.ca/": {
@@ -17752,7 +17722,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://pds.rishab.org/": {
-			"status": "offline",
+			"status": "online",
 			"version": "tranquil 0.10.0",
 			"inviteCodeRequired": true
 		},
@@ -17802,7 +17772,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://pds.roppongimfg.xyz/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
@@ -17815,11 +17785,6 @@
 			"status": "online",
 			"version": "0.4.98",
 			"inviteCodeRequired": true
-		},
-		"https://pds.rossipedia.com/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
 		},
 		"https://pds.rougee.app/": {
 			"status": "online",
@@ -17837,7 +17802,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://pds.ruediger123.de/": {
-			"status": "offline",
+			"status": "online",
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
@@ -18018,7 +17983,7 @@
 		},
 		"https://pds.secco.dev/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.seceurity.place/": {
@@ -18068,7 +18033,7 @@
 		},
 		"https://pds.serrahima.dev/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.shadertown.party/": {
@@ -18417,7 +18382,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://pds.spincats.net/": {
-			"status": "offline",
+			"status": "online",
 			"version": "0.4.5049",
 			"inviteCodeRequired": true
 		},
@@ -18488,7 +18453,7 @@
 		},
 		"https://pds.staging.neek.social/": {
 			"status": "online",
-			"version": "v0.15.135",
+			"version": "v0.15.138",
 			"inviteCodeRequired": true
 		},
 		"https://pds.staging.ship.space/": {
@@ -18601,11 +18566,6 @@
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
-		"https://pds.strings.io/": {
-			"status": "offline",
-			"version": null,
-			"inviteCodeRequired": true
-		},
 		"https://pds.stroh.io/": {
 			"status": "online",
 			"version": "0.4.5069",
@@ -18633,7 +18593,7 @@
 		},
 		"https://pds.sunflower.lgbt/": {
 			"status": "online",
-			"version": "tranquil 0.7.1",
+			"version": null,
 			"inviteCodeRequired": true
 		},
 		"https://pds.suranyami.com/": {
@@ -18683,7 +18643,7 @@
 		},
 		"https://pds.systemrush.net/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.t3m8ch.ru/": {
@@ -18748,7 +18708,7 @@
 		},
 		"https://pds.taylorlocus.co.uk/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.techforwhat.xyz/": {
@@ -18765,11 +18725,6 @@
 			"status": "online",
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
-		},
-		"https://pds.techne.computer/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
 		},
 		"https://pds.techne.town/": {
 			"status": "online",
@@ -18846,13 +18801,18 @@
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
+		"https://pds.thcyron.de/": {
+			"status": "online",
+			"version": "0.4.7001",
+			"inviteCodeRequired": true
+		},
 		"https://pds.theblueai.org/": {
 			"status": "online",
 			"version": "0.4.5034",
 			"inviteCodeRequired": false
 		},
 		"https://pds.thefishing.dev/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.193",
 			"inviteCodeRequired": true
 		},
@@ -19302,7 +19262,7 @@
 			"inviteCodeRequired": false
 		},
 		"https://pds.vcsjones.dev/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.193",
 			"inviteCodeRequired": true
 		},
@@ -19518,7 +19478,7 @@
 		},
 		"https://pds.whnc.me/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.wibblywobbly.org/": {
@@ -19703,7 +19663,7 @@
 		},
 		"https://pds.yelm.dev/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.yfrit.social/": {
@@ -19828,12 +19788,12 @@
 		},
 		"https://pds.znsk.ca/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pds.zoeys.cloud/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.5069",
 			"inviteCodeRequired": true
 		},
 		"https://pds.zoned.be/": {
@@ -20048,7 +20008,7 @@
 		},
 		"https://pds2.december.rsky.dev/": {
 			"status": "online",
-			"version": "1.16.0",
+			"version": "1.17.0",
 			"inviteCodeRequired": true
 		},
 		"https://pds2.dolciss.net/": {
@@ -20243,7 +20203,7 @@
 		},
 		"https://pdsingletary.protobase.at/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://pdsr10.wtlq0w.dnslog.cn/": {
@@ -20308,7 +20268,7 @@
 		},
 		"https://philtz.co/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://phl.sh/": {
@@ -20388,7 +20348,7 @@
 		},
 		"https://pleiadian.xsns.jp/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://plumbob.social/": {
@@ -20483,7 +20443,7 @@
 		},
 		"https://postgame-pbhk.protobase.at/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://postx.social/": {
@@ -20683,12 +20643,17 @@
 		},
 		"https://rbnhmr.me/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://rdbmax.xyz/": {
 			"status": "online",
 			"version": "0.4.7001",
+			"inviteCodeRequired": true
+		},
+		"https://reading.lounge.fyi/": {
+			"status": "online",
+			"version": "0.15.0",
 			"inviteCodeRequired": true
 		},
 		"https://redecapivara.social/": {
@@ -20726,18 +20691,13 @@
 			"version": "0.4.5065",
 			"inviteCodeRequired": true
 		},
-		"https://repo.works/": {
-			"status": "offline",
-			"version": null,
-			"inviteCodeRequired": true
-		},
 		"https://repos.fyi/": {
 			"status": "online",
 			"version": "0.4.107",
 			"inviteCodeRequired": true
 		},
 		"https://reszke.dev/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.98",
 			"inviteCodeRequired": true
 		},
@@ -20767,7 +20727,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://rivnak-pds.net/": {
-			"status": "online",
+			"status": "offline",
 			"version": "0.4.6000",
 			"inviteCodeRequired": true
 		},
@@ -21063,7 +21023,7 @@
 		},
 		"https://sequeste.red/": {
 			"status": "online",
-			"version": "tranquil 0.7.1",
+			"version": "tranquil 0.10.0",
 			"inviteCodeRequired": true
 		},
 		"https://seranok.cyou/": {
@@ -21199,6 +21159,11 @@
 		"https://silvexen.org/": {
 			"status": "online",
 			"version": "0.4.5026",
+			"inviteCodeRequired": true
+		},
+		"https://silvi-machine.taileeb6f3.ts.net/": {
+			"status": "online",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://simonian.social/": {
@@ -21337,7 +21302,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://sky.sneaka.lol/": {
-			"status": "offline",
+			"status": "online",
 			"version": "0.5.60",
 			"inviteCodeRequired": true
 		},
@@ -21377,7 +21342,7 @@
 			"inviteCodeRequired": true
 		},
 		"https://smial.at/": {
-			"status": "online",
+			"status": "offline",
 			"version": "v0.1.16-71422f70*",
 			"inviteCodeRequired": true
 		},
@@ -21643,7 +21608,7 @@
 		},
 		"https://social.zaccary.me/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://social.zdf.digital/": {
@@ -21978,7 +21943,7 @@
 		},
 		"https://syu.is/": {
 			"status": "online",
-			"version": "0.6.6",
+			"version": "0.7.2",
 			"inviteCodeRequired": true
 		},
 		"https://t.starshard.space/": {
@@ -22203,7 +22168,7 @@
 		},
 		"https://theatl.social/": {
 			"status": "online",
-			"version": "0.4.5051",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://thegooseandthebear.com/": {
@@ -22303,7 +22268,7 @@
 		},
 		"https://tokyotrax.online/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://tolerance.group/": {
@@ -22363,7 +22328,7 @@
 		},
 		"https://tranquil-pds.mylogin.space/": {
 			"status": "online",
-			"version": "tranquil 0.8.0",
+			"version": "tranquil 0.9.0",
 			"inviteCodeRequired": true
 		},
 		"https://tranquil-test.samantha.wiki/": {
@@ -22598,7 +22563,7 @@
 		},
 		"https://ulfilion.ca/": {
 			"status": "online",
-			"version": "0.4.5069",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://umbrae-spaces.nearhorizon.app/": {
@@ -22688,7 +22653,7 @@
 		},
 		"https://vesuvius.pyroclastic.cloud/": {
 			"status": "online",
-			"version": "0.16.0-rc.1+547eb7bf20",
+			"version": "0.16.0-rc.1+6cd5259ff1",
 			"inviteCodeRequired": true
 		},
 		"https://vicky.rs/": {
@@ -22780,11 +22745,6 @@
 			"status": "online",
 			"version": "0.4.7001",
 			"inviteCodeRequired": true
-		},
-		"https://webhook.site/": {
-			"status": "unreachable",
-			"version": null,
-			"inviteCodeRequired": null
 		},
 		"https://wedembois.biz/": {
 			"status": "online",
@@ -22928,7 +22888,7 @@
 		},
 		"https://x.one.gb.net/": {
 			"status": "online",
-			"version": "0.4.6000",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://xlz.ca/": {
@@ -22947,8 +22907,8 @@
 			"inviteCodeRequired": true
 		},
 		"https://xop.dev/": {
-			"status": "offline",
-			"version": "0.4.6000",
+			"status": "online",
+			"version": "0.4.7001",
 			"inviteCodeRequired": true
 		},
 		"https://xpds.infodox.net/": {
@@ -23173,8 +23133,8 @@
 			"status": "unreachable",
 			"version": null
 		},
-		"https://acidic.website/": {
-			"did": "did:plc:65e5paeyhj7l6yo5ci7adwix",
+		"https://935742f01892.ngrok-free.app/": {
+			"did": "did:plc:q3mbcv3ruvfdyatngjj7yta2",
 			"status": "unreachable",
 			"version": null
 		},
@@ -23185,6 +23145,11 @@
 		},
 		"https://aeoluxjorge.com/": {
 			"did": "did:plc:neaiqhna53cozcntic6wmvcu",
+			"status": "unreachable",
+			"version": null
+		},
+		"https://aeon.netwatch.dev/": {
+			"did": "did:plc:pagzrgpjlsfhxljg5rchn6ow",
 			"status": "unreachable",
 			"version": null
 		},
@@ -23350,17 +23315,12 @@
 		},
 		"https://bluesky-uk-university-labeller.jamienemeth.co.uk/": {
 			"did": "did:plc:zexhusqo6gf4ysqnb4ln3moq",
-			"status": "online",
+			"status": "offline",
 			"version": "0.2.0"
 		},
 		"https://bluesky.bot/": {
 			"did": "did:plc:qgfjm3cs6fi6kdrgrq6tslkq",
 			"status": "online",
-			"version": null
-		},
-		"https://blueskylabeler.org/": {
-			"did": "did:plc:5gf42dtaxhjz6dk6bvk2yiro",
-			"status": "unreachable",
 			"version": null
 		},
 		"https://bonker.stealthbadger.net/": {
@@ -23425,6 +23385,11 @@
 		},
 		"https://bskyvote.zutart.xyz/": {
 			"did": "did:plc:kywtiyz6bkldak6uyh2d2hrn",
+			"status": "unreachable",
+			"version": null
+		},
+		"https://bsl.lgug2z.com/": {
+			"did": "did:plc:p2msyuenusbbtvko74b3al76",
 			"status": "unreachable",
 			"version": null
 		},
@@ -23623,6 +23588,11 @@
 			"status": "unreachable",
 			"version": null
 		},
+		"https://f.rnbw.ca/": {
+			"did": "did:plc:pavhkxlxvwdr22ucmwof2zyj",
+			"status": "unreachable",
+			"version": null
+		},
 		"https://factchecker.potocek.cc/": {
 			"did": "did:plc:gryrqwb446qbbplfaca4jqxi",
 			"status": "unreachable",
@@ -23723,9 +23693,9 @@
 			"status": "online",
 			"version": null
 		},
-		"https://grilledcheese.app/": {
-			"did": "did:plc:5jdjunle4twtclxozfbr4ho2",
-			"status": "offline",
+		"https://group1.blueskylabeler.org/": {
+			"did": "did:plc:ptt6vn7hfnsyufbeycdxv4ty",
+			"status": "unreachable",
 			"version": null
 		},
 		"https://group10.blueskylabeler.org/": {
@@ -23765,11 +23735,6 @@
 		},
 		"https://hiresky.birdwrongs.sh/": {
 			"did": "did:plc:erja3fwzamibgro7va22f2ps",
-			"status": "unreachable",
-			"version": null
-		},
-		"https://host.hololabel.ayrl.in/": {
-			"did": "did:plc:5xba6d65xjraakkuojru42qj",
 			"status": "unreachable",
 			"version": null
 		},
@@ -23843,11 +23808,6 @@
 			"status": "unreachable",
 			"version": null
 		},
-		"https://kind-labeler.bryan.town/": {
-			"did": "did:plc:6kv3w5n5oehbntjpm7izgpy2",
-			"status": "unreachable",
-			"version": null
-		},
 		"https://kink-label.mysti.dev/": {
 			"did": "did:plc:kzxx7bstrw3ualckn6imb2bd",
 			"status": "unreachable",
@@ -23918,9 +23878,14 @@
 			"status": "offline",
 			"version": "0.2.0"
 		},
+		"https://labeler.alexperr.in/": {
+			"did": "did:plc:ou2fmvetjycvro535hc6ppk7",
+			"status": "unreachable",
+			"version": null
+		},
 		"https://labeler.antisubstack.fyi/": {
 			"did": "did:plc:uxjwly6emtgik7juvxxdpl3c",
-			"status": "online",
+			"status": "offline",
 			"version": "0.2.0"
 		},
 		"https://labeler.babesky.cloud/": {
@@ -24055,7 +24020,7 @@
 		},
 		"https://labeler.plural.host/": {
 			"did": "did:plc:g6c6zaif2tjvdlmkkibj2avz",
-			"status": "offline",
+			"status": "online",
 			"version": null
 		},
 		"https://labeler.pmsky.social/": {
@@ -24071,6 +24036,11 @@
 		"https://labeler.pub-search.waow.tech/": {
 			"did": "did:plc:aywbh7hovtsqpv2pzkldmqdv",
 			"status": "unreachable",
+			"version": null
+		},
+		"https://labeler.rabble.radio/": {
+			"did": "did:plc:zwgoyedb6ciomgjut2anmd4t",
+			"status": "online",
 			"version": null
 		},
 		"https://labeler.rc01.footsie.ai/": {
@@ -24218,6 +24188,11 @@
 			"status": "online",
 			"version": "0.2.0"
 		},
+		"https://labels.roblox.social/": {
+			"did": "did:plc:p6eqp5xkulucs6ebeoqtveze",
+			"status": "unreachable",
+			"version": null
+		},
 		"https://labels.stech-gcp-labels.com/": {
 			"did": "did:plc:oubsyca6hhgqhmbbk27lvs7c",
 			"status": "online",
@@ -24252,6 +24227,11 @@
 			"did": "did:plc:nwrcwcrhpkgrqqvkg3lmaqky",
 			"status": "online",
 			"version": "0.2.0"
+		},
+		"https://leftsky.app/": {
+			"did": "did:plc:ptcoa3t3caaunvx6y3bfnvxl",
+			"status": "unreachable",
+			"version": null
 		},
 		"https://li.ngu.ist/": {
 			"did": "did:plc:fczgapyg5xli5ejaul5z6axq",
@@ -24373,11 +24353,6 @@
 			"status": "unreachable",
 			"version": null
 		},
-		"https://mod.sunaba.network/": {
-			"did": "did:plc:hjhlwomi2kwyrss5w5i5l7xq",
-			"status": "unreachable",
-			"version": null
-		},
 		"https://mod.tps.social/": {
 			"did": "did:plc:shnsowbkbeqkeexyqdb7r4kq",
 			"status": "unreachable",
@@ -24465,11 +24440,6 @@
 		},
 		"https://neurolabels.com/": {
 			"did": "did:plc:da6dcqs7xvciyvvq6dtyedqw",
-			"status": "unreachable",
-			"version": null
-		},
-		"https://newark-cabinets-ser-foam.trycloudflare.com/": {
-			"did": "did:plc:4yghks6ix2pdfkxwir4xl6ol",
 			"status": "unreachable",
 			"version": null
 		},
@@ -24708,11 +24678,6 @@
 			"status": "unreachable",
 			"version": null
 		},
-		"https://ozone.dingdongdata.com/": {
-			"did": "did:plc:3o4ajsgts2fsuexm5ai6wln5",
-			"status": "unreachable",
-			"version": null
-		},
 		"https://ozone.elt.lat/": {
 			"did": "did:plc:a6lsgsyqpzzqjxhxea6oprdd",
 			"status": "unreachable",
@@ -24733,8 +24698,8 @@
 			"status": "unreachable",
 			"version": null
 		},
-		"https://ozone.fandomsky.net/": {
-			"did": "did:plc:64jp26k5qmkevacivliezf43",
+		"https://ozone.feedmod.fema.monster/": {
+			"did": "did:plc:p7j6hgyrgdmcemibtgl64eyq",
 			"status": "unreachable",
 			"version": null
 		},
@@ -24808,11 +24773,6 @@
 			"status": "unreachable",
 			"version": null
 		},
-		"https://ozone.latinsky.app/": {
-			"did": "did:plc:gqq67nt6m4tdloyvociw7ikr",
-			"status": "unreachable",
-			"version": null
-		},
 		"https://ozone.leftlists.nl/": {
 			"did": "did:plc:ga66e2xr4a4kfdqhldrge4yq",
 			"status": "unreachable",
@@ -24827,11 +24787,6 @@
 			"did": "did:plc:efaz6ltri35qqem4jwx6slac",
 			"status": "unreachable",
 			"version": null
-		},
-		"https://ozone.meozk.app/": {
-			"did": "did:plc:r5ju6hyf6p7lufdpelj37wnk",
-			"status": "offline",
-			"version": "0.1.159"
 		},
 		"https://ozone.moderation.moe/": {
 			"did": "did:plc:cnn3jrtucivembf66xe6fdfs",
@@ -24853,11 +24808,6 @@
 			"status": "unreachable",
 			"version": null
 		},
-		"https://ozone.news.aendra.dev/": {
-			"did": "did:plc:5qgvgk3swxadfjxzlk2vp55m",
-			"status": "unreachable",
-			"version": null
-		},
 		"https://ozone.nmatsui.work/": {
 			"did": "did:plc:fckjqanjagumq5qw4ozwj7go",
 			"status": "unreachable",
@@ -24865,6 +24815,11 @@
 		},
 		"https://ozone.noirot.nyc/": {
 			"did": "did:plc:byfitnu3kaxcjtdwx7g3wgob",
+			"status": "unreachable",
+			"version": null
+		},
+		"https://ozone.nortek.wtf/": {
+			"did": "did:plc:n3rtidyyvj47hu4o6cnmmfpj",
 			"status": "unreachable",
 			"version": null
 		},
@@ -24885,7 +24840,7 @@
 		},
 		"https://ozone.oshi.support/": {
 			"did": "did:plc:znm6hcs2ydm2o3u7zwrspjlu",
-			"status": "online",
+			"status": "offline",
 			"version": "0.1.38"
 		},
 		"https://ozone.pbblr.com/": {
@@ -25053,6 +25008,11 @@
 			"status": "unreachable",
 			"version": null
 		},
+		"https://ozone.w3igg.com/": {
+			"did": "did:plc:pozgajl56zcftf6nzps46z65",
+			"status": "unreachable",
+			"version": null
+		},
 		"https://ozone.wsocial.cloud/": {
 			"did": "did:plc:am3r5ugi44s26fwouvel7mrz",
 			"status": "online",
@@ -25084,7 +25044,7 @@
 			"version": null
 		},
 		"https://ozoneskymap.fema.monster/": {
-			"did": "did:plc:l37i5se642dgeb7kmrdwoqv4",
+			"did": "did:plc:psup7nydt3hc7pjgs264ypvo",
 			"status": "unreachable",
 			"version": null
 		},
@@ -25118,11 +25078,6 @@
 			"status": "online",
 			"version": "0.1.0"
 		},
-		"https://pds-label.madebydanny.uk/": {
-			"did": "did:plc:dxbr6w7nlfr3b6mkeqorsoje",
-			"status": "unreachable",
-			"version": null
-		},
 		"https://pds-labeler.cirrus.earth/": {
 			"did": "did:plc:xpe6zm4wmse4work4mkkzze5",
 			"status": "online",
@@ -25155,11 +25110,6 @@
 		},
 		"https://pokemon-starter-labeler.aonokishi.com/": {
 			"did": "did:plc:l7anj3kjzmojg7bbkibzcebg",
-			"status": "unreachable",
-			"version": null
-		},
-		"https://politicians.money/": {
-			"did": "did:plc:6eumqlmq3ue6re55kjmtn6b6",
 			"status": "unreachable",
 			"version": null
 		},
@@ -25233,6 +25183,11 @@
 			"status": "unreachable",
 			"version": null
 		},
+		"https://radiantpathslabeler.xyz/": {
+			"did": "did:plc:p3xrn75k25pxb7rpnkx3dznw",
+			"status": "unreachable",
+			"version": null
+		},
 		"https://random-labeler.bsky.girigiribauer.com/": {
 			"did": "did:plc:hmru2ho6zjm2kuigwfirq6td",
 			"status": "online",
@@ -25263,11 +25218,6 @@
 			"status": "online",
 			"version": "0.2.0"
 		},
-		"https://rubyevents.atp.shkm.dev/": {
-			"did": "did:plc:5vj2izx5d5zv6iyn2o4o3fwq",
-			"status": "unreachable",
-			"version": null
-		},
 		"https://rules.techne.computer/": {
 			"did": "did:plc:eob7imjodrvoexpiw4i3r474",
 			"status": "online",
@@ -25295,6 +25245,11 @@
 		},
 		"https://seinfeldlabeler.duckdns.org/": {
 			"did": "did:plc:jrqzgzd5ix756yetti7s6g2x",
+			"status": "unreachable",
+			"version": null
+		},
+		"https://shadowbanner.org/": {
+			"did": "did:plc:q2xsp2z6li7wlzet4ova2edb",
 			"status": "unreachable",
 			"version": null
 		},
@@ -25393,11 +25348,6 @@
 			"status": "online",
 			"version": null
 		},
-		"https://techcommunity.labelers.lance.boston/": {
-			"did": "did:plc:5wjv77wuqykwphe7lgimldh6",
-			"status": "unreachable",
-			"version": null
-		},
 		"https://test-labeler-43512.shatteredsky.net/": {
 			"did": "did:plc:m6adptn62dcahfaq34tce3j5",
 			"status": "online",
@@ -25438,13 +25388,8 @@
 			"status": "unreachable",
 			"version": null
 		},
-		"https://time.bsky.my/": {
-			"did": "did:plc:6dla7xy2kvakqvhj566tmwbe",
-			"status": "unreachable",
-			"version": null
-		},
-		"https://tm.silencebrand.xyz/": {
-			"did": "did:plc:657bbv43hgcuypiqbkuuiz4s",
+		"https://time.khronos.world/": {
+			"did": "did:plc:pbmxe3tfpkts72wi74weijpo",
 			"status": "unreachable",
 			"version": null
 		},
@@ -25458,11 +25403,6 @@
 			"status": "online",
 			"version": "0.2.0"
 		},
-		"https://topchicken-labeler-production.up.railway.app/": {
-			"did": "did:plc:5l4rokpixckbqfvbsco756rl",
-			"status": "unreachable",
-			"version": null
-		},
 		"https://trainman.comintern.social/": {
 			"did": "did:plc:bpcbhiqpdvno7tyhffnco7dm",
 			"status": "unreachable",
@@ -25472,11 +25412,6 @@
 			"did": "did:plc:wcgz2los3zp2mpcgujsdb37p",
 			"status": "offline",
 			"version": "0.2.0"
-		},
-		"https://trustcon-labeler.fly.dev/": {
-			"did": "did:plc:5jv4bzk2pitgnypnqjdcgpom",
-			"status": "unreachable",
-			"version": null
 		},
 		"https://untonsured-kelsi-symbiotical.ngrok-free.app/": {
 			"did": "did:plc:7q62iuxezg2w723o5k4ce6r5",
@@ -25505,6 +25440,11 @@
 		},
 		"https://verified.observer/": {
 			"did": "did:plc:ecl4csxtybwgw5r45kmaditp",
+			"status": "unreachable",
+			"version": null
+		},
+		"https://verifiedbsky.westeurope.cloudapp.azure.com/": {
+			"did": "did:plc:px34esz3zqocesnhjoyllu7q",
 			"status": "unreachable",
 			"version": null
 		},
@@ -25585,11 +25525,6 @@
 		},
 		"https://xmasblock.aendra.dev/": {
 			"did": "did:plc:kaxwwanamixuvfylzuwnejqh",
-			"status": "unreachable",
-			"version": null
-		},
-		"https://yoxclan.fr/": {
-			"did": "did:plc:5rzpsoy4ziaq3njwinrp6ypc",
 			"status": "unreachable",
 			"version": null
 		},
@@ -25695,6 +25630,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:abelian-dadao.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:abelian-falchion.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -25766,8 +25706,8 @@
 			"labeler": null
 		},
 		"did:web:abelian-santoku.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:abelian-schiavona.test.pds.did.bot": {
@@ -26120,6 +26060,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:aleph-xiphos.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:alexandrite-dormouse.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -26258,6 +26203,11 @@
 		"did:web:alternating-rhomphaia.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:alternating-schiavona.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:alternating-scramasax.test.pds.did.bot": {
@@ -26588,6 +26538,11 @@
 		"did:web:asymptote-greatsword.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:asymptote-harpe-2.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:asymptote-karambit.test.pds.did.bot": {
@@ -26988,6 +26943,11 @@
 		"did:web:axiom-khanjarli.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:axiom-kris.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:axiom-makhaira.test.pds.did.bot": {
@@ -28165,6 +28125,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:category-cutlass.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:category-dirk.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -28181,8 +28146,8 @@
 			"labeler": null
 		},
 		"did:web:category-greatsword.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:category-jambiya.test.pds.did.bot": {
@@ -28350,6 +28315,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:centralizer-gladius.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:centralizer-hamidashi.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -28468,6 +28438,11 @@
 		"did:web:chalcedony-echidna.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:chalcedony-gundi.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:chalcedony-jaguarundi.test.pds.did.bot": {
@@ -28826,8 +28801,8 @@
 			"labeler": null
 		},
 		"did:web:clique-spatha.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:clique-stiletto.test.pds.did.bot": {
@@ -29321,8 +29296,8 @@
 			"labeler": null
 		},
 		"did:web:cohomology-shuriken.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:cohomology-takouba.test.pds.did.bot": {
@@ -29351,8 +29326,8 @@
 			"labeler": null
 		},
 		"did:web:cokernel-changdao.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:cokernel-chilanum.test.pds.did.bot": {
@@ -29825,6 +29800,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:computable-shuriken.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:computable-stiletto.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -29878,6 +29858,11 @@
 		"did:web:congruence-anelace.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:congruence-backsword.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:congruence-baghnakh.test.pds.did.bot": {
@@ -29983,6 +29968,11 @@
 		"did:web:congruence-miaodao.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:congruence-montante.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:congruence-nodachi.test.pds.did.bot": {
@@ -30271,8 +30261,8 @@
 			"labeler": null
 		},
 		"did:web:conjecture-machete.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:conjecture-messer.test.pds.did.bot": {
@@ -30403,6 +30393,11 @@
 		"did:web:continuum-gladius.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:continuum-jambiya.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:continuum-kampilan.test.pds.did.bot": {
@@ -30573,6 +30568,11 @@
 		"did:web:contravariant-misericorde.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:contravariant-nimcha.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:contravariant-pata.test.pds.did.bot": {
@@ -30750,6 +30750,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:convolution-baselard.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:convolution-bunka.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -30848,6 +30853,11 @@
 		"did:web:convolution-pata.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:convolution-pichangatti.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:convolution-pinuti.test.pds.did.bot": {
@@ -31110,6 +31120,11 @@
 			"pds": "https://social.corviform.gay/",
 			"labeler": null
 		},
+		"did:web:coset-aikuchi.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:coset-akinaka.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -31248,6 +31263,11 @@
 		"did:web:coset-seax.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:coset-spadroon.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:coset-takouba.test.pds.did.bot": {
@@ -31516,8 +31536,8 @@
 			"labeler": null
 		},
 		"did:web:covariant-pinuti.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:covariant-poniard.test.pds.did.bot": {
@@ -31573,6 +31593,11 @@
 		"did:web:cucumber.cat": {
 			"status": "online",
 			"pds": "https://pds.vvill.dev/",
+			"labeler": null
+		},
+		"did:web:cuentamos.byjp.me": {
+			"status": "online",
+			"pds": "https://eurosky.social/",
 			"labeler": null
 		},
 		"did:web:currydidweb.afternooncurry.com": {
@@ -31871,8 +31896,8 @@
 			"labeler": null
 		},
 		"did:web:decidable-rhomphaia-2.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:decidable-rhomphaia.test.pds.did.bot": {
@@ -32036,8 +32061,8 @@
 			"labeler": null
 		},
 		"did:web:dense-falchion.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:dense-flyssa.test.pds.did.bot": {
@@ -32056,8 +32081,8 @@
 			"labeler": null
 		},
 		"did:web:dense-kalis.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:dense-kampilan.test.pds.did.bot": {
@@ -32580,6 +32605,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:digraph-kodachi.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:digraph-kris.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -32618,6 +32648,16 @@
 		"did:web:dihedral-cinquedea.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:dihedral-dusack.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
+		"did:web:dihedral-firangi-2.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:dihedral-flyssa.test.pds.did.bot": {
@@ -32860,6 +32900,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:discriminant-xiphos.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:discriminant-yataghan.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -32968,6 +33013,11 @@
 		"did:web:divergence-messer.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:divergence-palash.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:divergence-rapier.test.pds.did.bot": {
@@ -33166,8 +33216,8 @@
 			"labeler": null
 		},
 		"did:web:eigenvalue-falchion.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:eigenvalue-flyssa.test.pds.did.bot": {
@@ -33256,8 +33306,8 @@
 			"labeler": null
 		},
 		"did:web:eigenvalue-shashka.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:eigenvalue-shortsword-2.test.pds.did.bot": {
@@ -33338,6 +33388,11 @@
 		"did:web:eigenvector-jambiya.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:eigenvector-khanjar.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:eigenvector-kodachi.test.pds.did.bot": {
@@ -33611,8 +33666,8 @@
 			"labeler": null
 		},
 		"did:web:ergodic-broadsword.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:ergodic-espadon.test.pds.did.bot": {
@@ -33896,8 +33951,8 @@
 			"labeler": null
 		},
 		"did:web:euclidean-rondel.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:euclidean-schiavona.test.pds.did.bot": {
@@ -34201,8 +34256,8 @@
 			"labeler": null
 		},
 		"did:web:fractal-barong.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:fractal-braquemart.test.pds.did.bot": {
@@ -34460,6 +34515,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:functor-pichangatti.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:functor-poniard.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -34628,6 +34688,11 @@
 		"did:web:genus-kalis.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:genus-khanjarli.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:genus-kodachi-2.test.pds.did.bot": {
@@ -35250,6 +35315,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:groupoid-seax.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:groupoid-storta.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -35861,8 +35931,8 @@
 			"labeler": null
 		},
 		"did:web:homology-kopis.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:homology-machete.test.pds.did.bot": {
@@ -35986,8 +36056,8 @@
 			"labeler": null
 		},
 		"did:web:homotopy-honesuki.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:homotopy-kampilan.test.pds.did.bot": {
@@ -36480,6 +36550,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:idempotent-khanda.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:idempotent-khopesh.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -36526,8 +36601,8 @@
 			"labeler": null
 		},
 		"did:web:idempotent-seax.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:idempotent-shortsword.test.pds.did.bot": {
@@ -36920,6 +36995,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:injection-nimcha.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:injection-odachi.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -37046,8 +37126,8 @@
 			"labeler": null
 		},
 		"did:web:integral-cleaver.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:integral-dirk-2.test.pds.did.bot": {
@@ -37208,6 +37288,11 @@
 		"did:web:involution-firangi.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:involution-golok.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:involution-gunong.test.pds.did.bot": {
@@ -37570,6 +37655,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:isoperimetric-makhaira.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:isoperimetric-odachi.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -37590,6 +37680,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:isoperimetric-sapara.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:isoperimetric-scimitar-2.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -37598,6 +37693,11 @@
 		"did:web:isoperimetric-shamshir.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:isoperimetric-shortsword.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:isoperimetric-shuriken.test.pds.did.bot": {
@@ -37776,6 +37876,11 @@
 			"labeler": null
 		},
 		"did:web:jacobian-xiphos.test.pds.did.bot": {
+			"status": "online",
+			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:jacobian-yanmaodao.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
@@ -38065,6 +38170,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:laplacian-nimcha.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:laplacian-ninjato.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -38173,6 +38283,11 @@
 		"did:web:lebesgue-broadsword.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:lebesgue-changdao.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:lebesgue-cleaver.test.pds.did.bot": {
@@ -38636,8 +38751,8 @@
 			"labeler": null
 		},
 		"did:web:locus-kampilan.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:locus-keris.test.pds.did.bot": {
@@ -38856,8 +38971,8 @@
 			"labeler": null
 		},
 		"did:web:martingale-baghnakh.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:martingale-chilanum.test.pds.did.bot": {
@@ -38990,6 +39105,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:martingale-scramasax.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:martingale-shuriken.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -39018,6 +39138,11 @@
 		"did:web:matrix-baghnakh.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:matrix-baselard.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:matrix-bebut.test.pds.did.bot": {
@@ -39106,8 +39231,8 @@
 			"labeler": null
 		},
 		"did:web:matrix-shamshir.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:matrix-shotel.test.pds.did.bot": {
@@ -39266,8 +39391,8 @@
 			"labeler": null
 		},
 		"did:web:modulus-jambiya.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:modulus-kalis.test.pds.did.bot": {
@@ -39280,6 +39405,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:modulus-khanjarli.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:modulus-khopesh.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -39288,6 +39418,11 @@
 		"did:web:modulus-kilij.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:modulus-koncerz.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:modulus-kopis.test.pds.did.bot": {
@@ -39620,6 +39755,11 @@
 			"pds": "https://pds.mononom.se/",
 			"labeler": null
 		},
+		"did:web:morganite-aye.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:morganite-hoopoe.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -39871,8 +40011,8 @@
 			"labeler": null
 		},
 		"did:web:multinomial-gyuto.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:multinomial-harpe.test.pds.did.bot": {
@@ -39891,8 +40031,8 @@
 			"labeler": null
 		},
 		"did:web:multinomial-kampilan.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:multinomial-keris.test.pds.did.bot": {
@@ -40068,6 +40208,11 @@
 		"did:web:nephrite-tenrec.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:nephrite-trogon.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:nephrite-wombat.test.pds.did.bot": {
@@ -40646,8 +40791,8 @@
 			"labeler": null
 		},
 		"did:web:octonion-makhaira-2.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:octonion-misericorde.test.pds.did.bot": {
@@ -40698,6 +40843,11 @@
 		"did:web:octonion-takouba.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:octonion-xiphos-2.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:octonion-zweihander.test.pds.did.bot": {
@@ -41576,8 +41726,8 @@
 			"labeler": null
 		},
 		"did:web:parabola-rondel-2.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:parabola-santoku.test.pds.did.bot": {
@@ -41846,8 +41996,8 @@
 			"labeler": null
 		},
 		"did:web:permutation-kopis-2.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:permutation-liuyedao.test.pds.did.bot": {
@@ -42026,8 +42176,8 @@
 			"labeler": null
 		},
 		"did:web:planar-baghnakh.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:planar-braquemart.test.pds.did.bot": {
@@ -42210,9 +42360,19 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:polynomial-flyssa.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:polynomial-ginunting.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:polynomial-harpe.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:polynomial-jian.test.pds.did.bot": {
@@ -42236,8 +42396,8 @@
 			"labeler": null
 		},
 		"did:web:polynomial-katana.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:polynomial-khanjar.test.pds.did.bot": {
@@ -42273,6 +42433,11 @@
 		"did:web:polynomial-rapier-2.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:polynomial-scimitar.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:polynomial-sica.test.pds.did.bot": {
@@ -42463,6 +42628,11 @@
 		"did:web:postulate-deba.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:postulate-estoc.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:postulate-ginunting.test.pds.did.bot": {
@@ -42715,6 +42885,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:projective-pugio.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:projective-rondel.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -42756,8 +42931,8 @@
 			"labeler": null
 		},
 		"did:web:projective-yanmaodao.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:pubs.social.clipsymphony.com": {
@@ -44160,6 +44335,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:scalar-falchion.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:scalar-gladius.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -44826,7 +45006,7 @@
 			"labeler": null
 		},
 		"did:web:smial.at": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://smial.at/",
 			"labeler": null
 		},
@@ -44978,6 +45158,11 @@
 		"did:web:sobolev-kukri.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:sobolev-messer.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:sobolev-nimcha.test.pds.did.bot": {
@@ -45235,6 +45420,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:stabilizer-sabre.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:stabilizer-shamshir.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -45253,6 +45443,11 @@
 		"did:web:stabilizer-spatha.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:stabilizer-tachi.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:stabilizer-urumi.test.pds.did.bot": {
@@ -45313,6 +45508,11 @@
 		"did:web:stochastic-baghnakh.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:stochastic-bebut.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:stochastic-bolo.test.pds.did.bot": {
@@ -45685,6 +45885,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:surjection-shamshir-2.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:surjection-shashka.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -45986,8 +46191,8 @@
 			"labeler": null
 		},
 		"did:web:symmetric-khanjarli.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:symmetric-kopis.test.pds.did.bot": {
@@ -46015,9 +46220,19 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:symmetric-rondel.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:symmetric-schiavona.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:symmetric-shotel.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:symmetric-sujihiki-2.test.pds.did.bot": {
@@ -46031,8 +46246,8 @@
 			"labeler": null
 		},
 		"did:web:symmetric-szabla.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:symmetric-takouba.test.pds.did.bot": {
@@ -46073,6 +46288,11 @@
 		"did:web:symplectic-dirk.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:symplectic-flamberge.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:symplectic-flyssa.test.pds.did.bot": {
@@ -46138,6 +46358,11 @@
 		"did:web:symplectic-messer.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:symplectic-palash.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
 			"labeler": null
 		},
 		"did:web:symplectic-poniard.test.pds.did.bot": {
@@ -46455,6 +46680,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:theorem-falcata.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:theorem-falchion.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -46636,6 +46866,11 @@
 			"labeler": null
 		},
 		"did:web:topos-kaiken.test.pds.did.bot": {
+			"status": "online",
+			"pds": "https://pds.did.bot/",
+			"labeler": null
+		},
+		"did:web:topos-khanjarli.test.pds.did.bot": {
 			"status": "unreachable",
 			"pds": null,
 			"labeler": null
@@ -46706,8 +46941,8 @@
 			"labeler": null
 		},
 		"did:web:topos-takouba.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:topos-urumi.test.pds.did.bot": {
@@ -47120,6 +47355,11 @@
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
+		"did:web:transpose-khanjarli.test.pds.did.bot": {
+			"status": "unreachable",
+			"pds": null,
+			"labeler": null
+		},
 		"did:web:transpose-kilij.test.pds.did.bot": {
 			"status": "online",
 			"pds": "https://pds.did.bot/",
@@ -47176,8 +47416,8 @@
 			"labeler": null
 		},
 		"did:web:transpose-shotel.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:transpose-stiletto.test.pds.did.bot": {
@@ -47716,8 +47956,8 @@
 			"labeler": null
 		},
 		"did:web:wronskian-sica.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:wronskian-sujihiki.test.pds.did.bot": {
@@ -47791,8 +48031,8 @@
 			"labeler": null
 		},
 		"did:web:zeta-chilanum.test.pds.did.bot": {
-			"status": "unreachable",
-			"pds": null,
+			"status": "online",
+			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-cinquedea.test.pds.did.bot": {
@@ -47811,162 +48051,162 @@
 			"labeler": null
 		},
 		"did:web:zeta-deba.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-dirk.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-espadon.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-estoc-2.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-estoc.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-falchion.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-ginunting.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-gladius.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-golok.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-jambiya.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-jian.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-kampilan.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-karabela.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-khopesh.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-kilij.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-kindjal.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-koncerz.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-kris.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-makhaira.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-misericorde.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-nimcha.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-ninjato.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-nodachi.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-pata.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-pichangatti.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-pugio.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-rhomphaia.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-sapara.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-seax.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-shuriken.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-szabla.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zeta-yataghan.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
@@ -47981,32 +48221,32 @@
 			"labeler": null
 		},
 		"did:web:zircon-civet.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zircon-grebe.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zircon-serval.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zircon-swift.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zircon-viscacha.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		},
 		"did:web:zircon-wagtail.test.pds.did.bot": {
-			"status": "online",
+			"status": "offline",
 			"pds": "https://pds.did.bot/",
 			"labeler": null
 		}

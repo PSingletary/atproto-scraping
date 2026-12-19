@@ -1,9 +1,9 @@
 {
 	"did": "did:web:endomorphism-pugio.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "d7Uup18qKBoUdtY3-piGQUQ0D844d9ba3YCO8V9QDvY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

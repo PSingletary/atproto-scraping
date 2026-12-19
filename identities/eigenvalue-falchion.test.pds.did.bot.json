@@ -1,6 +1,9 @@
 {
 	"did": "did:web:eigenvalue-falchion.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "r0-mJZPtS52Th4UJTKRuVBKbA0BiXEjWvSW8dnpGZyQ",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

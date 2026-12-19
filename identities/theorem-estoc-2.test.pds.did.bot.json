@@ -1,9 +1,9 @@
 {
 	"did": "did:web:theorem-estoc-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "X4pmiocoLsI44uBuClXYodTi5uVAj44-TPw9EqocvZQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

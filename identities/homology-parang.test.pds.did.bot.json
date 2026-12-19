@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homology-parang.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "iCMoHMvhTfMT-G69ezv3EsqUoP0srl2iDnYsbBIYQJk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

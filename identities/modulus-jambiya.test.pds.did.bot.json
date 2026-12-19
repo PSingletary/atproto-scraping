@@ -1,6 +1,9 @@
 {
 	"did": "did:web:modulus-jambiya.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "BzYgdyQwvWKBcywM5moF1bFOjoV-J6USaX4ta5KIDX8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

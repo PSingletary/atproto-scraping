@@ -1,6 +1,9 @@
 {
 	"did": "did:web:multinomial-kampilan.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "N4Gy2t_v_E3LhfbqpzmlpdLJhHK1M_lIl2bhqOSs27w",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

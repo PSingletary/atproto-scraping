@@ -1,9 +1,9 @@
 {
 	"did": "did:web:asymptote-aikuchi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "mAKcx2jikFR526v-Yt-Ha0bha6GTRWit3k1VeIHBYQk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:asymptote-poniard.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "C7MFgY5c4IAbQNWXAigR_v5bnDxlIWOnQYNGtBT1NbM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

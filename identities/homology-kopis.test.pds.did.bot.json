@@ -1,6 +1,9 @@
 {
 	"did": "did:web:homology-kopis.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "FyHuqxp1IMYX-CrM1Xlopp0DS5bB_LQd7aU_SK4Jejw",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:martingale-baghnakh.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "PJcKF6CUuz8kOOtiAniH3XQtuWNSHY_-SZkki_Je37Q",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

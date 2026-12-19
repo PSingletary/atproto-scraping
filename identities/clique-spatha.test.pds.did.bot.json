@@ -1,6 +1,9 @@
 {
 	"did": "did:web:clique-spatha.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "cmJ0ckU-inzKR9nzxaviumURI8tQujp_n_t6d4g9q3o",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

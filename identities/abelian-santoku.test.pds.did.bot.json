@@ -1,6 +1,9 @@
 {
 	"did": "did:web:abelian-santoku.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "fu9U4JH5npwhFfT575cAdqAVhWXvVpUT3JlBj3WYaos",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

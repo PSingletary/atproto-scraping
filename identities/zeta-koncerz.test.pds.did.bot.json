@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-koncerz.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "LFBaHxjYIVWXiTF30ip0eaHOwTCr3HkGaz7MvJzedUI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795157101712,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

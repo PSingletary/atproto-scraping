@@ -1,6 +1,9 @@
 {
 	"did": "did:web:decidable-rhomphaia-2.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "5kDV35-nQbwliG4aIK9LOYnLxiovwO87GVzjeS89WRI",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:matrix-shamshir.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "XiZb4A_V7OkBw1zxVdsjezrweoNpFdEtKIfxkJCtE8g",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

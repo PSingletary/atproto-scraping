@@ -1,6 +1,9 @@
 {
 	"did": "did:web:cohomology-shuriken.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "YbE9dVgMz9xjfoFFBB4S0Fp_eNgevMmWPmkGono337I",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:coefficient-montante.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "BbP6nr78-NC8SiSo9mjmBYdL6BtWbPGn81xP1RLGC2w",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

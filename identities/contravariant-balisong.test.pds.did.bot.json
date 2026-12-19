@@ -1,9 +1,9 @@
 {
 	"did": "did:web:contravariant-balisong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "BLn0hOvwID6yhlIf43DvfBW2ViJfXvbPgn3d_aV7frM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

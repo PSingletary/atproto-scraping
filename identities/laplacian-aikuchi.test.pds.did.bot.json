@@ -1,9 +1,9 @@
 {
 	"did": "did:web:laplacian-aikuchi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "dRN3q50my_r179pt7DyJWCUw9H3ilpFks8C1GB6Ez3k",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

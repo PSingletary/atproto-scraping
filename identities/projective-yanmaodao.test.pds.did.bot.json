@@ -1,6 +1,9 @@
 {
 	"did": "did:web:projective-yanmaodao.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "jZbt_Y_oYVXXLuOJdrYA2YSricFSFajHZ-bHKrXsYOQ",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

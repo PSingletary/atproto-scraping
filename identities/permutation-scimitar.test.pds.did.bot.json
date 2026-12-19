@@ -1,9 +1,9 @@
 {
 	"did": "did:web:permutation-scimitar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "rL30Ip5x107l4FG3dDEoDnalNQdpuGdJb8KPmPHZrbc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

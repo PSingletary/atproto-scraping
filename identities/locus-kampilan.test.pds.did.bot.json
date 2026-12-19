@@ -1,6 +1,9 @@
 {
 	"did": "did:web:locus-kampilan.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "VCAfv6_vuF5VE1qPZvbTBEHic6lCrhNWVZBMhlswsJk",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

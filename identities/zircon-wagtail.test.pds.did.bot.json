@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zircon-wagtail.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "yA65FXVHJyzIrar6NkNNURFrWSlmdWp0TE3CSmlXFzo",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792037291548,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

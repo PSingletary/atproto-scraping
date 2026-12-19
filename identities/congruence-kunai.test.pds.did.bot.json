@@ -1,9 +1,9 @@
 {
 	"did": "did:web:congruence-kunai.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "4uy6d71j0JkHekcpdmc5h7Dea-eRkv24sGHE7SXtbuM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

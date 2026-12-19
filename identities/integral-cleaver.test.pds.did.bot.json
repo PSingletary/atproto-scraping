@@ -1,6 +1,9 @@
 {
 	"did": "did:web:integral-cleaver.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "c0vaWDIAXWjzA_hw5VU_uZP2K2fYYQ6ciVQtY3AoAh0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

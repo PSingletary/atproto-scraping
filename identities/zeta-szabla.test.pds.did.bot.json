@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-szabla.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "D1HeNFuLbwkpgE9NhuI4fGEfeFaLLCiy38AClg--9Zg",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795765688710,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

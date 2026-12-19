@@ -1,9 +1,9 @@
 {
 	"did": "did:web:laplacian-bichuwa.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "mC9aqttaDh4eRzB6XD2OjeOFALIvSzSKiawMVKZSLFk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:covariant-tachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "c-hgqMPEQpW8ynct9V04paaR6vnC2kMtCfD0Fotgt-8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

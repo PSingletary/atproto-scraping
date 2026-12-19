@@ -1,6 +1,9 @@
 {
 	"did": "did:web:euclidean-rondel.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "f7nsjh61jQX7w1n7o5LmN0vZvjJ4Z5xf1ANdYmx8PjA",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-falchion.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "jr6klEVC9BJ_uWOSKauqTIbggL9Wp0hCjo-_drOXDgk",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797485125662,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

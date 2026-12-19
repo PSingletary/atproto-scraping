@@ -1,9 +1,9 @@
 {
 	"did": "did:web:determinant-pichangatti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "piBOIv8Lh3ZNutGEJKKchEZa0i7ApW0KrLhqHWuUz0M",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

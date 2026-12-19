@@ -1,6 +1,9 @@
 {
 	"did": "did:web:zeta-chilanum.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "BfcAy_dapfER6qqW_vMa1ZfYhZrOI0YxEH6j0RODjlY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

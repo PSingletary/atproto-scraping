@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orthogonal-shotel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "5exjfOIUtVkHRfgEsn2z2mwJ5C67w4FVGIyInrlJsU8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:euclidean-nakiri.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "FjVBoNInoEX0RhiJsSiu80DEpa-mMLwoVsLTCy7OO-s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

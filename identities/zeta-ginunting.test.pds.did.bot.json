@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-ginunting.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "rNywIQPIr8d1XAGqLrYw0eF-rdtC4PCQhk_epyKwoeI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795157101712,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

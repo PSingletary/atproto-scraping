@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-jian.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "PBqDBIgI430rlffwXwuKmiJxhJezLpwd5J2c53Vzunw",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796344982209,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

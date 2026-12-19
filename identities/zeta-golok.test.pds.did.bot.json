@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-golok.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "ktdI_A6Bql7C-rt5FoeW4PvD3BTflIfCXnUIqsA9JzU",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794375647337,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:topos-takouba.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "xFwSFFLqNp4l_HfNeo92MJHV4niQELleuE34wXwROvI",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

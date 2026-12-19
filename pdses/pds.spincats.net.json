@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.spincats.net/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791872673174,
-	"errorAt": 1797570559952
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:continuum-anelace.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "svNxq50DZ7gdNiW7OKoj1BXbwrgh50fbP-m86oeO9W8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

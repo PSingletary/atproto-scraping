@@ -1,9 +1,9 @@
 {
 	"did": "did:web:digraph-akinaka.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "R6V53ZJTQ_nrO7_WViiI_pPTmgfE_ZSgni6-hi9HSzo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:covariant-pinuti.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "f-0Et7dMN0LS-Nxb_9BQZLIcqpoLdGe1b_TdrS71unU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:ergodic-broadsword.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "SSICgZ0A8kugndzcS5WzX3A0VADlsx3gDVDSztWBA04",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

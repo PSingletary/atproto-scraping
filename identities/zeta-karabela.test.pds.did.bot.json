@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-karabela.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "orwLyQ3GUlManPBBYBaH59xPtL3VW9yTyj15C-B-dA4",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

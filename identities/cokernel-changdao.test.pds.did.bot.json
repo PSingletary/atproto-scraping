@@ -1,6 +1,9 @@
 {
 	"did": "did:web:cokernel-changdao.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "Ipq5QH7rf19OLJGedLwPKOLJ0AzLh3rpW6yYKKxgHuc",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

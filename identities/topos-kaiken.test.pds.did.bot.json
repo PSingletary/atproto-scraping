@@ -1,6 +1,9 @@
 {
 	"did": "did:web:topos-kaiken.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "Ii1Cb725L3UxOwC34t3r-CI2X7-XuONg2p6IPt5TAMs",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

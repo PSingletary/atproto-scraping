@@ -1,9 +1,9 @@
 {
 	"did": "did:web:digraph-keris.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "pFs3Rzn5zTDHSAJZnUQQfaxsVNvkSEuaehmuPPM5cvY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

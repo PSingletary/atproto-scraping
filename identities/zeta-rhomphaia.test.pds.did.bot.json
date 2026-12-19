@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-rhomphaia.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "oSzlQDpkGhk3EIGjvTtwYI6C5cJXaUkfqamOYSFreDU",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793686105029,
-	"errorAt": null
+	"errorAt": 1797655350129
 }

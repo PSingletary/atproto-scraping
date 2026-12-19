@@ -1,6 +1,9 @@
 {
 	"did": "did:web:conjecture-machete.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "ehscKnCa2mZbEGlN9FI1i4RxOlCYxYhKIVVBd_veVso",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

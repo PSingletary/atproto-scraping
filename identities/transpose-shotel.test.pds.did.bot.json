@@ -1,6 +1,9 @@
 {
 	"did": "did:web:transpose-shotel.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "xHdhsMWo_RJ9K9HBvRGe4z53RKm8_aK0oO3vfCn_V_k",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }

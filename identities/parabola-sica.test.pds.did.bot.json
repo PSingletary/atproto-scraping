@@ -1,9 +1,9 @@
 {
 	"did": "did:web:parabola-sica.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "riaON80YwrO0Tm2YJH_KEcq3akfqHimXhhDAdmtwMvY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

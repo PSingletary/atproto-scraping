@@ -1,9 +1,9 @@
 {
 	"did": "did:web:countable-changdao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797569460762,
-	"errorAt": null,
 	"hash": "1wDbWTiJW0nw1Yp2bG_uhC-hLU-dYNIQy8Mkf90lGZs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797569460762,
+	"errorAt": null
 }

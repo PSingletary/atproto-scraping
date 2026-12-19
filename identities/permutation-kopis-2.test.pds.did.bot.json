@@ -1,6 +1,9 @@
 {
 	"did": "did:web:permutation-kopis-2.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "mFPonm8T5OcqIg3-SUbOKv6rm-566qii2glp2NI1ikw",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797569460762
+	"errorAt": null
 }
