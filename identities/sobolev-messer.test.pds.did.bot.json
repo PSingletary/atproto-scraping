@@ -1,6 +1,9 @@
 {
 	"did": "did:web:sobolev-messer.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "2JNzkS2_czBD4dlZDi5gaxOmIOQ16n80kR0AUaZ18KE",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

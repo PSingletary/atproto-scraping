@@ -1,6 +1,9 @@
 {
 	"did": "did:web:coset-spadroon.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "5HmuCn0N4TKrg9kcVxTFDlBAlVW6f5spI6Xanz6sp9k",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

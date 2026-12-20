@@ -1,6 +1,9 @@
 {
 	"did": "did:web:martingale-scramasax.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "48N538Pbzl_vpOvinjV2REwEIDrslFQJZgsR1M-tr7s",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

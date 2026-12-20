@@ -1,6 +1,9 @@
 {
 	"did": "did:web:theorem-falcata.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "8yGLWjTFMYoWkfO65GTO6Fs3xtnpEhRktvD5heeSDac",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

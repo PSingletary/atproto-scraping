@@ -1,6 +1,9 @@
 {
 	"did": "did:web:involution-golok.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "ke9Gf6Q-ObHHglq1UUj2pSTbNR3G-xwM5vRTn4QBmaY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

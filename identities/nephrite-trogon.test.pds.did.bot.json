@@ -1,6 +1,9 @@
 {
 	"did": "did:web:nephrite-trogon.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "-D1WW3l7T-SXQpvVTYIr840zhCHJWUaXB5S9u5uwY5o",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

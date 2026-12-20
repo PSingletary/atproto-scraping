@@ -1,6 +1,9 @@
 {
 	"did": "did:web:isoperimetric-sapara.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "G_PYOT6Q2-VIOomdOeJX1WLOm2x2TjtiK5juu-Ey82w",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

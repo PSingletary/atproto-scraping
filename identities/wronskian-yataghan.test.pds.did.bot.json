@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-yataghan.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "0aYtfeP68GEoWpN1EDu3Qb70I5fPWH35hCJmP5N3fmM",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

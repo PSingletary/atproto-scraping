@@ -1,6 +1,9 @@
 {
 	"did": "did:web:isoperimetric-makhaira.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "2m9sIeouiyTFUjjh96qsVbnr9JQuG4CNleBQRPu1B28",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

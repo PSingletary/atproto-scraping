@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-wakizashi.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "Y8VTdZRNUBxHxrDWtcAitmOCLAve6U5F0DTfZMmkMW0",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795512270302,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

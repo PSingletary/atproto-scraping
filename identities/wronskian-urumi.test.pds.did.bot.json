@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-urumi.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "aA0lyCnClU_Rr-clK89JgsPj3dbCPXoEXTgC7vgH-Ls",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797255017303,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

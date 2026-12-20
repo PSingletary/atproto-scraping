@@ -1,6 +1,9 @@
 {
 	"did": "did:web:congruence-backsword.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "JQo_dbA0I9yni8sTfncT40flffhpfLm9lvUwu1zvSzg",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

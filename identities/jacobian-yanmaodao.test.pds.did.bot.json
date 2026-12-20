@@ -1,9 +1,9 @@
 {
 	"did": "did:web:jacobian-yanmaodao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797655350129,
-	"errorAt": null,
 	"hash": "NRXO41hwA7rrHGYJ7pjgG8NspxTZvaJg-vPFIFlZabo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797655350129,
+	"errorAt": null
 }

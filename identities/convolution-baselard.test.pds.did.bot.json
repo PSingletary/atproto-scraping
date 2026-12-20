@@ -1,6 +1,9 @@
 {
 	"did": "did:web:convolution-baselard.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "3JWGqqplKfY5Cj5YRSHOsPrCRN8pYWxq1ugnZ0glwU8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

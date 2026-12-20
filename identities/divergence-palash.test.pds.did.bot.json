@@ -1,6 +1,9 @@
 {
 	"did": "did:web:divergence-palash.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "hVmgB7YmFWdRMh8n_G9ZXZdrExOst-UKlMxoXRIu9k4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

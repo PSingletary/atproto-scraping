@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-khanda.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "EozRaXRDFI70lLMtMUNdUJGN-tqll6RLf40I586KNYk",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796024030716,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

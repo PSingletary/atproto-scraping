@@ -1,6 +1,9 @@
 {
 	"did": "did:web:octonion-xiphos-2.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "KWcPlZ_8OB61SQ4125rTwhzJi37cbZApAl00fgKY1Uc",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

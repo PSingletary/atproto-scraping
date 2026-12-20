@@ -1,6 +1,9 @@
 {
 	"did": "did:web:modulus-koncerz.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "d60HMQ81khEVtJYzpnJAZs_zLRd9X4FqxVDZKghSSHI",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

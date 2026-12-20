@@ -1,6 +1,9 @@
 {
 	"did": "did:web:dihedral-firangi-2.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "bVR155-_JPSuopb3h4iWZ3tbvbjYenpEja1a4gR4OVY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-baselard.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "_EhdY8hqus5m03xoXMPO_l7TzEuNoPDc_EJOpkufEHA",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794202994797,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

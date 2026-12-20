@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-kalis.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "zz8_bmzk_wtxIg9a4BO3nRhHSk8NAoqkrqd8JbD15e4",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797361891004,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wolframite-swift.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "mCE-AofnHoCMcu0ZseVo97wpxQMNoRo204G9GUeM27Q",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794115984312,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

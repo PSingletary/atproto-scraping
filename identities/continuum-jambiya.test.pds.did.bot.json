@@ -1,6 +1,9 @@
 {
 	"did": "did:web:continuum-jambiya.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "htZ2AF49001DxSsJWpXXoIUt-lkeKnR8GD89_iss9dU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

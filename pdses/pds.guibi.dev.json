@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.guibi.dev/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1797166309290,
-	"errorAt": 1797167102496
+	"errorAt": null
 }

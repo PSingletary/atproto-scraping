@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-sica.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "Y9c8Kyk1T09Y6YrjZatbmgAOWfOupBYG8_iq_THMhLk",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

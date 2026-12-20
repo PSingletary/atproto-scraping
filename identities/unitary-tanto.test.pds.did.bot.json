@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-tanto.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "DD1cjH76fjnvGd2c_raJkRqyVJvXl4m6pkL8J__1bOk",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796911164751,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

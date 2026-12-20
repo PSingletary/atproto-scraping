@@ -1,6 +1,9 @@
 {
 	"did": "did:web:idempotent-khanda.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "bV6PKOWAak4N1ttowr4jOVfcYhkxAtGIX8SmSc0erEA",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

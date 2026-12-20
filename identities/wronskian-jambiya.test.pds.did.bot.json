@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-jambiya.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "Uy6y3bK0neZ05kwVjqyPFgXU9_KJx4JEcwEmaleekaQ",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795243077275,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

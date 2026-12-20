@@ -1,6 +1,9 @@
 {
 	"did": "did:web:convolution-pichangatti.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "tDIP6jFmtMs00iEtqnz-FB0E_dmEkHgX13h07dB_eas",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

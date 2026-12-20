@@ -1,6 +1,9 @@
 {
 	"did": "did:web:projective-pugio.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "xdkANz9AYHIFBRnziT7WfH7A6Zi8MlGayHN7Lr3EtWM",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

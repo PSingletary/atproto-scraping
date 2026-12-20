@@ -1,6 +1,9 @@
 {
 	"did": "did:web:digraph-kodachi.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "GoTLl4uvZLC0LzaZGVEc1CvJEBssNCnIVtuN7QJMNgs",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

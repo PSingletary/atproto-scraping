@@ -1,6 +1,9 @@
 {
 	"did": "did:web:polynomial-harpe.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "dKUm0ejhSbN83ep5FfuofaoHMZ70L9V9_4RSwvN4TzE",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

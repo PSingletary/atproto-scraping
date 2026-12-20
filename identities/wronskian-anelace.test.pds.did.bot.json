@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-anelace.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "ODzlhXCxM6XpiRGNqLPU_repz9Ofz2W1CDVvjZk2hrU",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796024030716,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

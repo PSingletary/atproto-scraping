@@ -1,6 +1,9 @@
 {
 	"did": "did:web:asymptote-harpe-2.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "ItSQFWjFlLZsDs95rG0g46fdICgj0WmWB5yghrkEmLg",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

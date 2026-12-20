@@ -1,6 +1,9 @@
 {
 	"did": "did:web:centralizer-gladius.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "D3JWa7qVzAy2IFMH15TafItVYphSydbQYxI61WfyyTc",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

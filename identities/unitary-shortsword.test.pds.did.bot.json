@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-shortsword.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "iF4fhDpK2gL4eUF_sJPmnYq9r-yZXv9RVgknBZCdXDo",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797485125662,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

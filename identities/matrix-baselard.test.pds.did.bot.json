@@ -1,6 +1,9 @@
 {
 	"did": "did:web:matrix-baselard.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "Nv4XpIiWSMJ43Gl_7Lfa4E9t9n-Pk0FaO2Kwd-pQKSk",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:dihedral-dusack.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "T8qOfQh9YqCswLSD0Rp-iMH4Q5JHl2G5r7cMHHvvWog",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

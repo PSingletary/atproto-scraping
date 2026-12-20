@@ -1,6 +1,9 @@
 {
 	"did": "did:web:chalcedony-gundi.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "5JvIaJ64YirD0OgfOwl_q5x03O2JDsjDgeca1B_GcoU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

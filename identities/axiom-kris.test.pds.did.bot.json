@@ -1,6 +1,9 @@
 {
 	"did": "did:web:axiom-kris.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "EABB8QH2SC9hiVD4SOYfHJrTvmRhgjK5pPl8ljGszls",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

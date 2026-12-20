@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-sica.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "TAP-e3rykbrJnCLtYG_4N_2mQcWCD1LipYsecjh0OFA",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793075584743,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

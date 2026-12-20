@@ -1,6 +1,9 @@
 {
 	"did": "did:web:injection-nimcha.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "WnwG_W4sAFYFIkC4a_muifLbwCKen1g6fuiGQs2N6sU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

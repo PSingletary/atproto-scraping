@@ -1,6 +1,9 @@
 {
 	"did": "did:web:abelian-dadao.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "fP_J8Wv2Klxid2kEKAWhFUk4pBnPDfnvpGUG8BcjMz8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

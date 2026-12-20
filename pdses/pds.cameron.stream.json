@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.cameron.stream/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797656342159
+	"errorAt": null
 }

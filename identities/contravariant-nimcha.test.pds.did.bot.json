@@ -1,6 +1,9 @@
 {
 	"did": "did:web:contravariant-nimcha.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "zL3k9OGUex8oRu1XGLNbRiMbn55AdIj_ZNjdJcMs4AE",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

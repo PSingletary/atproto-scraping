@@ -1,6 +1,9 @@
 {
 	"did": "did:web:congruence-montante.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "X4BUQFWzY2XrKoaIMGRoXw1uOrFfGzpNAYNIwBqtIxQ",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

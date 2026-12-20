@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-gyuto.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "g8Exl7ZypTd91dZCmSmbAiSEqcH69B381DZlFVLaRB0",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793771217485,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

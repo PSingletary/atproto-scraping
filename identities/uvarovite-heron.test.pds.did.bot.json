@@ -1,9 +1,9 @@
 {
 	"did": "did:web:uvarovite-heron.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "wANonAr9ZUT832J-Odr4ZBI5WO3h09Z0t_-EGQgAyow",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792209305388,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:wronskian-chilanum-2.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "cbke6MkbQg9Jhr-JVcPdYWZdv13zCm28WGYFjwFm6L0",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795157101712,
-	"errorAt": null
+	"errorAt": 1797741060110
 }

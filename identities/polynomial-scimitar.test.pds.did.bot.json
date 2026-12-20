@@ -1,6 +1,9 @@
 {
 	"did": "did:web:polynomial-scimitar.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "G9OzEj3OTgtFQClOi70oqeoE4LbSK7DLRnuws-fLaLY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:computable-shuriken.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "3EGW5zzyegAJ577M7sqlJWQeaNFOBe2reMsRcBcOlrY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

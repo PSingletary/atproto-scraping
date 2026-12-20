@@ -1,6 +1,9 @@
 {
 	"did": "did:web:category-cutlass.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "TSsR2y2tlqyY5S9lTh_o1cJV3UknTke1o9cPz1N0DQQ",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

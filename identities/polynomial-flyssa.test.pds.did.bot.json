@@ -1,6 +1,9 @@
 {
 	"did": "did:web:polynomial-flyssa.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "CD0EfVsewJd-UEJ9gvWuN8qv-meeiBbm9PwtkTH68oM",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }

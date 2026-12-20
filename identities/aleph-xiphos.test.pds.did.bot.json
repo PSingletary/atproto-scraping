@@ -1,6 +1,9 @@
 {
 	"did": "did:web:aleph-xiphos.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "FmHJHqUQ9olsPTGHfn69ypFFN50iCneB8L7f1UZ34r8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": 1797655350129
+	"errorAt": null
 }
