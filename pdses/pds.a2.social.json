@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.a2.social/",
 	"status": "online",
-	"version": "0.12.3",
+	"version": "pdskit 0.3.0+195e3fe",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796245446879,
 	"errorAt": null

@@ -1,6 +1,8 @@
 {
 	"url": "https://puppy.army/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1797741060110,
-	"errorAt": 1797742024591
+	"errorAt": null
 }

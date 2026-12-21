@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.wales/",
-	"status": "online",
+	"status": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787535763699,
-	"errorAt": null
+	"errorAt": 1797830068155
 }

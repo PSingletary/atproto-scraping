@@ -1,0 +1,9 @@
+{
+	"did": "did:web:residue-shotel.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797829051402,
+	"errorAt": null,
+	"hash": "VRWZUVmsz7oFL-5x6IKCWreWCd2GK67cEvc74B2ljHk",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

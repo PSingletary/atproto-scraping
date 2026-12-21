@@ -1,8 +1,8 @@
 {
 	"url": "https://labeler.plural.host/",
 	"did": "did:plc:g6c6zaif2tjvdlmkkibj2avz",
-	"status": "offline",
+	"status": "online",
 	"version": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797742024591
+	"errorAt": null
 }

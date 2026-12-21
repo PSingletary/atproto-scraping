@@ -1,0 +1,9 @@
+{
+	"did": "did:web:lemma-kris.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797829051402,
+	"errorAt": null,
+	"hash": "obt3pNfawSlSX6prMXSYIxQq5MxnvE8BDeOUzLHRw4I",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

@@ -1,0 +1,9 @@
+{
+	"did": "did:web:orthogonal-machete.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797829051402,
+	"errorAt": null,
+	"hash": "cL22b1gDwajKTaGlV50p6HUly9VeCTxa9am4lIl9q5U",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

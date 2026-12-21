@@ -1,7 +1,7 @@
 {
 	"url": "https://knot1.tijarist.xyz/",
-	"status": "offline",
-	"version": "knot 1.20.1",
+	"status": "online",
+	"version": "knot 1.20.2",
 	"firstSeenAt": 1792814874189,
-	"errorAt": 1797742024591
+	"errorAt": null
 }

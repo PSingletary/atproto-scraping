@@ -1,0 +1,9 @@
+{
+	"did": "did:web:compact-storta.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797829051402,
+	"errorAt": null,
+	"hash": "HBjkEm_C38wAeVvcEkUx9HSRYarSdJGeBGgOQDpephk",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zeta-cinquedea.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "wU3rFgHoyAXVcEwK4bVg_-_PQG8OrlXZ1Ls3IJ2z-0Q",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1797829051402
 }

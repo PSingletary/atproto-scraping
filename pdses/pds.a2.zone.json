@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.a2.zone/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.0.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1797741060110,
-	"errorAt": null
+	"errorAt": 1797830068155
 }
