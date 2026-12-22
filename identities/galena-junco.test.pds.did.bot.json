@@ -1,0 +1,9 @@
+{
+	"did": "did:web:galena-junco.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797920135597,
+	"errorAt": null,
+	"hash": "fdcqKCwLOKjZvRi_gKg7B7m-E0ryGf7vRFjCVsoMXj0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

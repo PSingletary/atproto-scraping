@@ -1,0 +1,9 @@
+{
+	"did": "did:web:cyclic-cleaver.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1797920135597,
+	"errorAt": null,
+	"hash": "2az6RX1zz685ZWptvhNzrgz6e8e2i5nBSiofIvBjGOI",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

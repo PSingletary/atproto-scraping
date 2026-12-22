@@ -1,9 +1,9 @@
 {
 	"did": "did:web:multinomial-sapara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797829051402,
-	"errorAt": null,
 	"hash": "EghPAoLacp7L2r5X4bScRH9ESW9gg-HyWb3xw0xYOSE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797829051402,
+	"errorAt": null
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:orbifold-katar.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "RD0Q4rAXsaTl50apVh1O9AEzdveDU4ZFWm_fZGFlWyY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:abelian-sica.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "TiO9RSy38-5cTluKsJ8FWeLAUDZ1v9418lIu6ueiX4Y",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

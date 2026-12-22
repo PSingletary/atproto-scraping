@@ -1,6 +1,9 @@
 {
 	"did": "did:web:aventurine-shrew.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "0xGPFuIZ72aGgMt2cRZrOsQem33AcrjI54p4xLeoXF8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

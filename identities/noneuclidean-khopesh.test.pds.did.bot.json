@@ -1,6 +1,9 @@
 {
 	"did": "did:web:noneuclidean-khopesh.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "mIIn1Y7HUDI8we1nMvQWKmcSR6oV1Z72KfU1V9_t5GA",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

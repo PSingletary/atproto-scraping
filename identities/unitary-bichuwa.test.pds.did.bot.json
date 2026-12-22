@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-bichuwa.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "b1H0YON_L6V4sYA8zA-z7PdOi3-WY-Zylhk762PL44k",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

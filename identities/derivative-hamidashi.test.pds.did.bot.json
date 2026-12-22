@@ -1,6 +1,9 @@
 {
 	"did": "did:web:derivative-hamidashi.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "EzZkOn5Vqms-65ynFzq3EeKoDadufLJdTx9BZZ-bUsw",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

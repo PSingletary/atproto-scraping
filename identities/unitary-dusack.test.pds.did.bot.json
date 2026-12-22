@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-dusack.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "hfzpETxFtGwqbNMAl9c7I26IbISy4eCRVbpNHGeCIzs",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795935001455,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

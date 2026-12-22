@@ -1,9 +1,9 @@
 {
 	"did": "did:web:monomial-makhaira.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797829051402,
-	"errorAt": null,
 	"hash": "3EonlvyKcH5_U_q7HVcNERavIkEQr3vcS-BxjbG7c6M",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797829051402,
+	"errorAt": null
 }

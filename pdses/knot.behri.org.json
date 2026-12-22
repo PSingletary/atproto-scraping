@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.behri.org/",
-	"status": "offline",
-	"version": "knot 1.20.1",
+	"status": "online",
+	"version": "knot 1.20.0",
 	"firstSeenAt": 1794808348807,
-	"errorAt": 1797830068155
+	"errorAt": null
 }

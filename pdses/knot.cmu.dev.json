@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.cmu.dev/",
-	"status": "offline",
+	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794202994797,
-	"errorAt": 1797742024591
+	"errorAt": null
 }

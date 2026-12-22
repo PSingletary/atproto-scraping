@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sylv.gay",
 	"status": "online",
-	"firstSeenAt": 1797829051402,
-	"errorAt": null,
 	"hash": "anx8vNI0C0yzd9weQ1zRzbsoj1wizP-KL9hOpuch2Y8",
 	"pds": "https://selfhosted.social/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797829051402,
+	"errorAt": null
 }

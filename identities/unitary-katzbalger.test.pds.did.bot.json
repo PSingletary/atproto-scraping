@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-katzbalger.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "ngS6wbgF_HNXst4-pWN0MBNS0rMhmXMW-aOQCnoZ0qA",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794202994797,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

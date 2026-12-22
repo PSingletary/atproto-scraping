@@ -1,9 +1,9 @@
 {
 	"did": "did:web:tuff-warbler.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "MtozJVCdcvpFUSE4BPVTmgTQjRE7tQfLjESRETAadyk",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795243077275,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

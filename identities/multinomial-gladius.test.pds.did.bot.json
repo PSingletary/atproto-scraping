@@ -1,9 +1,9 @@
 {
 	"did": "did:web:multinomial-gladius.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797829051402,
-	"errorAt": null,
 	"hash": "B0Wo1-AjchdpVTSvcD6bU_cPS1bsASpoOkkANAqpy3E",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797829051402,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-bebut.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "JGZgjcfLfAame8Mmc2_aA6hA6ydfa-wLjC_RXe-rGGQ",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796454309906,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

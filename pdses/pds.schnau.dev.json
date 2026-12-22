@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.schnau.dev/",
 	"status": "online",
-	"version": "tranquil 0.6.6",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1797741060110,
 	"errorAt": null

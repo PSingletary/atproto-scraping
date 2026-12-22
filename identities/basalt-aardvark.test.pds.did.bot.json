@@ -1,6 +1,9 @@
 {
 	"did": "did:web:basalt-aardvark.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "UV5lpqfwCj9LHRazpzw111QH4KWK0yKO7sFZ7tkYmoQ",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

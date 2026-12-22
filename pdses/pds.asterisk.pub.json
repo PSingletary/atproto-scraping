@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.asterisk.pub/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1790310408198,
-	"errorAt": 1797255961867
+	"errorAt": null
 }

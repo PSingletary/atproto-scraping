@@ -1,8 +1,8 @@
 {
 	"url": "https://users.wtfos.me/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.5046",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1797166309290,
-	"errorAt": null
+	"errorAt": 1797921230780
 }

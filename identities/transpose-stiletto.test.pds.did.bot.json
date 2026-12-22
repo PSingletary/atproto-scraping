@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transpose-stiletto.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "MU6zeboLgMe9_SXEafqMAlm-G41aAq5P1_4L8ODhK5s",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794202994797,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.devolve.gg/",
 	"status": "online",
-	"version": "0.4.6000",
-	"inviteCodeRequired": true,
+	"version": "0.4.7001",
+	"inviteCodeRequired": false,
 	"firstSeenAt": 1796999677796,
 	"errorAt": null
 }

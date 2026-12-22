@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polynomial-dadao-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797829051402,
-	"errorAt": null,
 	"hash": "Ubd6KiMA7r3R6KM7pwrOxsaX8u5KK3IgsIcz5rTQNIo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797829051402,
+	"errorAt": null
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:orbifold-espadon.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "8PajP-_xUR29XhQTKOceyZtjNbqGqPATT1wK9nt6dGo",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

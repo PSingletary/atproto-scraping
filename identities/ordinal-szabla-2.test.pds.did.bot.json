@@ -1,6 +1,9 @@
 {
 	"did": "did:web:ordinal-szabla-2.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "MEXKYSh9jZm0KW-tGKuvncrj-5CWV7ikTBBucxqqssY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

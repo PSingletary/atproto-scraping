@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transpose-talwar.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "SjuboVToEvyrPTA5ePjqFw2N86tjcbwBFBT7X8eg5TQ",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793944789834,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:discriminant-braquemart.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "Oc3mlbVoi8yMrCX_si1dtDO6NNYBfPHV24x-mHUfwPc",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

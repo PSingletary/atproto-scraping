@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transpose-yanmaodao.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "Z1q6BsMqGBgMPsZg2ppPLZqpjAo0rFilOWniRzMe1Ac",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

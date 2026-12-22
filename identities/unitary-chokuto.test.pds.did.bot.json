@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-chokuto.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "VGqFU_aDrkJqgfkhcF_HxumDX0_jlli8Q9ZgABoKuGY",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793163936175,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

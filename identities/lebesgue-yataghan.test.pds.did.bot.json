@@ -1,6 +1,9 @@
 {
 	"did": "did:web:lebesgue-yataghan.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "gwSfokoQ2Xkm_oXNQyLBj_4LJNar6w4a19dzL7OPTBk",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

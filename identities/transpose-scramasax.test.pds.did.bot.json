@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transpose-scramasax.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "FwoEzhS-WoethBLaoVdhLr2ejglRlPqJV1nhv_wj_sk",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

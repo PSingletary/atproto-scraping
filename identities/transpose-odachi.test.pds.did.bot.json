@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transpose-odachi.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "X6EsbAVD97QLkLytxe0f-kk3YizpmbMss6GuVtgk8mU",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797420670813,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

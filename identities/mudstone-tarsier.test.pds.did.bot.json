@@ -1,6 +1,9 @@
 {
 	"did": "did:web:mudstone-tarsier.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "29w_E74c4zK3WJ_eTUQ9cgQxwHqlJ7EIhCDLnOEvYUI",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

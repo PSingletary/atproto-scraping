@@ -1,6 +1,9 @@
 {
 	"did": "did:web:polytope-bowie.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "QaWXRqIPb72Dq0vk3wRJpbTorkTAQ6olUpMxweBKk80",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

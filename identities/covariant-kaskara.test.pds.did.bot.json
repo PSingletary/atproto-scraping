@@ -1,9 +1,9 @@
 {
 	"did": "did:web:covariant-kaskara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797829051402,
-	"errorAt": null,
 	"hash": "IyyV1nlv-XvqmQRS3OJ4r09SPTDiDnwQxJi1wRmrEcQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797829051402,
+	"errorAt": null
 }

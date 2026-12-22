@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-balisong.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "qXdYU0H11wxgEj4NCGa9H8Dx6LMVx5EVqb8YRgc3rAY",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796911164751,
-	"errorAt": null
+	"errorAt": 1797920135597
 }

@@ -1,6 +1,9 @@
 {
 	"did": "did:web:convolution-keris.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "50ZCmiY3AFuZLzJJy4kuGEJvx1ah2LAKXmX2uaM7Ank",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

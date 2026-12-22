@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cardinality-nodachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797829051402,
-	"errorAt": null,
 	"hash": "uyXZ-nu8t9UO4aqS2b4NGYftNDbJdvBUhukkjPaHj7Q",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797829051402,
+	"errorAt": null
 }

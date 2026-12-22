@@ -1,9 +1,9 @@
 {
 	"did": "did:web:induction-nakiri.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797829051402,
-	"errorAt": null,
 	"hash": "p3pyGnU-FIAEU5FfFIJh5Uem7r48MctB_b6ehBDNmss",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797829051402,
+	"errorAt": null
 }

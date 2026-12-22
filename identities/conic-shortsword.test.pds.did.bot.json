@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conic-shortsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797829051402,
-	"errorAt": null,
 	"hash": "8RtW39ytKNZHdpaWnQjCwjPki1Dl9AdCX2ATScxWyJM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797829051402,
+	"errorAt": null
 }
