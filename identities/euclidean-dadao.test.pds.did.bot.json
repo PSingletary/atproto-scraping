@@ -1,0 +1,9 @@
+{
+	"did": "did:web:euclidean-dadao.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798004216265,
+	"errorAt": null,
+	"hash": "VFGf1VgPYjHo3fmQcnFby1AzeMJe5MTOpTB3xs72acw",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

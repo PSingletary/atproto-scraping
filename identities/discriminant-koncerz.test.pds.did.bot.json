@@ -1,9 +1,9 @@
 {
 	"did": "did:web:discriminant-koncerz.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "KFfJDPJMH-Xl8rVhJBYLd6evP4batHm-iOAM7He1Rc0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

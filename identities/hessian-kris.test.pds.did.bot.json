@@ -1,0 +1,9 @@
+{
+	"did": "did:web:hessian-kris.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798004216265,
+	"errorAt": null,
+	"hash": "CsYg8Y75FugobZYy7ErEGwEuK3MGi4iLw_cHcCmkWDg",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

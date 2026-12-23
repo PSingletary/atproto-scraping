@@ -1,0 +1,9 @@
+{
+	"did": "did:web:borel-kalis.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798004216265,
+	"errorAt": null,
+	"hash": "nWHcdBOETyQwSPL5uR3pfkY4qmb0O-TxcaHgQWOe5Dw",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

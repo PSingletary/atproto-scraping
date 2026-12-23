@@ -1,9 +1,9 @@
 {
 	"did": "did:web:totient-tachi.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "dWLFJ42_rx-XUPmApGSD-F0mmmENViZhZM0jyT7kEG0",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797485125662,
-	"errorAt": null
+	"errorAt": 1798004216265
 }

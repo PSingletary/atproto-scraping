@@ -1,0 +1,9 @@
+{
+	"did": "did:web:hessian-bolo-2.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798004216265,
+	"errorAt": null,
+	"hash": "n8pqtKil4nkrBmnVDah5tvmNhwOmGJpmQPoSwBfO4lU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

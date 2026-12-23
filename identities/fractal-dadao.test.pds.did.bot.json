@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fractal-dadao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "9rXQqZUClOGK0Y6Hb1zHx0MN0JEXO1s3B3ACKOzobYg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

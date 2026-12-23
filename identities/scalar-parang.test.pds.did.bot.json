@@ -1,9 +1,9 @@
 {
 	"did": "did:web:scalar-parang.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "HOnETDXc330ffuwGGeE4TAYoiX96dCy2KkLPURs3pKI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

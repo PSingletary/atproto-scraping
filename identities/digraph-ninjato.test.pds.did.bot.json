@@ -1,9 +1,9 @@
 {
 	"did": "did:web:digraph-ninjato.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "Lh7hI4KjoGMZDyoVRMDnQufoOT-XCS-w_vP9Y2Ovn10",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

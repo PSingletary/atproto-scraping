@@ -1,0 +1,9 @@
+{
+	"did": "did:web:coset-tanto.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798004216265,
+	"errorAt": null,
+	"hash": "NcQU5HQF1BGkth01WNFCoWNyWYvzBNgMyREYm3BP_dI",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

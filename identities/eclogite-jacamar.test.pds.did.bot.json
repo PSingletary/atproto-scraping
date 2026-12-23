@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eclogite-jacamar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "WrhwAmbisN4_6NNEXuPnkph4HQPp0DDnPqS5JTSKAa4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

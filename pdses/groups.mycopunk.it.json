@@ -1,8 +1,8 @@
 {
 	"url": "https://groups.mycopunk.it/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.15.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1797569460762,
-	"errorAt": null
+	"errorAt": 1798005274596
 }

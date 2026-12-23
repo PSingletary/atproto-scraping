@@ -1,9 +1,9 @@
 {
 	"did": "did:web:involution-claymore.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "IdFb3F0DLXX43uysv4_p6eBToIslgv0P6oFuyMx7CbY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

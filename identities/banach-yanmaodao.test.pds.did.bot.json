@@ -1,9 +1,9 @@
 {
 	"did": "did:web:banach-yanmaodao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "2mXkirC0_DnzjxUnhH0-uppL_O07d8dieeoxb-_pgyk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

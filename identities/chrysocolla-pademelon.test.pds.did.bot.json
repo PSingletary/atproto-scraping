@@ -1,9 +1,9 @@
 {
 	"did": "did:web:chrysocolla-pademelon.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "QeXwhurBrkTNuJYMyfSm2MdDEuEK9rYlIa3136YB_Ds",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

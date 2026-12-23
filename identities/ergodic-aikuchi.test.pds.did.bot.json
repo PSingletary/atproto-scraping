@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ergodic-aikuchi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "kcynAwz2gD8DyHT9dMEtHuUCZl6lx3Ov_QY174CKAVk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

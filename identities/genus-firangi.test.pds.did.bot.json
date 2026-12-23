@@ -1,9 +1,9 @@
 {
 	"did": "did:web:genus-firangi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "HCz2iyEMqqqvsWy9ryx56aLkzB1IpMRxTpZ9zfwJNmU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

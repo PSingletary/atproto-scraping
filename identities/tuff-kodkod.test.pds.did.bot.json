@@ -1,6 +1,9 @@
 {
 	"did": "did:web:tuff-kodkod.test.pds.did.bot",
-	"status": "unreachable",
+	"status": "online",
+	"hash": "Fu5Zs7ohki67zFf0R40uxTjTk6xCx8SGnGy_7spJOS0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": 1797829051402
+	"errorAt": null
 }

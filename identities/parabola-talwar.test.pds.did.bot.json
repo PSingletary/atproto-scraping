@@ -1,9 +1,9 @@
 {
 	"did": "did:web:parabola-talwar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "Y_AoOFETdYB8xj2fc--EIloMyof139ammuMNY6FSUGI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

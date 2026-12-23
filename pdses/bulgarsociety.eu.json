@@ -1,8 +1,8 @@
 {
 	"url": "https://bulgarsociety.eu/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1797420670813,
-	"errorAt": null
+	"errorAt": 1798005274596
 }

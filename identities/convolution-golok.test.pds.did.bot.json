@@ -1,9 +1,9 @@
 {
 	"did": "did:web:convolution-golok.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "WKhjHZgKFZRchZrE-VY7b89GJGFA5OixZsVZGHOiseA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

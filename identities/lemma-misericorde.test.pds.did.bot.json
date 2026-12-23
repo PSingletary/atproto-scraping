@@ -1,9 +1,9 @@
 {
 	"did": "did:web:lemma-misericorde.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "WQehq9oxfOzFZFS4c0V8IYapO3Ipj0h1HBkXk9WG-xw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

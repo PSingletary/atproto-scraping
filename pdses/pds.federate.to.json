@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.federate.to/",
 	"status": "online",
-	"version": "0.4.5036",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791609702727,
 	"errorAt": null

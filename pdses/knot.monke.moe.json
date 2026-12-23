@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.monke.moe/",
-	"status": "offline",
+	"status": "online",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1793858725614,
-	"errorAt": 1797921230780
+	"errorAt": null
 }

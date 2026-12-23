@@ -1,9 +1,9 @@
 {
 	"did": "did:web:category-kaiken.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "VEi2w-64v1puBGod07CPiH_rlVjWq_ff8xBW9tl4yqg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

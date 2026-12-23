@@ -1,9 +1,9 @@
 {
 	"did": "did:web:goethite-aardvark.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "nPf7e0Ot3bSeHv1R3kANTK6s-kqNIgcAD28fMLr4q0Y",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

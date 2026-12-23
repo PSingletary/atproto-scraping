@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hilbert-shamshir.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1797920135597,
-	"errorAt": null,
 	"hash": "3_cBz_LG0nxiPS00ia96H8sDWy_qV6O_uGCPkFDFOFA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797920135597,
+	"errorAt": null
 }

@@ -1,0 +1,9 @@
+{
+	"did": "did:web:schist-junco.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798004216265,
+	"errorAt": null,
+	"hash": "mj_wtkLtvFQouCYTKB-M8GSqHMhRyrGFVVO59qDXDDQ",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

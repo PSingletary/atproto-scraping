@@ -1,0 +1,9 @@
+{
+	"did": "did:web:octonion-rondel.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798004216265,
+	"errorAt": null,
+	"hash": "GRHvGK3kAaoNQGKw1VWFgyGvDCfKNHQDWtr828Oq44g",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

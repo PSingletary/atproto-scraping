@@ -1,0 +1,9 @@
+{
+	"did": "did:web:transpose-dirk.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798004216265,
+	"errorAt": null,
+	"hash": "cmwsdJfpB22triXmrJiZ1T0q9qFXFOoOoIGTPEIqGcM",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}
