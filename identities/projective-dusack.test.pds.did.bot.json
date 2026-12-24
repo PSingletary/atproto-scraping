@@ -1,9 +1,9 @@
 {
 	"did": "did:web:projective-dusack.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "jtK8W9qT57tNR4E3HdyABS2GxuEDXZi0W42KkZms2ms",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

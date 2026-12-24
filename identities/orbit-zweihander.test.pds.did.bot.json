@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbit-zweihander.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "pGgMknvsIAI0_B3JkS1J4YMhI4Xz1ttWmYh_FzclWbY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

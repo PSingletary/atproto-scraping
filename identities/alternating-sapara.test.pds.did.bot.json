@@ -1,9 +1,9 @@
 {
 	"did": "did:web:alternating-sapara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "x6GCyw1gn2LbXZ7HzjbxzZrU_AnHv_eltL3axfV1iKw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

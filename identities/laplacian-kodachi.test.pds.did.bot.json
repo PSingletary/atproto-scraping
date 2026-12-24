@@ -1,9 +1,9 @@
 {
 	"did": "did:web:laplacian-kodachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "Z29iPtFIPzH6MncvXu2US47YnzQeIt26YgXqPXWg5_s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

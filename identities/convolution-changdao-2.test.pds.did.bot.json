@@ -1,9 +1,9 @@
 {
 	"did": "did:web:convolution-changdao-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "qr3USVCn12ioXRcGUZhuejt0AfA0g10I_F_Lclyyo18",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

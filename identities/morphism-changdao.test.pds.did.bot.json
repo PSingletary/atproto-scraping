@@ -1,9 +1,9 @@
 {
 	"did": "did:web:morphism-changdao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "WmUhPXjh5R4iuvyU6O7vqtCkuPfpf7ERjiDUG__n2NQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

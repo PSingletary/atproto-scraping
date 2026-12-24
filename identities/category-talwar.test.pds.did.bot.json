@@ -1,9 +1,9 @@
 {
 	"did": "did:web:category-talwar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "5RcMPE2EhRvkB3rW6rE6FAqpWIkuAyckzlBf4E6hHe4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

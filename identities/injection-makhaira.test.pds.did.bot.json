@@ -1,9 +1,9 @@
 {
 	"did": "did:web:injection-makhaira.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "snuHvlc7-PL3uw2-d4NvTIBfNlrkwRTWxAwMGqmZuBc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

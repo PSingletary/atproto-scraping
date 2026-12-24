@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fibration-parang.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "rtA3XQNDqRSx_qblp-BcypqqwgRIRusKFSX4pqA-ZiI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

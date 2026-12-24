@@ -1,9 +1,9 @@
 {
 	"did": "did:web:locus-kaskara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "-ZG2P8phHbCKbogNr8jy2y7605vlSiPjS5o0nqXkIO0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

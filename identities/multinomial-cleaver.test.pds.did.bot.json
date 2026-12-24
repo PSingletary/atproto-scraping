@@ -1,9 +1,9 @@
 {
 	"did": "did:web:multinomial-cleaver.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "S5Vv2ZL0GRMU9Tg-I0bq9kUmEaQe6YTF8Wj_xG4BxI8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

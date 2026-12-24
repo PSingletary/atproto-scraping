@@ -1,9 +1,9 @@
 {
 	"did": "did:web:modulus-khanda.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "YL2ZLuMT7j3l9EFt-ieBVU2WN9IjbWcQdV1HF8KVp3w",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

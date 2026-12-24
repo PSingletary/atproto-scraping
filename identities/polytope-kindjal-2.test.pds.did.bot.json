@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polytope-kindjal-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "YtQnGyMnvv9c6zI8AcG1dzvGI5RevRIKZ_5KmTz0vYU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.toby.sh/",
-	"status": "offline",
+	"status": "online",
 	"version": "cocoon v0.16.1-0.20261215150900-38a47e284866",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1797569460762,
-	"errorAt": 1797921230780
+	"errorAt": null
 }

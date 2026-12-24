@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-jambiya.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "j0c_D_4yjZ6h7PLeEspijdFHv9xwGM4RF8YQXSJxTJs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

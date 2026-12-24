@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polytope-stiletto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "PHlJ9-voYvCn2ZTjoIvTPh1Szpin4GbsmsuXUTVljZM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

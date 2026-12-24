@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conjecture-shashka.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "e8jFnEox8M_B_7Seyt1zhkamO6S7KEhwQIUL7RTm1dI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

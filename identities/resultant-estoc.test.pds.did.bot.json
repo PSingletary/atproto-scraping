@@ -1,9 +1,9 @@
 {
 	"did": "did:web:resultant-estoc.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "ZtSOSaYCV4cc6mh6f3tb666N1Pr2Nw_Z0GjTE_6baAs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

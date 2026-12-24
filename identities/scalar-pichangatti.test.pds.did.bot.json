@@ -1,9 +1,9 @@
 {
 	"did": "did:web:scalar-pichangatti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "_UFfh9qX3SIYjlgUo4hLEmkiRc84EeVbgQE9uyHO6bE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

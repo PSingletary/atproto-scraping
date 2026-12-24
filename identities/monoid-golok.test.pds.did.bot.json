@@ -1,9 +1,9 @@
 {
 	"did": "did:web:monoid-golok.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "J0Iu21KjlWguZdWK7orUSwZ6y3pzg_RC8l7SVxBLbM0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

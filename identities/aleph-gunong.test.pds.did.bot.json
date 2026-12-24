@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aleph-gunong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "hHbgQNPmcyj6Ib5HysSvdsPmuyV0WGt0mqvwIlGVb7w",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

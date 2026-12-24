@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fibration-falcata.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "Z3172iDiVET_CS87jPgDpxcJaDNrioWIGdT0ZQa1e9o",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.dontblameme.dev/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1798004216265,
-	"errorAt": 1798005274596
+	"errorAt": null
 }

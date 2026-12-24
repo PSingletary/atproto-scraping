@@ -1,9 +1,9 @@
 {
 	"did": "did:web:noneuclidean-rhomphaia.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "iNPVJTF3JAwPoAdc82g7AG-wHYASiZcYIo4K8ifOxB8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

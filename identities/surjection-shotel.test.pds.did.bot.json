@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surjection-shotel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "u9ouLjQAIzmrzDtJ2z0gX8iRgY9AqHMU7LAjFcNVGAU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

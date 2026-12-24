@@ -1,9 +1,9 @@
 {
 	"did": "did:web:centralizer-kindjal.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "QtZDXaQUvQjxHWSkbZ7wvZeYNKouSrvQ1dX8RnPauRw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

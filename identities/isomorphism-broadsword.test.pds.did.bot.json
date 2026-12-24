@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isomorphism-broadsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "MA5x5SFJ8LSNzvPYoDVvcuU0w6MhNldwm7sRRQE_pwg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hilbert-deba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "2EhWkV0NqofGE_gu-dZpi1Dv8tuWsBi6l0JZGyPSM4E",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

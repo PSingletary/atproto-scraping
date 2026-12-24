@@ -1,9 +1,9 @@
 {
 	"did": "did:web:nilpotent-nodachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "lw7oUUhJPW_j89B_M__mLXXAMapeUZ9QY_pgc_USmfo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

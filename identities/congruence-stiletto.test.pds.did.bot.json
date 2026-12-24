@@ -1,9 +1,9 @@
 {
 	"did": "did:web:congruence-stiletto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "Hq9EJ5bIbB_T95NDqJhWRK584QZ5g0nkh5Ou4Y0bDfE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

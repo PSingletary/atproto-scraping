@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polynomial-jambiya.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "cyyPr2hBe0ipR5vq5qJdK_9BIB4_55WcTyBv8oVI4AA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:theorem-seax.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "8BLEMhs4-h8zNB0arz37NvvxZ4uF0om-cEl4kzqq35s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

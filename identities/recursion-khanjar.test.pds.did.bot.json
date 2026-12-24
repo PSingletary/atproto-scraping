@@ -1,9 +1,9 @@
 {
 	"did": "did:web:recursion-khanjar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "TS3IPlkIS_PtqABYLnhtTBxnelJACaufXxVJTa3qUsc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

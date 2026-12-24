@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.spermrace.io/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796245446879,
-	"errorAt": 1797570559952
+	"errorAt": null
 }

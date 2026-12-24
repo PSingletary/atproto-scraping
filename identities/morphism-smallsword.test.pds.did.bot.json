@@ -1,9 +1,9 @@
 {
 	"did": "did:web:morphism-smallsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "fJB8u1hRvjXdchdggkYIyTy5g7sH5F1yHUjRa4qn7-A",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

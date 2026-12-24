@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isoperimetric-kindjal.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "rSnNvEoAx9C3l1Ne2MiZgTIVbm1HczbSyhyOPDyUIPM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

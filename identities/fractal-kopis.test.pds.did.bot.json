@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fractal-kopis.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "g0_htvCKkD2-QwTMrC3ltpHd0TNiw69eFhhGgcyZr7k",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

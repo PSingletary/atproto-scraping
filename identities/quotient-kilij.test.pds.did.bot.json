@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quotient-kilij.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "63X0vAAbb1qM4hISpyd4fqz1a_SKpFkUmw8vPF4wkiw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

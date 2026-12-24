@@ -1,9 +1,9 @@
 {
 	"did": "did:web:infimum-keris.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "2dIXerNdWMJlH9Z7_gIF9z_1kLfny222HpZRGTKAfAA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

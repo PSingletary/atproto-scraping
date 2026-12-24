@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polytope-parang.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "m91UsYF-ORwcURelX4YdsEsGEme19slfIIoP_dWO1z8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

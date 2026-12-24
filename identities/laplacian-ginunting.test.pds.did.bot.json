@@ -1,9 +1,9 @@
 {
 	"did": "did:web:laplacian-ginunting.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "zISUG0e5_rc4RTa0NMQH0mXGMX9KGZ7BW5e4sahNtp0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hyperbola-khanjarli.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "k4jjV9rqkhZ8LWgzo7WmCyrwGS85v3BG-uQtLr13IV8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quaternion-flyssa.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "ggT0GhnrUxJ61uyWZzjdDa3v-r5ZNFeJPao2Mq1B77k",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cohomology-cleaver.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "U_My-ACSTOHD1nFBdTxB_iDwb-u1ZFR0LhynFEjY9_U",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

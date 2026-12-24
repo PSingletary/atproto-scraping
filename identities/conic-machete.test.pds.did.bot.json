@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conic-machete.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "qsPYNV5Akw5h9f4urIEAzH7ANYmUzyTY2Xrxk5-ljP8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

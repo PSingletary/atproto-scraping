@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transpose-spatha.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "_zaF_7gyvVqsVfU7XfjY-t0lRZ9M4BSnl6y9AoxbNFk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

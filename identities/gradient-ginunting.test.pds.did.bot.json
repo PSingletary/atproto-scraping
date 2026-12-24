@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gradient-ginunting.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "elZNu1URYQwC4H7oyp19taPI1wIzT50R224xkGTsLqA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:digraph-pichangatti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "FtK3eVErJ7mNJkTnkQWcIA5ZDk0mtgcvP6vjrXDXOd4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:radical-kodachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "Xn-B5fP5h_91raf6dF58KIrj9CmSWjVSEpRw9NARBHc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

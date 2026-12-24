@@ -1,9 +1,9 @@
 {
 	"did": "did:web:recursion-flyssa.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "NPj7dEiWubgYRH31zi_w2x9L0LaWT1iJisUQQJDjLCM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

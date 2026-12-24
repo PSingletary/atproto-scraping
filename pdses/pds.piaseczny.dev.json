@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.piaseczny.dev/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1798004216265,
-	"errorAt": 1798005274596
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:discriminant-odachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "wy477Cg0iekKkzIbzRqcM3GDJKmcJpnKO2mjVrabraw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

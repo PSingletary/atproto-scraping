@@ -1,9 +1,9 @@
 {
 	"did": "did:web:compact-scramasax.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "M-TgvFqw-YZSL7qa-2CYqNroM77UTmyhmHwJLzT5rFI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

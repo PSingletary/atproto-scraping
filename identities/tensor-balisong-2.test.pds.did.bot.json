@@ -1,9 +1,9 @@
 {
 	"did": "did:web:tensor-balisong-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "O5ntxM2F75UACUS-lG38lj2Ugax4WQZWgxyAJmVb6bc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

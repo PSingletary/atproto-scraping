@@ -1,9 +1,9 @@
 {
 	"did": "did:web:borel-santoku.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "vOyJA59_ft9h08XSYiL3Z04oyJy-hgE7R5LTAhxiSm4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

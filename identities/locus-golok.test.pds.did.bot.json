@@ -1,9 +1,9 @@
 {
 	"did": "did:web:locus-golok.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "Rltb2hUNw1xFJO-N9ln5NlwKIlw3uPL7fGSjloRC9tw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

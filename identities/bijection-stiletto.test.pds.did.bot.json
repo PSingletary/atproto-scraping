@@ -1,9 +1,9 @@
 {
 	"did": "did:web:bijection-stiletto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "LE7WNsqe6qZYkcGVO4I4mbhZAoMfANrU956Wj7GExu4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

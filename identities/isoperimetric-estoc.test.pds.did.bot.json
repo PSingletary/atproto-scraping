@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isoperimetric-estoc.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "vaUvssFJIk_ICCyxplAQu2jKJKgPSkuP4xtaabQHI_U",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

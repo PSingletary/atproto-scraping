@@ -1,9 +1,9 @@
 {
 	"did": "did:web:contravariant-urumi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "1UtwQ1vvGvVMGMEysJSOhT0lqe8fBTV0CSSP3K7_02s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

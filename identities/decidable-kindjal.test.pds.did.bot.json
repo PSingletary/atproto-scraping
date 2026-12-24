@@ -1,9 +1,9 @@
 {
 	"did": "did:web:decidable-kindjal.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "d6MEtzLS8vmrCyjWbJme2aNHC5WViIJj6JwSCVMx6uo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

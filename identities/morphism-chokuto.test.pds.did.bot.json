@@ -1,9 +1,9 @@
 {
 	"did": "did:web:morphism-chokuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "gmGCoyjzdoLTA5cjY5iBGQ3aE8A1vk8pLZNpkokJ5Gg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

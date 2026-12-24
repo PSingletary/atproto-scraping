@@ -1,9 +1,9 @@
 {
 	"did": "did:web:barite-agouti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "fiK55xbp_FvFk_gHzmp-We5xzMJAxQRTxSByPv4YwdQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }

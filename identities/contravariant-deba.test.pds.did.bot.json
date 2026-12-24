@@ -1,9 +1,9 @@
 {
 	"did": "did:web:contravariant-deba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798004216265,
-	"errorAt": null,
 	"hash": "9lAg-zMEVsgVX_V8oXbEhJeHvf20MlV42Km94dsnQwE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798004216265,
+	"errorAt": null
 }
