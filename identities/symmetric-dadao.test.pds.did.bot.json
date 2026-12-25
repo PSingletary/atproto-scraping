@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-dadao.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "LHoZkaTuypngUQImbfNS6Mvhi3GQdnCSpV9HaZusdQQ",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793771217485,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

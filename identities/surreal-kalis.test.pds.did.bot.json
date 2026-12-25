@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-kalis.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "1dQpjQMrYA2z1pOKmWze-MAdgXByDcaOiNw1102abQ4",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1798004216265,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

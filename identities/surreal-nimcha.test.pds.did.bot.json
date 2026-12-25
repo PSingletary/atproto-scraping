@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-nimcha.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "ceZUb7JfZO8gCYvHYdlRP3TgVop9G5X9RHDgW6V7KKQ",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795157101712,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.lunaveily.love/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1798090802514,
-	"errorAt": 1798091957712
+	"errorAt": null
 }

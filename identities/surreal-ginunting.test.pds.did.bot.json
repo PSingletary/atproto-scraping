@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-ginunting.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "GTGhmubCIIIE_NwbZALnpsIH3dIsRWzqqxHRLEi5EW8",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793771217485,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

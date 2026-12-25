@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-shotel.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "hD4infSgZdHpX83PHaAOlmzzsVTmbtbNIw3VXM-iP_A",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

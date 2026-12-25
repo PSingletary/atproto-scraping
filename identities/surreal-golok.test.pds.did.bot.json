@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-golok.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "NvjqioPqlTHm5z1P-iVwaqCcZNh7TM6PnA1Mc1kNFao",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793075584743,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

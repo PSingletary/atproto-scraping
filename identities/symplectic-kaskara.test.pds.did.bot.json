@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symplectic-kaskara.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "LlnAeuITr7cq4-G0_4F5050DomvaHoUsxEMffjATuKA",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

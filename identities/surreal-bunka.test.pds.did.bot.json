@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-bunka.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "KBpI8wiuzFREDeNhVq9xIDx3lQMtA2_nPc4GHFBpmP8",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792729014475,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

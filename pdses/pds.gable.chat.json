@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.gable.chat/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.7.2",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1798090802514,
-	"errorAt": null
+	"errorAt": 1798177518983
 }

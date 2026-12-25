@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-schiavona.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "YEmaXS1fkMYIMzxmYhh67s1ndkNG8UWyb9pNDTiVTdw",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793163936175,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

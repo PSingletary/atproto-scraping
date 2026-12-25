@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symplectic-harpe.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "I2fZqccucYTzk5lwifX2gGoo8BUHSKHTJV-0PRLYNw4",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794375647337,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

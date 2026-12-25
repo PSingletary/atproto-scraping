@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-bolo.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "1tkI_iYRdBS9oGhYcUEwBscvyjdQBrSFjC86zn4vvgc",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796911164751,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

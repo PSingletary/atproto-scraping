@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symplectic-khanda.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "P4rpTDZE3g2gOeWNa1iWP20JMGmAJJVFzz6jNxV7_Oc",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793944789834,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

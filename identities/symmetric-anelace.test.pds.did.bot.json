@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-anelace.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "ZYxOoZlisVwO98gjTX1b-sWbym5-ur3pVboi05BGQ8A",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

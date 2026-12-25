@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-shortsword.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "Q5A1UJQDe-mCUo5BvTSfT2bthvSsbCoewdwOJ4HpNSE",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795327599239,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

@@ -1,0 +1,9 @@
+{
+	"did": "did:web:axiom-santoku.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798176542726,
+	"errorAt": null,
+	"hash": "hIshg6HYZUvIs0fQC-x8u9RkthMrELhkTj0AisbMpaY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-bowie.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "ow0jXy8dtKZqp4Q-0gx15TTAHqNPJunO7N88c1L-gCw",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795327599239,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

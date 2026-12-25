@@ -1,8 +1,8 @@
 {
 	"url": "https://dem-without-gdp-para.trycloudflare.com/",
-	"status": "online",
+	"status": "offline",
 	"version": "diamondback 0.1.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1797829051402,
-	"errorAt": null
+	"errorAt": 1798177518983
 }

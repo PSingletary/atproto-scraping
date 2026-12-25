@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aidaf59.aidme.site",
 	"status": "online",
-	"firstSeenAt": 1798090802514,
-	"errorAt": null,
 	"hash": "sCDVqbW9PdcQ_sV09Cwfc7I9Qi0tJk-ABrcUcTslCyA",
 	"pds": "https://cat.aidme.site/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798090802514,
+	"errorAt": null
 }

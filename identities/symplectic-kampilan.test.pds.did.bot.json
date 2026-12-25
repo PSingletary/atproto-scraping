@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symplectic-kampilan.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "GJbAxSzs25B1I0mEYqIuvL1vhPK0s9oRqnkS0gXsEyU",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793422800372,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

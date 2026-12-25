@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-messer.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "zYDVKh8lmu4Pu1-9cUbCt6oTuJzsBmpl_6xNkMQ1q28",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796344982209,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

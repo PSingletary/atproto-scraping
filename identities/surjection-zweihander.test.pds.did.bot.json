@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surjection-zweihander.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "_wn5RPMmossWI3SsPCCKz_gkc-wPk0opuC1N35DVpk8",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796344982209,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aidd627.aidme.site",
 	"status": "online",
-	"firstSeenAt": 1798090802514,
-	"errorAt": null,
 	"hash": "uZiWoTnyHpENW6igqJthsepX3eG6Ku_h9zzfgef-Pjg",
 	"pds": "https://cat.aidme.site/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798090802514,
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.dragon-vi.be/",
-	"status": "online",
+	"status": "offline",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798090802514,
-	"errorAt": null
+	"errorAt": 1798177518983
 }

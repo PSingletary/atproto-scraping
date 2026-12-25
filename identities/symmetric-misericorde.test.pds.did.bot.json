@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-misericorde.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "VFUh7cZv1NFM2hTs7U5_IG1yZxI5tO7T15UpY3SJuBU",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1798004216265,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

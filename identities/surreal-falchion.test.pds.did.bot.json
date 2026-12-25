@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-falchion.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "lc6WWC4SSS7WwH5DkLpOMjpysjS_o4Fy01f1HtV3Lfk",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796245446879,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

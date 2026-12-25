@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-greatsword.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "0T8EPR8GKeHk1ojjVxlgRTIYOA-T1LOIBi0ROLzHWps",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794029495907,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

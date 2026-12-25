@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surjection-nodachi.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "vgFm6-GfUBEeee-f9vba4cC8wzUtYPvP4vBNOslkFdI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796911164751,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

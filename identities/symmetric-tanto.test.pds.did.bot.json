@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-tanto.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "A-yeVqJiC78Vd02Osqyab_cBlohsd0tdMl1lPE5ESkY",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796344982209,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

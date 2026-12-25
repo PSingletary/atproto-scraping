@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-xiphos.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "ujNYZow1gLsluHt2Npv7P2n5NtA6Lc8eHqm5wWpYY54",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794202994797,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

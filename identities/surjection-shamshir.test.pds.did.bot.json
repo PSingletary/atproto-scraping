@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surjection-shamshir.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "IVCNw1czGOIsjK2eRqMZHbD83sJ3V0qP6C3uwCzFIsw",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797920135597,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

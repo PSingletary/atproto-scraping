@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-zweihander.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "2uA9Aw3evOJLTYLoKX_OI6AClP4kJBC2_34qTEmIokg",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1798004216265,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

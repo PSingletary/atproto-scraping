@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symplectic-gladius.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "7U-nYSeRr5ZBC9_-1lRjp3yYZS4VC7IZlY-AEXcMSyI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795243077275,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

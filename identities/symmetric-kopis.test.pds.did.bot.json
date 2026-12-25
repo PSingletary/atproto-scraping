@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-kopis.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "n_J5_VBjWOstjFXUEzn038HMNaYPGHgT0tgOJWMIzkg",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

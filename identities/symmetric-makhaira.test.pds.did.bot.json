@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-makhaira.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "fiLyCE5M_3M9AejwI9Cg9xbImXTKL2Hj6W2Ug6HJSwo",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1798004216265,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

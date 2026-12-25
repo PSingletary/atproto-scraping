@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-deba.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "2-TwAR25HvEmV1HcXME7xSEmzk7QmnG89TCt3o73m7w",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796344982209,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

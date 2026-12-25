@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-khanjarli.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "kcJNn53IffnjOX-OswO3OMM82Hj4It2KP8SB0th55yE",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797569460762,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

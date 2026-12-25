@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surjection-sabre.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "hSKS5c0JQMT4r4ODj2RLqLjIzf_0pC-DM4vMisediPs",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795679305015,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

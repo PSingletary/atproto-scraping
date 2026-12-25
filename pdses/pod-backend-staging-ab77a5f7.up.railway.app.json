@@ -1,6 +1,7 @@
 {
 	"url": "https://pod-backend-staging-ab77a5f7.up.railway.app/",
-	"status": "unreachable",
+	"status": "online",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1797085454909,
-	"errorAt": 1798091957712
+	"errorAt": null
 }

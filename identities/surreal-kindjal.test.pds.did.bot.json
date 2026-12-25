@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-kindjal.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "MltR0zn5Xqs-fnqddL0tTzCY_Du0643qd6mx3Phi8IY",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796999677796,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

@@ -1,0 +1,9 @@
+{
+	"did": "did:web:garnet-pademelon.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798176542726,
+	"errorAt": null,
+	"hash": "t-2f8MuDEe3KdTDAWRVteUV5JTUaF6YJ4yugKADEaNA",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

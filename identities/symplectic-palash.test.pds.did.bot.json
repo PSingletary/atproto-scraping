@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symplectic-palash.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "664sVAZWxFYTdhSNzn_M0OjDqjCmvM-ltp8A2by_Jgs",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-zweihander.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "dhCjZoPinvaKtCUAH3oq_oQEZ9fiEd2GyuGVEjgQ5zo",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

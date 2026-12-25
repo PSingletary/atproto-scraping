@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surreal-greatsword.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "sgXcOXp6AW_8SGShPNhlw7KHKoHt467qb6a5Lx-CuAw",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796911164751,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

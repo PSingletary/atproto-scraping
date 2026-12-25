@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symplectic-flamberge.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "O0fAb_EXxXoF8lWnJEtg8IeXaGhfVHaN_aaDVp_vPn8",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": null
+	"errorAt": 1798176542726
 }

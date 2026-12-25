@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-balisong.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "wDO8MAOyy9yAexTTIyUNo0Kkl9CMW713VPw-QobYUoI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795679305015,
-	"errorAt": null
+	"errorAt": 1798176542726
 }
