@@ -1,0 +1,9 @@
+{
+	"did": "did:web:abelian-kaiken.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "nZlRZCNYAMIZgB20TKqEQuKbLIbrIYgkt85gxtHAnpY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

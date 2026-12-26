@@ -1,9 +1,9 @@
 {
 	"did": "did:web:convolution-sapara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "42_MQd7TSy2U4DT6h1wonXnApeBegXE6pC__zR2uNYM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

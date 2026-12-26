@@ -1,9 +1,9 @@
 {
 	"did": "did:web:lebesgue-scimitar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "A-xR8eFGLC-qzYR390hPEwVBxWvzXORDgDnOA-ve35U",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

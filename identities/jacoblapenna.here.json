@@ -1,9 +1,9 @@
 {
 	"did": "did:web:jacoblapenna.here",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "eQ-p3uNGQnHiIxnULk5xsTdMTa5o0WCRmg8YLc3amfU",
 	"pds": "https://pds.jacoblapenna.here/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

@@ -1,0 +1,9 @@
+{
+	"did": "did:web:euclidean-nodachi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "UbLxLUKQhP4ouDULTyMCo9H3pjnBjs_uDFen9D3RC0U",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

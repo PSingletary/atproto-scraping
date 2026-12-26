@@ -1,9 +1,9 @@
 {
 	"did": "did:web:morphism-kodachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "DBxROW_EbK7gZQ5cP0p89y88178pTFRVviCfbsT8gWA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

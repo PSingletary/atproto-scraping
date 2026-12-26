@@ -1,0 +1,9 @@
+{
+	"did": "did:web:euclidean-kindjal.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "GTSRgRGCa5f3GO8Gz1eeGTbb67fn5gBLnOU6kelyHys",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

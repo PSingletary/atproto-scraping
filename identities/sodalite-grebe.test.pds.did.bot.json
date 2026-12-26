@@ -1,0 +1,9 @@
+{
+	"did": "did:web:sodalite-grebe.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "cY8hQ6qJXpXBMvilBgID0skmO11qy_c07FsWTkpTKK4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

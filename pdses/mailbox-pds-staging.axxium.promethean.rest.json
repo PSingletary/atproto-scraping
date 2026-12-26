@@ -1,8 +1,8 @@
 {
 	"url": "https://mailbox-pds-staging.axxium.promethean.rest/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.5036",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794293491763,
-	"errorAt": null
+	"errorAt": 1798263938600
 }

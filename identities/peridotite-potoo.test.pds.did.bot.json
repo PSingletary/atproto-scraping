@@ -1,9 +1,9 @@
 {
 	"did": "did:web:peridotite-potoo.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "9-uGznLGINqEQmeUbOXhOQC7sCpOeIAvTJtzj5THaNQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

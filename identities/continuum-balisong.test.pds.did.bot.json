@@ -1,0 +1,9 @@
+{
+	"did": "did:web:continuum-balisong.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "qCfH_R0ITqbQnfvT6yntYQeAtWiRKAMhKyfiuCtVap0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

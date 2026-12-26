@@ -1,0 +1,9 @@
+{
+	"did": "did:web:slipway.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "UmdPIqM2WA5IuQn8oYt9j2iKDBbp73AXfUaQZlptKJw",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

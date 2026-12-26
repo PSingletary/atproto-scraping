@@ -1,9 +1,9 @@
 {
 	"did": "did:web:dense-karabela-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "v0Z4TB9JlWpwFdyEsM3rCD1F9TRbglAoTZYAcuY2fE8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

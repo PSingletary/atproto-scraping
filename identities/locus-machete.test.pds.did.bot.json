@@ -1,9 +1,9 @@
 {
 	"did": "did:web:locus-machete.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "Ula5kWgr5tAAH1pDZYEKcyZsY6Ff-usq1tVJN3HM_F8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

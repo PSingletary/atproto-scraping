@@ -1,0 +1,9 @@
+{
+	"did": "did:web:injection-rapier.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "X192ndkGwx_CDu5ZZD6B6oqu6nTaTzpnJ4VYaO3IcxY",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:genus-shuriken.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "wUsWT1hia9lEQaq6uPPfbrqonw6eR9deqd9xZ081650",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

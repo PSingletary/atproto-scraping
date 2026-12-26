@@ -1,9 +1,9 @@
 {
 	"did": "did:web:clique-braquemart.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "BVdlbBwDhEzwp3lTcP9BPAgURo4JYHNHlYL5UoUnjJ4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

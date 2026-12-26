@@ -1,9 +1,9 @@
 {
 	"did": "did:web:resultant-barong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "i8q0oDucIt509No7CEMlD6rwsIxQlsg1XA7HClEhJyw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isomorphism-nakiri.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "dGVOfMSRFbfBENtZtT54Y53wBCccXkavjtvA19K_rcU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

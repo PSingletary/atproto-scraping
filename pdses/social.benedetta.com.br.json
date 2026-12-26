@@ -1,8 +1,8 @@
 {
 	"url": "https://social.benedetta.com.br/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795850202450,
-	"errorAt": 1798177518983
+	"errorAt": null
 }

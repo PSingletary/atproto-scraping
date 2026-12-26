@@ -1,0 +1,9 @@
+{
+	"did": "did:web:grossular-genet.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "uDVZ_VDsXxg02NkbacVofAENN5ALvRvcDFVt8vHGoOE",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

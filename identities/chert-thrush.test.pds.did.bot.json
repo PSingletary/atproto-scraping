@@ -1,0 +1,9 @@
+{
+	"did": "did:web:chert-thrush.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "UWLoV5rS1xPehoe2vB7sSekyjnJqNTmGkDi9PPkxFx0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

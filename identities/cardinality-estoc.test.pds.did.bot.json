@@ -1,0 +1,9 @@
+{
+	"did": "did:web:cardinality-estoc.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "atGCvIJZ0Sv4ZZKb3W96HBoY3UmG3U2vhWqb10FUAzs",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

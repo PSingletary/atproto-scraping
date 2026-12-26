@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isomorphism-gyuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "6kXPy3DSQMmWHLZ8j5nC-9ko8zhEIbgJUf9HaLDJFNU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

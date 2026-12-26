@@ -1,9 +1,9 @@
 {
 	"did": "did:web:matrix-akinaka.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "x9lS2j9QfSZMRcotGVv97XBANlkEerdmrbvPPO0FzrI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

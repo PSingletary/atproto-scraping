@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cyclic-changdao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "ao7aDMvrJdPP3pBmGnqQQ3ymAnWw8NuDr3fgNMgQc_U",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

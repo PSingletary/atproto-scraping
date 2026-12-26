@@ -1,9 +1,9 @@
 {
 	"did": "did:web:abelian-messer.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "yQPuBBWmPti0S64hJ4epCHQio3V1hbjAOKQteMtKfwg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

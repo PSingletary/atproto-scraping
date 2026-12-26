@@ -1,9 +1,9 @@
 {
 	"did": "did:web:codomain-kukri.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "zBVj3UCtAnef8bzkYAAfWfJSvys1llj_f9oHthgE_fY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

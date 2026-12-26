@@ -1,9 +1,9 @@
 {
 	"did": "did:web:galena-ocelot.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "eKqScZcY_GOW7zU-ZeeeP1AbcfClZ80P5lGEw9S4lXc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isoperimetric-harpe.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "tS5d53gOe84cH4KVLptgIIEhWzO4b-_pZHnpK-kBGUU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

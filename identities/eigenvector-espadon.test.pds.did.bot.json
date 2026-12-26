@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eigenvector-espadon.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "wBJiaeGi-NfwlyQ257ezvlohpB-_XU9laPmiSRUpLLc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

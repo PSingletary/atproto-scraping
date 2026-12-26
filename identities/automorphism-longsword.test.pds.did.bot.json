@@ -1,9 +1,9 @@
 {
 	"did": "did:web:automorphism-longsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "Vrzetedbt5RsWhuj3se7AkJRDdy2BTlyzfurT1rPLXw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

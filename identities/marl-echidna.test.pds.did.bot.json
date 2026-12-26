@@ -1,9 +1,9 @@
 {
 	"did": "did:web:marl-echidna.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "RkqWUztEFfZOhjBLssclzkSsePOQHbxaA6HFx29885I",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

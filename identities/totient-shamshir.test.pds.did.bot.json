@@ -1,9 +1,9 @@
 {
 	"did": "did:web:totient-shamshir.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "yXaQMEiN6Bz4Qe1Xrwpql5rYVPT9M6GjnU8MT9HUNuM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

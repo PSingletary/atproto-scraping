@@ -1,0 +1,9 @@
+{
+	"did": "did:web:matrix-bunka.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798262745505,
+	"errorAt": null,
+	"hash": "MY3nTS96_zOY777oBcyrbCmQ4cYh90Evjpqa69wrFv0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

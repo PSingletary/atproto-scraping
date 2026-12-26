@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conjecture-sabre.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "lFCYrwdshmYt6Spm0wH5d9Bhhjl6R4AkWrsOUjFOnvE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

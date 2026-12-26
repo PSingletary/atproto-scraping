@@ -1,9 +1,9 @@
 {
 	"did": "did:web:idempotent-smallsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "B3ECI6tlOtZ1vP9q09VQXx9GME_YLjnBxFULPj8t9EQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }

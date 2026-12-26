@@ -1,9 +1,9 @@
 {
 	"did": "did:web:clique-makhaira.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1798176542726,
-	"errorAt": null,
 	"hash": "XISWd9_zZUW3AWf-6EQiXncjGaJKwiww1HVEP0j3Fnk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798176542726,
+	"errorAt": null
 }
