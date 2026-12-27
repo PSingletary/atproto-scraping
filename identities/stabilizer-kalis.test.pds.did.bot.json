@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-kalis.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "-lT2lApsm9RVIskWGNRlbniWOXsfIHfDcDjWrZEhWtQ",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794029495907,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

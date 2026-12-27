@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-kindjal.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "VC2kvTO_1ZK30AR3uhRYKooSfviT2IJy1dhvVAlhFY8",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797085454909,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

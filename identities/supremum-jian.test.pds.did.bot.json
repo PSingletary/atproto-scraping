@@ -1,9 +1,9 @@
 {
 	"did": "did:web:supremum-jian.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "Kvb-vVIi7zybUl5uTQ902u6FtRPFSSDA22BKSKsIlkQ",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793422800372,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

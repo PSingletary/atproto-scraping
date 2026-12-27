@@ -1,9 +1,9 @@
 {
 	"did": "did:web:supremum-odachi.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "aF_jlux_hGxvP0A4sSLN4WLE-saK7hmDw29bAy_dQnE",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1798176542726,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

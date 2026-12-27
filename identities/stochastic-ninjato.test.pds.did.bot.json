@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-ninjato.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "iOdcjDiI8Yp4UlIlKgL1r7SnBGbqIu2-LozLtDeU8Pg",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797920135597,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

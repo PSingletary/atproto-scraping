@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-xiphos-2.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "xkiSeP859Z4RdolfXYho-cvr26t37Op-OlJJ43ydzbE",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797255017303,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

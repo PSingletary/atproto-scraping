@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-tachi.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "LxcKEKihgK_obX5Qsrml-T_veQVepTWiZY8f9U4xffI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

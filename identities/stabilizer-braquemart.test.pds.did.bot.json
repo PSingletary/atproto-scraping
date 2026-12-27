@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-braquemart.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "TZDBaWS0_YVeWT0OFp1SJ8qfCvZ38bnAMK6AmNdNO7E",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1798004216265,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

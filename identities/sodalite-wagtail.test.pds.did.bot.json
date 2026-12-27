@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sodalite-wagtail.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "673qCaK3g6pElCEKRa-WiIJ7taqNf1ekrDkyZGTMOrs",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792296059430,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-sabre.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "bRHT_ieq7lin6dyROzdPYDsz0DOFGPqrOrYaTqtT7cU",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

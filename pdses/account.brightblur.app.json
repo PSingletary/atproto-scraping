@@ -2,7 +2,7 @@
 	"url": "https://account.brightblur.app/",
 	"status": "online",
 	"version": null,
-	"inviteCodeRequired": true,
+	"inviteCodeRequired": false,
 	"firstSeenAt": 1795935001455,
 	"errorAt": null
 }

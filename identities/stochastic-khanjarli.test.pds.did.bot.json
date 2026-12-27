@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-khanjarli.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "njRDvNLjTGCy0gT59u5uHpKY-61qp8xb_aV-40bvuJw",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795679305015,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

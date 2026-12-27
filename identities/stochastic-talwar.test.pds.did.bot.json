@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-talwar.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "IZ4p5DVrozibkU2rHF5D0Zj41Qf3vC2Mjr5XOKomt1Y",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796024030716,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-shotel.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "An-lMxWUE6tuwGkOwUlLAyjHNQ3Mx0XgsDsYVsDtvpI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794202994797,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-bolo.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "IN8FraP_SA8nvA11bKsI7z3_anoZ0gDC7PQ_rTZ_EiQ",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795157101712,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

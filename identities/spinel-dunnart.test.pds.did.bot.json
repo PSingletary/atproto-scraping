@@ -1,9 +1,9 @@
 {
 	"did": "did:web:spinel-dunnart.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "ocqF-MFe1tOhCvEKdIxpdAKBAIivTmEWb52e6Q2pq9M",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792729014475,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:spessartine-redstart.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "mebN6nIAj-QvmCpuyn9LIXiqx4nSdKvlGBJ82tCmbp8",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792296059430,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

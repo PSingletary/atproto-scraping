@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-bebut.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "97hzjPX4Q6GIoytvVWPCgpfWuMH5PCAcK5fwKiuOREU",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797655350129,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-chilanum.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "jD2S4v7UNKhkrhTNOLoQASAO9aXzEB3D3xAVeRA0Um4",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796245446879,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

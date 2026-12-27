@@ -1,9 +1,9 @@
 {
 	"did": "did:web:supremum-backsword.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "YDIBl4VL4mq-hjfYYZIHAXkwQme7vDdKFCsf4Iqo_WI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797255017303,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

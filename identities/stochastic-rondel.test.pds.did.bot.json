@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-rondel.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "NXnbc2jFW0ri2nvuzgl2p8lAu87KkBHYCkNxjio9IQM",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796911164751,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

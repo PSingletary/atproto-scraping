@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-shortsword.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "IibeXSY2Jh34C6VgKCB8bqimpIoWOTESwU4ctwblOpw",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1798004216265,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

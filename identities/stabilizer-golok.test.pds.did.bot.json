@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-golok.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "Ze5vvss3GruZ71SOTSaHK67L10Ve33q0H8El2MyandY",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793075584743,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

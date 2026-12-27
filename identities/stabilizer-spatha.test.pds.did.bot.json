@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-spatha.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "UQIiYCOt-7_GxoD45zzfNL2PjodUgwl6E_haIfQJKrI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796911164751,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

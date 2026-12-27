@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stibnite-agouti.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "LxcT9d2-GlYnrYgKSXqGNgm3EoCJtciLjDAQddnqrxM",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792037291548,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

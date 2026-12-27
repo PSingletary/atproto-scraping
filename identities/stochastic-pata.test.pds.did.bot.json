@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-pata.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "SRiA16CG1tMDMwgVva9qErTQkzQtNoM8J0fQ52LsAFE",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796813183393,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

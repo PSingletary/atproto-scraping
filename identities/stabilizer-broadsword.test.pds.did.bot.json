@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-broadsword.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "RuDbhYpvczLkc0n6k5eeWMS2TfProrwrDx-Jr_F8ivU",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1798004216265,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

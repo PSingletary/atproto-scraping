@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sobolev-yanmaodao.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "xvULCC4sqTvq6Av8rSdTJUQIyf5vqLalMM4LY5vUtXk",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793771217485,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

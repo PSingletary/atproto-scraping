@@ -1,9 +1,9 @@
 {
 	"did": "did:web:supremum-barong.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "k4NIu3rm4Qar-JGcybEwP6gJj_Bflh8Kc2eCDPWFi6Y",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1796138812682,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

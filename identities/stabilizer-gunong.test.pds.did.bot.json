@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-gunong.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "pYgIw1zQbKXPOP2nKkKgs7aJwn1bnGOkkYLUmhN7WsM",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795512270302,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

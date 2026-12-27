@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-changdao.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "x6T2YyXFUgC2CaDYe6t4_2fsVu7aiRB_1MSZOzeTmYI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794202994797,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

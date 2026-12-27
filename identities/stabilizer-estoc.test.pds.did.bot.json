@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-estoc.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "rOWNJdDe7cIdHJ0zP3FnTzkfbajqfocx7VAgqxnmxjE",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793251083968,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

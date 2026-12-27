@@ -1,9 +1,9 @@
 {
 	"did": "did:web:spodumene-whistler.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "YjImesSgWdiXH0Xv1tBiXn-FIoObA0OsYoclOm0B5ao",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793944789834,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

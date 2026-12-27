@@ -1,9 +1,9 @@
 {
 	"did": "did:web:supremum-changdao.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "s97mjWKvGUmCkK00rBT6MC4nCSSTyviXYNKUl9wRxqc",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795157101712,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

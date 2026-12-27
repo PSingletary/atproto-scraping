@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stibnite-oncilla.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "X2CjbN5STLxIZpusDHltYhXSrga1ECU_NWwM7k8Vric",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1797829051402,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

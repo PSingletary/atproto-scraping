@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sphalerite-cavy.test.pds.did.bot",
-	"status": "online",
-	"firstSeenAt": 1798262745505,
-	"errorAt": null,
+	"status": "offline",
 	"hash": "iyPMFxFmdXmWXBxmteGDFecF1xEQYvJtneUbvjH0AUw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798262745505,
+	"errorAt": 1798348356236
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-backsword.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "BmYzA6DTeDn8nGlMm00aBXVDtukBTEgAxQkUSuZn3Wc",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1793163936175,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sodalite-drongo.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "yPpRubCujPZ0LZjhXf9xSe8A23jfCu3jYoORB2hTMSs",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795512270302,
-	"errorAt": null
+	"errorAt": 1798348356236
 }

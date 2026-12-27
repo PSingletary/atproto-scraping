@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stochastic-shashka.test.pds.did.bot",
-	"status": "online",
-	"firstSeenAt": 1798262745505,
-	"errorAt": null,
+	"status": "offline",
 	"hash": "kUaAcGIRTNxgj9AyHJUx2vNqz87-rgA4PDFBgeWWe-c",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798262745505,
+	"errorAt": 1798348356236
 }

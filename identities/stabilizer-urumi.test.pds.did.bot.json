@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-urumi.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "oxhZNm5J1h2gh7NPqmJfEatY_diGp8UpGNBDXmJAB44",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1794029495907,
-	"errorAt": null
+	"errorAt": 1798348356236
 }
