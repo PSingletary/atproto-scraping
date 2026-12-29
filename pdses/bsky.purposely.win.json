@@ -1,8 +1,8 @@
 {
 	"url": "https://bsky.purposely.win/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1797166309290,
-	"errorAt": 1798437686659
+	"errorAt": null
 }

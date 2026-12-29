@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.jbcastle.de/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796726105774,
-	"errorAt": null
+	"errorAt": 1798527582911
 }

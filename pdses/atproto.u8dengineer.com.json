@@ -1,8 +1,8 @@
 {
 	"url": "https://atproto.u8dengineer.com/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1798436628811,
-	"errorAt": null
+	"errorAt": 1798527582911
 }

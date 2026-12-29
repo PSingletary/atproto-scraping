@@ -1,9 +1,9 @@
 {
 	"did": "did:web:duplex-pds.mergesort.social",
 	"status": "online",
-	"firstSeenAt": 1798436628811,
-	"errorAt": null,
 	"hash": "Q-uSrmAKIB2CbxT6ZJO6R6YXfsXo4RPCWZudMWysADM",
 	"pds": "https://duplex-pds.mergesort.social/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798436628811,
+	"errorAt": null
 }

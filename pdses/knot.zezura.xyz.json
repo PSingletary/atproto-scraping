@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.zezura.xyz/",
-	"status": "offline",
-	"version": "knot 1.20.1",
+	"status": "online",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1793422800372,
-	"errorAt": 1798437686659
+	"errorAt": null
 }

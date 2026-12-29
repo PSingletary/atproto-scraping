@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.zat.dev/",
 	"status": "online",
-	"version": "zds 0.31.12",
+	"version": "zds 0.32.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1779412078276,
 	"errorAt": null

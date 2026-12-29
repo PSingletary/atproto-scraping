@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.gost.sh/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1798436628811,
-	"errorAt": 1798437686659
+	"errorAt": null
 }

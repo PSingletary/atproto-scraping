@@ -1,8 +1,8 @@
 {
 	"url": "https://bsky.switzerny.org/",
-	"status": "offline",
-	"version": "0.4.6000",
+	"status": "online",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796813183393,
-	"errorAt": 1797570559952
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://family-social-group-host.fly.dev/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.10.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1796454309906,
-	"errorAt": null
+	"errorAt": 1798527582911
 }

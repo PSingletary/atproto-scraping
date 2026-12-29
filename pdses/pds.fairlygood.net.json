@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.fairlygood.net/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1796245446879,
-	"errorAt": 1798177518983
+	"errorAt": null
 }

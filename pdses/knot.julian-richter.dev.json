@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.julian-richter.dev/",
-	"status": "online",
+	"status": "offline",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798176542726,
-	"errorAt": null
+	"errorAt": 1798527582911
 }
