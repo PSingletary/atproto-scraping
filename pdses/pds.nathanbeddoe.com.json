@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.nathanbeddoe.com/",
-	"status": "offline",
+	"status": "online",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789359917002,
-	"errorAt": 1798527582911
+	"errorAt": null
 }

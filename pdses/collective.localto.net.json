@@ -1,6 +1,8 @@
 {
 	"url": "https://collective.localto.net/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "0.1.0-swift-pds",
+	"inviteCodeRequired": false,
 	"firstSeenAt": 1798526593296,
-	"errorAt": 1798527582911
+	"errorAt": null
 }

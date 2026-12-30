@@ -1,8 +1,8 @@
 {
 	"url": "https://bsky.raybeam.online/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796813183393,
-	"errorAt": 1798527582911
+	"errorAt": null
 }

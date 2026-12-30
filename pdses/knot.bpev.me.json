@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.bpev.me/",
-	"status": "offline",
+	"status": "online",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1794635489961,
-	"errorAt": 1797921230780
+	"errorAt": null
 }
