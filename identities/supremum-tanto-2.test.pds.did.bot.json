@@ -1,9 +1,9 @@
 {
 	"did": "did:web:supremum-tanto-2.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "357sb7-nkLtp3Fc5pAwxKg_IzXKUeyXxorxSB9RL6OM",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1798004216265,
-	"errorAt": null
+	"errorAt": 1798696190298
 }

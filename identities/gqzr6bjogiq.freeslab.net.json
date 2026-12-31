@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gqzr6bjogiq.freeslab.net",
 	"status": "online",
-	"firstSeenAt": 1798609670274,
-	"errorAt": null,
 	"hash": "hHYTRXhtnycq280v881dg7Qo6ztX8sqEospTOOsCsTM",
 	"pds": null,
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798609670274,
+	"errorAt": null
 }

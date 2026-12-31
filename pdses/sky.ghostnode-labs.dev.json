@@ -1,6 +1,8 @@
 {
 	"url": "https://sky.ghostnode-labs.dev/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1798609670274,
-	"errorAt": 1798610553416
+	"errorAt": null
 }

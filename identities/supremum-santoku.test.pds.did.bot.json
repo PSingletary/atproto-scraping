@@ -1,9 +1,9 @@
 {
 	"did": "did:web:supremum-santoku.test.pds.did.bot",
-	"status": "online",
+	"status": "offline",
 	"hash": "kRSLb9XDLypECFF8_SZOvyEIlSdBuQwla-w76LuiAmI",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1795850202450,
-	"errorAt": null
+	"errorAt": 1798696190298
 }

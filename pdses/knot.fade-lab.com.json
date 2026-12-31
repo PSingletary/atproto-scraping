@@ -1,6 +1,7 @@
 {
 	"url": "https://knot.fade-lab.com/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1798609670274,
-	"errorAt": 1798610553416
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gyngvwntaaj.freeslab.net",
 	"status": "online",
-	"firstSeenAt": 1798609670274,
-	"errorAt": null,
 	"hash": "-YXKreI7VOUm6vPpH_xs8Lu1tlYsZ86-JgqPypMHWyk",
 	"pds": null,
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798609670274,
+	"errorAt": null
 }
