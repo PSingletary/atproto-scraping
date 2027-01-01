@@ -1,6 +1,8 @@
 {
 	"url": "https://pds.grimoire.download/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1798436628811,
-	"errorAt": 1798437686659
+	"errorAt": null
 }

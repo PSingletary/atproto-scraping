@@ -1,9 +1,9 @@
 {
 	"did": "did:web:seamarkhold.jarrett.net",
 	"status": "online",
-	"firstSeenAt": 1798696190298,
-	"errorAt": null,
-	"hash": "SJOgxLS5zJ1pBt0AtA_8vcCiZjb5Yi2lEZ-hDgtivNA",
+	"hash": "_dyl_n1wRXOciTId0RTz4cYMy1U3jEKezC8IFejhDIE",
 	"pds": "https://seamarkhold.jarrett.net/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798696190298,
+	"errorAt": null
 }
