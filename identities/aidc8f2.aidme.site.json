@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aidc8f2.aidme.site",
 	"status": "online",
-	"firstSeenAt": 1798783933308,
-	"errorAt": null,
 	"hash": "iaOuRDfZdfsFzaSP91LtlVI5tCyQftLNYlfIBb1hxi0",
 	"pds": "https://catz.aidme.site/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798783933308,
+	"errorAt": null
 }

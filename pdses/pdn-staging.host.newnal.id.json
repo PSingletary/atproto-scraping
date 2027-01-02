@@ -1,8 +1,8 @@
 {
 	"url": "https://pdn-staging.host.newnal.id/",
-	"status": "offline",
-	"version": "0.9.5032",
+	"status": "online",
+	"version": "0.9.7003",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794029495907,
-	"errorAt": 1798527582911
+	"errorAt": null
 }

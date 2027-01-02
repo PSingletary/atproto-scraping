@@ -1,9 +1,9 @@
 {
 	"did": "did:web:doesnmlab.xyz",
 	"status": "online",
-	"firstSeenAt": 1798783933308,
-	"errorAt": null,
 	"hash": "fCaLA1-2-kJK1CMwKB7wTUt_tQ1BsKkDjdTPMi9gYQI",
 	"pds": "https://pds.doesnmlab.xyz/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798783933308,
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.feldbach.haus/",
 	"status": "online",
-	"version": "tranquil 0.6.0",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1778461504514,
 	"errorAt": null

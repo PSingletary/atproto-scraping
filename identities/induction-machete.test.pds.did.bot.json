@@ -1,0 +1,9 @@
+{
+	"did": "did:web:induction-machete.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1798868384868,
+	"errorAt": null,
+	"hash": "DK397s4EgA2R71bjPGV7Z4Mwb0GVMd_Z3ntYydzngW4",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

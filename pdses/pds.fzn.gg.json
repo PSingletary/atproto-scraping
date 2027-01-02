@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.fzn.gg/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.107",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788840232870,
-	"errorAt": 1798784912114
+	"errorAt": null
 }

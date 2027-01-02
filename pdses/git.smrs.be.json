@@ -1,7 +1,7 @@
 {
 	"url": "https://git.smrs.be/",
-	"status": "online",
+	"status": "offline",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798526593296,
-	"errorAt": null
+	"errorAt": 1798869306664
 }
